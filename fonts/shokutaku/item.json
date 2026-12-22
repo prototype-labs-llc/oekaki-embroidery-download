@@ -2,7 +2,7 @@
   "id": "shokutaku",
   "kind": "font",
   "status": "staging",
-  "release": "0.4",
+  "release": "0.5",
   "name": {
     "ja": "食卓",
     "en": "Table Setting"
@@ -26,11 +26,11 @@
   "stitchesPerGlyph": 440,
   "heightMM": 29,
   "license": {
-    "ja": "確認用",
-    "en": "For testing only"
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
   },
   "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "利用条件を定めました。縫い目は変わりません",
+    "en": "Added terms of use. The stitches are unchanged"
   }
 }
