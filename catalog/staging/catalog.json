@@ -45,6 +45,54 @@
    "sha256": "7270c899e553a19b9fc8c735cf65affa617fe0f0f28433a92b9abb324ba6e40c"
   },
   {
+   "id": "hanafuda",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "花札",
+    "en": "Hanafuda"
+   },
+   "category": {
+    "ja": "札",
+    "en": "Cards"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 5,
+   "stitchesPerGlyph": 1814,
+   "heightMM": 43,
+   "source": {
+    "name": "Potta One",
+    "author": "Font Zone 108",
+    "url": "https://github.com/go108go/Potta"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "松に始まり桐に終わる、花札の12か月の草花を1枚ずつ描き起こしました。A から順に、松・梅・桜・藤・菖蒲・牡丹・萩・月・菊・紅葉・柳・桐。数字も月に合わせていて、1は松、2は梅です。文字は、筆の勢いがある書体「Potta One」がもとです。",
+    "en": "The twelve months of hanafuda, newly drawn: pine, plum, cherry, wisteria, iris, peony, bush clover, moon, chrysanthemum, maple, willow and paulownia. Numbers follow the months, so 1 is pine and 2 is plum. The letters come from Potta One, a lively brush-style typeface."
+   },
+   "cover": "fonts/hanafuda/preview/cover.png",
+   "previews": [
+    "fonts/hanafuda/preview/1.png",
+    "fonts/hanafuda/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanafuda-0.1/hanafuda-0.1.zip",
+   "size": 123374,
+   "sha256": "b185c62953d3ff315fb4415c49d4069a19a2b25d2b4683e5fb92c5008b288d48"
+  },
+  {
    "id": "mizuhiki",
    "kind": "font",
    "release": "0.2",
@@ -172,6 +220,54 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.2/taketoume-0.2.zip",
    "size": 63751,
    "sha256": "d73e4a7a089624009dc35e95e929cf7e52e2147cbb018b45d7413d48919e3067"
+  },
+  {
+   "id": "tarot",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "タロット",
+    "en": "Tarot"
+   },
+   "category": {
+    "ja": "札",
+    "en": "Cards"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1930,
+   "heightMM": 43,
+   "source": {
+    "name": "Metamorphous",
+    "author": "James Grieshaber, Sorkin Type",
+    "url": "https://fonts.google.com/specimen/Metamorphous"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "1文字を1枚の札に見立てました。金の二重枠の中に、太陽・月・星・目・杯・剣・金貨・車輪などの印がひとつずつ入ります。文字は、中世の写本を思わせる英字書体「Metamorphous」がもとです。印はすべて描き起こしました。",
+    "en": "Every letter is a card. Inside a double gold frame sits one emblem: a sun, moon, star, eye, cup, sword, coin or wheel. The letters come from Metamorphous, a typeface with a medieval manuscript feel. All emblems are original drawings."
+   },
+   "cover": "fonts/tarot/preview/cover.png",
+   "previews": [
+    "fonts/tarot/preview/1.png",
+    "fonts/tarot/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.1/tarot-0.1.zip",
+   "size": 107684,
+   "sha256": "36415c6bf026b7eb17bd3597ffbe11982308f6d1d87b4e11092a26644f9b92d5"
   },
   {
    "id": "yukiboushi",
