@@ -1,1 +1,273 @@
-{ "format": 1, "items": [] }
+{
+ "format": 1,
+ "items": [
+  {
+   "id": "amikomi",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "編みこみ",
+    "en": "Cozy Knit"
+   },
+   "category": {
+    "ja": "模様",
+    "en": "Pattern"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 381,
+   "heightMM": 18,
+   "license": {
+    "ja": "確認用",
+    "en": "For testing only"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "セーターの編み目を並べて組んだ、おえかき刺繍のオリジナル書体です。V字の編み目を、縦7段の升目に1つずつ置きました。1色で縫え、針数も少なめです。",
+    "en": "An original Oekaki Embroidery font built from sweater stitches. V-shaped knit stitches are placed one by one on a grid seven rows tall. It sews in a single color with few stitches."
+   },
+   "cover": "fonts/amikomi/preview/cover.png",
+   "previews": [
+    "fonts/amikomi/preview/1.png",
+    "fonts/amikomi/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/amikomi-0.1/amikomi-0.1.zip",
+   "size": 28209,
+   "sha256": "7270c899e553a19b9fc8c735cf65affa617fe0f0f28433a92b9abb324ba6e40c"
+  },
+  {
+   "id": "mizuhiki",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "水引",
+    "en": "Mizuhiki"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 1132,
+   "heightMM": 26,
+   "license": {
+    "ja": "確認用",
+    "en": "For testing only"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "ご祝儀袋にかける水引を手本にした、おえかき刺繍のオリジナル書体です。紅・白・金の3本を並べて文字の形に曲げ、大文字と数字には梅を1輪添えました。お正月のほか、結婚や出産のお祝いにも。",
+    "en": "An original font inspired by mizuhiki, the cords tied around Japanese gift envelopes. Red, white and gold cords run side by side, and each capital and number carries a plum blossom. For New Year, weddings and new babies."
+   },
+   "cover": "fonts/mizuhiki/preview/cover.png",
+   "previews": [
+    "fonts/mizuhiki/preview/1.png",
+    "fonts/mizuhiki/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.1/mizuhiki-0.1.zip",
+   "size": 80425,
+   "sha256": "221d6537b77121935e64715a25654748d55e0785c27856e27bd8f997272353a8"
+  },
+  {
+   "id": "shokutaku",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "食卓",
+    "en": "Table Setting"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 487,
+   "heightMM": 29,
+   "license": {
+    "ja": "確認用",
+    "en": "For testing only"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "フォーク・ナイフ・スプーンを並べて組んだ、おえかき刺繍のオリジナル書体です。丸い字はお皿、i と j の点はさくらんぼ。エプロンやランチョンマット、カフェの布小物に。",
+    "en": "An original font laid out with forks, knives and spoons. Round letters are plates, and the dots on i and j are cherries. For aprons, placemats and cafe linens."
+   },
+   "cover": "fonts/shokutaku/preview/cover.png",
+   "previews": [
+    "fonts/shokutaku/preview/1.png",
+    "fonts/shokutaku/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/shokutaku-0.1/shokutaku-0.1.zip",
+   "size": 57242,
+   "sha256": "3dbf90fec42514aeb02480301f67f69e11b273b563e442c0d9a8c45b855ceb10"
+  },
+  {
+   "id": "taketoume",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "竹と梅",
+    "en": "Bamboo and Plum"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 475,
+   "heightMM": 27,
+   "license": {
+    "ja": "確認用",
+    "en": "For testing only"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "門松の竹と、早春に咲く梅を組み合わせた、おえかき刺繍のオリジナル書体です。節のある竹で文字を組み、笹の葉を添えました。i と j の点も小さな梅です。",
+    "en": "An original font that pairs New Year bamboo with early-blooming plum. Letters are built from jointed bamboo with a sprig of leaves. Even the dots on i and j are tiny blossoms."
+   },
+   "cover": "fonts/taketoume/preview/cover.png",
+   "previews": [
+    "fonts/taketoume/preview/1.png",
+    "fonts/taketoume/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.1/taketoume-0.1.zip",
+   "size": 63906,
+   "sha256": "c75d7afdd8a8b83d4393f5fb1022854669fd0e9f321a37ed2cb73e3894fef1e2"
+  },
+  {
+   "id": "yukiboushi",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ゆきぼうし",
+    "en": "Snow Cap"
+   },
+   "category": {
+    "ja": "まるい",
+    "en": "Round"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 721,
+   "heightMM": 22,
+   "source": {
+    "name": "Fredoka",
+    "author": "Milena Brandão, Hafontia",
+    "url": "https://github.com/hafontia/Fredoka-One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "丸くて太い英字書体「Fredoka」に、雪を積もらせました。上を向いた縁にだけ雪が残り、ところどころ少し垂れています。1文字ずつ、紺の文字を縫ってから白い雪を重ねます。",
+    "en": "Snow settles on Fredoka, a round and friendly typeface. It rests only on edges that face up, with a few drips here and there. Each letter is sewn in navy first, then topped with white."
+   },
+   "cover": "fonts/yukiboushi/preview/cover.png",
+   "previews": [
+    "fonts/yukiboushi/preview/1.png",
+    "fonts/yukiboushi/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.1/yukiboushi-0.1.zip",
+   "size": 102987,
+   "sha256": "d17b6fd92de987e66eae276320c9874ad9b18a82570c5cb4cf85d9bf060b8426"
+  },
+  {
+   "id": "yukimoyo",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "雪もよう",
+    "en": "Snowflake Slab"
+   },
+   "category": {
+    "ja": "どっしり",
+    "en": "Bold"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1226,
+   "heightMM": 23,
+   "source": {
+    "name": "Alfa Slab One",
+    "author": "JM Solé",
+    "url": "http://www.jmsole.cl"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "どっしりした英字書体「Alfa Slab One」に、雪の結晶をちりばめました。結晶は文字の幅に合わせて大きさを変えています。針数が多めなので、大きなワッペンやバッグに向いています。",
+    "en": "Snowflakes scattered over Alfa Slab One, a heavy slab serif. Each flake is sized to fit the stroke beneath it. It uses many stitches, so it suits large patches and bags."
+   },
+   "cover": "fonts/yukimoyo/preview/cover.png",
+   "previews": [
+    "fonts/yukimoyo/preview/1.png",
+    "fonts/yukimoyo/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukimoyo-0.1/yukimoyo-0.1.zip",
+   "size": 128218,
+   "sha256": "23bf4fdb522fe65f9c57b09bd0570e3fc1ff90e3be6ff9ec3b1d87ada4875c4f"
+  }
+ ]
+}

@@ -2,7 +2,9 @@
 
 iPad アプリ「[おえかき刺繍](https://prototype-labs.net/services/oekaki-shishu/)」で使う書体などの配布場所です。
 
-いまは準備中で、配布しているものはまだありません。
+<!-- 一覧(自動) -->
+いまは準備中で、正式に配布しているものはまだありません。
+<!-- /一覧 -->
 
 - 配布ファイルは [Releases](https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases) に置きます
 - 利用条件は、配布ファイルごとに付ける `LICENSE.txt` をご覧ください
