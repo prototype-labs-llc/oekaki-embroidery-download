@@ -2,7 +2,7 @@
   "id": "silvergothic",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "シルバーゴシック",
     "en": "Silver Blackletter"
@@ -31,7 +31,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "ZIP に入る案内文を加えました",
+    "en": "Added a README in the ZIP"
   }
 }

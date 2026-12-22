@@ -2,7 +2,7 @@
   "id": "typewriter",
   "kind": "font",
   "status": "staging",
-  "release": "0.2",
+  "release": "0.3",
   "name": {
     "ja": "タイプライター",
     "en": "Typewriter"
@@ -31,7 +31,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "記号17種（! ? & . , ' \" - + ( ) / : # @ ♥ ★）を加えました",
-    "en": "Added 17 symbols: ! ? & . , ' \" - + ( ) / : # @ ♥ ★"
+    "ja": "記号17種と、ZIP に入る案内文を加えました",
+    "en": "Added 17 symbols and a README in the ZIP"
   }
 }

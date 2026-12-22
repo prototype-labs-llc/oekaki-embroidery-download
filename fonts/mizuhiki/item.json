@@ -2,7 +2,7 @@
   "id": "mizuhiki",
   "kind": "font",
   "status": "staging",
-  "release": "0.3",
+  "release": "0.4",
   "name": {
     "ja": "水引",
     "en": "Mizuhiki"
@@ -26,7 +26,7 @@
     "en": "For testing only"
   },
   "changes": {
-    "ja": "記号17種（! ? & . , ' \" - + ( ) / : # @ ♥ ★）を加えました",
-    "en": "Added 17 symbols: ! ? & . , ' \" - + ( ) / : # @ ♥ ★"
+    "ja": "記号17種と、ZIP に入る案内文を加えました",
+    "en": "Added 17 symbols and a README in the ZIP"
   }
 }
