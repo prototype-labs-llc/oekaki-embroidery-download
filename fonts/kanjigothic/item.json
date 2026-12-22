@@ -1,0 +1,38 @@
+{
+  "id": "kanjigothic",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "漢字ゴシック",
+    "en": "Kanji Gothic"
+  },
+  "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+  },
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "characters": {
+    "ja": "漢字3,254字・かな・英数字・記号（計3,553文字）",
+    "en": "3,254 kanji, kana, letters, numbers and symbols (3,553 in total)"
+  },
+  "colors": 1,
+  "stitchesPerGlyph": 933,
+  "heightMM": 22,
+  "source": {
+    "name": "Noto Sans JP",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+JP"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+  },
+  "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+  }
+}

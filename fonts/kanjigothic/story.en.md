@@ -1,0 +1,1 @@
+A Japanese font with full kanji coverage for names and messages, including every jōyō character and nearly all kanji approved for names. Slanted stitches give each stroke a soft shine, and the weight keeps even dense kanji open. Based on Noto Sans JP, a widely used and highly readable typeface.
