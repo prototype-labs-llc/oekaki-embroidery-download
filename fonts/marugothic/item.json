@@ -1,0 +1,38 @@
+{
+  "id": "marugothic",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "おえかき丸ゴシック",
+    "en": "Oekaki Rounded Gothic"
+  },
+  "category": {
+    "ja": "丸ゴシック体",
+    "en": "Rounded"
+  },
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "characters": {
+    "ja": "漢字3,267字・かな・英数字・記号（計3,564文字）",
+    "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
+  },
+  "colors": 1,
+  "stitchesPerGlyph": 990,
+  "heightMM": 21,
+  "source": {
+    "name": "Zen Maru Gothic",
+    "author": "Yoshimichi Ohira",
+    "url": "https://github.com/googlefonts/zen-marugothic"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+  },
+  "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+  }
+}

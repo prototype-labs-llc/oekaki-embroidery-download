@@ -1,0 +1,38 @@
+{
+  "id": "mincho",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "おえかき明朝",
+    "en": "Oekaki Mincho"
+  },
+  "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+  },
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,607文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
+  },
+  "colors": 1,
+  "stitchesPerGlyph": 910,
+  "heightMM": 22,
+  "source": {
+    "name": "Shippori Mincho B1",
+    "author": "FONTDASU",
+    "url": "https://github.com/fontdasu/ShipporiMincho"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+  },
+  "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+  }
+}
