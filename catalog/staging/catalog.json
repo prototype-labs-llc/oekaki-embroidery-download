@@ -4,7 +4,7 @@
   {
    "id": "amikomi",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "編みこみ",
     "en": "Cozy Knit"
@@ -28,12 +28,12 @@
    "stitchesPerGlyph": 342,
    "heightMM": 18,
    "license": {
-    "ja": "確認用",
-    "en": "For testing only"
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "利用条件を定めました。縫い目は変わりません",
+    "en": "Added terms of use. The stitches are unchanged"
    },
    "story": {
     "ja": "セーターの編み目を並べて組んだ、おえかき刺繍のオリジナル書体です。V字の編み目を、縦7段の升目に1つずつ置きました。1色で縫え、針数も少なめです。",
@@ -44,9 +44,9 @@
     "fonts/amikomi/preview/1.png",
     "fonts/amikomi/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/amikomi-0.4/oekaki-shishu-amikomi-0.4.zip",
-   "size": 37293,
-   "sha256": "ff31f4d093967fe347fbe3bf9a8e0e50d8a649484fb40fb8d586002b83af03ff"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/amikomi-0.5/oekaki-shishu-amikomi-0.5.zip",
+   "size": 37508,
+   "sha256": "82a41fc310f99bcdd68cd1a1d38515b447480269cee69e552f4bfb47fd3a54a4"
   },
   {
    "id": "cartoon",
@@ -367,7 +367,7 @@
   {
    "id": "mizuhiki",
    "kind": "font",
-   "release": "0.5",
+   "release": "0.6",
    "name": {
     "ja": "水引",
     "en": "Mizuhiki"
@@ -391,12 +391,12 @@
    "stitchesPerGlyph": 998,
    "heightMM": 26,
    "license": {
-    "ja": "確認用",
-    "en": "For testing only"
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "利用条件を定めました。縫い目は変わりません",
+    "en": "Added terms of use. The stitches are unchanged"
    },
    "story": {
     "ja": "ご祝儀袋にかける水引を手本にした、おえかき刺繍のオリジナル書体です。紅・白・金の3本を並べて文字の形に曲げ、大文字と数字には梅を1輪添えました。お正月のほか、結婚や出産のお祝いにも。",
@@ -407,9 +407,9 @@
     "fonts/mizuhiki/preview/1.png",
     "fonts/mizuhiki/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.5/oekaki-shishu-mizuhiki-0.5.zip",
-   "size": 98150,
-   "sha256": "d5a463a7d0470012ba754ba5abeeffb130a078c9205252e62536600bac1c233d"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.6/oekaki-shishu-mizuhiki-0.6.zip",
+   "size": 98361,
+   "sha256": "fd73aecfe51aa0f2a5cb0d9620b6d29d70a116440a970f9e0132fc2f1a3a9b72"
   },
   {
    "id": "popji",
@@ -467,7 +467,7 @@
   {
    "id": "shokutaku",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "食卓",
     "en": "Table Setting"
@@ -491,12 +491,12 @@
    "stitchesPerGlyph": 440,
    "heightMM": 29,
    "license": {
-    "ja": "確認用",
-    "en": "For testing only"
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "利用条件を定めました。縫い目は変わりません",
+    "en": "Added terms of use. The stitches are unchanged"
    },
    "story": {
     "ja": "フォーク・ナイフ・スプーンを並べて組んだ、おえかき刺繍のオリジナル書体です。丸い字はお皿、i と j の点はさくらんぼ。エプロンやランチョンマット、カフェの布小物に。",
@@ -507,9 +507,9 @@
     "fonts/shokutaku/preview/1.png",
     "fonts/shokutaku/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/shokutaku-0.4/oekaki-shishu-shokutaku-0.4.zip",
-   "size": 72164,
-   "sha256": "5c0652a2f8b3a3c68714ef79f11b71354398e5e121b7935ae094049424798af1"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/shokutaku-0.5/oekaki-shishu-shokutaku-0.5.zip",
+   "size": 72379,
+   "sha256": "ae4110d11274e1ad2be02e741c49b2b77ca50f841c30c3e78c090d1134df72d8"
   },
   {
    "id": "silvergothic",
@@ -566,7 +566,7 @@
   {
    "id": "taketoume",
    "kind": "font",
-   "release": "0.5",
+   "release": "0.6",
    "name": {
     "ja": "竹と梅",
     "en": "Bamboo and Plum"
@@ -590,12 +590,12 @@
    "stitchesPerGlyph": 410,
    "heightMM": 27,
    "license": {
-    "ja": "確認用",
-    "en": "For testing only"
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "利用条件を定めました。縫い目は変わりません",
+    "en": "Added terms of use. The stitches are unchanged"
    },
    "story": {
     "ja": "門松の竹と、早春に咲く梅を組み合わせた、おえかき刺繍のオリジナル書体です。節のある竹で文字を組み、笹の葉を添えました。i と j の点も小さな梅です。",
@@ -606,9 +606,9 @@
     "fonts/taketoume/preview/1.png",
     "fonts/taketoume/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.5/oekaki-shishu-taketoume-0.5.zip",
-   "size": 77333,
-   "sha256": "35667a4187432677c729498ad9c9f2cd57efa3e37664c99eef4877e4caecf7d0"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.6/oekaki-shishu-taketoume-0.6.zip",
+   "size": 77546,
+   "sha256": "9919d6a5a0df66fbc8663533a4e06e51b87cc9203ffa0d076d6273f8449fed0d"
   },
   {
    "id": "tarot",
