@@ -93,6 +93,55 @@
    "sha256": "9e79f4316576d8b79faf7259553207ee58739d48b80c871ce76519685e48b35f"
   },
   {
+   "id": "fudemoji",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "おえかき筆文字",
+    "en": "Oekaki Brush"
+   },
+   "category": {
+    "ja": "筆文字",
+    "en": "Brush"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,307字・かな・英数字・記号（計3,605文字）",
+    "en": "3,307 kanji, kana, letters, numbers and symbols (3,605 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 932,
+   "heightMM": 20,
+   "source": {
+    "name": "Yuji Syuku",
+    "author": "Kinuta Font Factory",
+    "url": "https://github.com/Kinutafontfactory/Yuji"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "筆で書いた手の動きが残る日本語書体です。はっぴや道着、のれんなど、和の品によく合います。もとは、手書きの文字から作られた「Yuji Syuku」です。",
+    "en": "A Japanese font that keeps the movement of a hand-held brush. It suits happi coats, martial arts uniforms and noren curtains. Based on Yuji Syuku, which was made from handwritten characters."
+   },
+   "cover": "fonts/fudemoji/preview/cover.png",
+   "previews": [
+    "fonts/fudemoji/preview/1.png",
+    "fonts/fudemoji/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/fudemoji-0.1/fudemoji-0.1.zip",
+   "size": 6522463,
+   "sha256": "3cc9894893f0197f6d04d4885e2897c0fb78795c9d403aa1e1f49486e1232bf4"
+  },
+  {
    "id": "hanafuda",
    "kind": "font",
    "release": "0.3",
@@ -143,10 +192,10 @@
   {
    "id": "kanjigothic",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
-    "ja": "漢字ゴシック",
-    "en": "Kanji Gothic"
+    "ja": "おえかきゴシック",
+    "en": "Oekaki Gothic"
    },
    "category": {
     "ja": "ゴシック体",
@@ -157,11 +206,11 @@
     "en"
    ],
    "characters": {
-    "ja": "漢字3,254字・かな・英数字・記号（計3,553文字）",
-    "en": "3,254 kanji, kana, letters, numbers and symbols (3,553 in total)"
+    "ja": "漢字3,308字・かな・英数字・記号（計3,607文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 933,
+   "stitchesPerGlyph": 937,
    "heightMM": 22,
    "source": {
     "name": "Noto Sans JP",
@@ -173,8 +222,8 @@
     "en": "SIL Open Font License 1.1"
    },
    "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "名前を「おえかきゴシック」に改め、54字を加えました",
+    "en": "Renamed to Oekaki Gothic and added 54 kanji"
    },
    "story": {
     "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
@@ -185,9 +234,107 @@
     "fonts/kanjigothic/preview/1.png",
     "fonts/kanjigothic/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.1/kanjigothic-0.1.zip",
-   "size": 5419960,
-   "sha256": "14e59925ce7771d5558e9ac1ed4773627153844b545c7d29fe1af571cfde6060"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.2/kanjigothic-0.2.zip",
+   "size": 5520020,
+   "sha256": "8e58eabf6a995b231bfbb36c60d35b8867daec654e9f7308e0067aff38269347"
+  },
+  {
+   "id": "marugothic",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "おえかき丸ゴシック",
+    "en": "Oekaki Rounded Gothic"
+   },
+   "category": {
+    "ja": "丸ゴシック体",
+    "en": "Rounded"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,267字・かな・英数字・記号（計3,564文字）",
+    "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 990,
+   "heightMM": 21,
+   "source": {
+    "name": "Zen Maru Gothic",
+    "author": "Yoshimichi Ohira",
+    "url": "https://github.com/googlefonts/zen-marugothic"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "角の丸い、やさしい印象の日本語書体です。園や学校の持ちものの名前つけに向いています。漢字まで入り、画の多い字でも読める太さにしました。もとは「Zen Maru Gothic」です。",
+    "en": "A soft Japanese font with rounded corners, well suited to name labels for school and kindergarten. It includes kanji, at a weight that keeps dense characters readable. Based on Zen Maru Gothic."
+   },
+   "cover": "fonts/marugothic/preview/cover.png",
+   "previews": [
+    "fonts/marugothic/preview/1.png",
+    "fonts/marugothic/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/marugothic-0.1/marugothic-0.1.zip",
+   "size": 6153376,
+   "sha256": "2a6769d6e2761b89b0ef86d20fa865fd348c4af67954792e4b3c6da704cf5357"
+  },
+  {
+   "id": "mincho",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "おえかき明朝",
+    "en": "Oekaki Mincho"
+   },
+   "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,607文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 910,
+   "heightMM": 22,
+   "source": {
+    "name": "Shippori Mincho B1",
+    "author": "FONTDASU",
+    "url": "https://github.com/fontdasu/ShipporiMincho"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "はねや払いの美しい、あらたまった場に似合う日本語書体です。お祝いや記念の品に。細い横の線も糸が切れずに出るよう、太めの字を使いました。もとは「しっぽり明朝」です。",
+    "en": "A Japanese font with graceful hooks and sweeps for celebrations and keepsakes. A heavier weight keeps the thin horizontal strokes clear in thread. Based on Shippori Mincho."
+   },
+   "cover": "fonts/mincho/preview/cover.png",
+   "previews": [
+    "fonts/mincho/preview/1.png",
+    "fonts/mincho/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.1/mincho-0.1.zip",
+   "size": 6229713,
+   "sha256": "652205bc0aba1ea31ff1086123b4e06384f9b647ed8daee4d6660a09d47d2ac1"
   },
   {
    "id": "mizuhiki",
@@ -231,6 +378,55 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.4/mizuhiki-0.4.zip",
    "size": 98101,
    "sha256": "8d99b755ed794f4da3b3b684fc69b6edd6a5bb90bf89a89f7f586cce3fe576a1"
+  },
+  {
+   "id": "popji",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "おえかきポップ",
+    "en": "Oekaki Pop"
+   },
+   "category": {
+    "ja": "ポップ体",
+    "en": "Pop"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,600文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,600 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1006,
+   "heightMM": 26,
+   "source": {
+    "name": "Mochiy Pop One",
+    "author": "FONTDASU",
+    "url": "https://github.com/fontdasu/Mochiypop"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "太くて元気な日本語書体です。ワッペンや子どもの服で、遠くからでも目を引きます。画の多い漢字の隙間が埋まらないよう、もとの字より少しだけ細くしました。もとは「モッチーポップ」です。",
+    "en": "A bold, cheerful Japanese font that stands out on patches and children's clothes. The strokes are slightly slimmer than the original so dense kanji stay open. Based on Mochiy Pop."
+   },
+   "cover": "fonts/popji/preview/cover.png",
+   "previews": [
+    "fonts/popji/preview/1.png",
+    "fonts/popji/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.1/popji-0.1.zip",
+   "size": 6300885,
+   "sha256": "ebfb80540fd8fc0275f15e6e15002cc6acf1520ffbbbf8b249bbcaa35dbd6c5c"
   },
   {
    "id": "shokutaku",
