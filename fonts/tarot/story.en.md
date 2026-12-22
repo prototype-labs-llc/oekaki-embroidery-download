@@ -1,0 +1,1 @@
+Every letter is a card. Inside a double gold frame sits one emblem: a sun, moon, star, eye, cup, sword, coin or wheel. The letters come from Metamorphous, a typeface with a medieval manuscript feel. All emblems are original drawings.

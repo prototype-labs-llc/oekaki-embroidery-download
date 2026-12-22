@@ -1,0 +1,1 @@
+The twelve months of hanafuda, newly drawn: pine, plum, cherry, wisteria, iris, peony, bush clover, moon, chrysanthemum, maple, willow and paulownia. Numbers follow the months, so 1 is pine and 2 is plum. The letters come from Potta One, a lively brush-style typeface.
