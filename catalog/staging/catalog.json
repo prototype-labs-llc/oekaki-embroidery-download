@@ -717,7 +717,7 @@
   {
    "id": "yukiboushi",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "ゆきぼうし",
     "en": "Snow Cap"
@@ -738,7 +738,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 676,
+   "stitchesPerGlyph": 760,
    "heightMM": 22,
    "source": {
     "name": "Fredoka",
@@ -750,8 +750,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "青い文字の縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching in the letters, so less fabric shows through"
    },
    "story": {
     "ja": "丸くて太い英字書体「Fredoka」に、雪を積もらせました。上を向いた縁にだけ雪が残り、ところどころ少し垂れています。1文字ずつ、紺の文字を縫ってから白い雪を重ねます。",
@@ -762,9 +762,9 @@
     "fonts/yukiboushi/preview/1.png",
     "fonts/yukiboushi/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.4/oekaki-shishu-yukiboushi-0.4.zip",
-   "size": 129718,
-   "sha256": "8bc544070f8060a062db91f3fb082f9cedad6c7daaae12101afd107bcdeb236c"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.5/oekaki-shishu-yukiboushi-0.5.zip",
+   "size": 139349,
+   "sha256": "dd6d3a2c29eec65b2251e9203b6ce4883554c6f65511e0778f998830bc0b5ebc"
   },
   {
    "id": "yukimoyo",
