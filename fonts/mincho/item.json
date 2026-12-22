@@ -32,8 +32,8 @@
     "url": "https://github.com/fontdasu/ShipporiMincho"
   },
   "license": {
-    "ja": "SIL Open Font License 1.1",
-    "en": "SIL Open Font License 1.1"
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
     "ja": "正式名称を付けました。縫い目は変わりません",

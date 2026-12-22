@@ -9,6 +9,7 @@ status  staging   確認用の目録だけに出す。前の版が本番にあ�
         retired   どちらにも出さない
 """
 import hashlib, json, pathlib, sys, urllib.request, zipfile, io
+from concurrent.futures import ThreadPoolExecutor
 
 root = pathlib.Path(__file__).resolve().parent.parent
 repo = "https://github.com/prototype-labs-llc/oekaki-embroidery-download"
@@ -48,8 +49,10 @@ def write(path, items):
 live_path = root / "catalog/catalog.json"
 before = {i["id"]: i for i in read(live_path)["items"]}
 live, staging = [], []
-for folder in sorted(p.parent for p in root.glob("fonts/*/item.json")):
-    item = entry(folder)
+folders = sorted(p.parent for p in root.glob("fonts/*/item.json"))
+with ThreadPoolExecutor(6) as pool:
+    entries = list(pool.map(entry, folders))
+for folder, item in zip(folders, entries):
     status = item.pop("status")
     if status not in ("staging", "published", "retired"):
         sys.exit(f"{folder.name}: status が不正です")
