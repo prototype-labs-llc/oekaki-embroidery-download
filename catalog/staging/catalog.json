@@ -45,6 +45,54 @@
    "sha256": "7270c899e553a19b9fc8c735cf65affa617fe0f0f28433a92b9abb324ba6e40c"
   },
   {
+   "id": "cartoon",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "カートゥーン",
+    "en": "Cartoon Title"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 1292,
+   "heightMM": 22,
+   "source": {
+    "name": "Chango",
+    "author": "Fontstage",
+    "url": "https://fonts.google.com/specimen/Chango"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "1940年代のアメリカのアニメ映画を思わせる題字です。太い字を1文字ずつ跳ねるように傾け、黒い縁と影、左上のつやを付けました。もとは、まるまるとした英字書体「Chango」です。",
+    "en": "Lettering in the spirit of 1940s American cartoon title cards. Chunky letters bounce and tilt, with a black outline, a deep shadow and a shine at the upper left. Based on Chango, a plump display typeface."
+   },
+   "cover": "fonts/cartoon/preview/cover.png",
+   "previews": [
+    "fonts/cartoon/preview/1.png",
+    "fonts/cartoon/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.1/cartoon-0.1.zip",
+   "size": 159591,
+   "sha256": "9f6780f609f4398e8bd6a81ef4d0d70a0e6de77ac8dc0c264ce68057b732eafb"
+  },
+  {
    "id": "hanafuda",
    "kind": "font",
    "release": "0.1",
@@ -268,6 +316,54 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.1/tarot-0.1.zip",
    "size": 107684,
    "sha256": "36415c6bf026b7eb17bd3597ffbe11982308f6d1d87b4e11092a26644f9b92d5"
+  },
+  {
+   "id": "typewriter",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "タイプライター",
+    "en": "Typewriter"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 494,
+   "heightMM": 19,
+   "source": {
+    "name": "Courier Prime",
+    "author": "Alan Dague-Greene",
+    "url": "https://github.com/quoteunquoteapps/CourierPrime"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "紙に打った手紙のような書体です。1文字ごとに高さと傾きを少しずらし、インクの濃さで変わる線の太さもまねました。黒1色で、糸切りもほとんどありません。もとは、映画の脚本のために作られた「Courier Prime」です。",
+    "en": "Letters struck onto paper. Each one sits slightly high, low or tilted, and strokes vary in weight as if the ink were uneven. It sews in one color with almost no trims. Based on Courier Prime, a typeface made for screenplays."
+   },
+   "cover": "fonts/typewriter/preview/cover.png",
+   "previews": [
+    "fonts/typewriter/preview/1.png",
+    "fonts/typewriter/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.1/typewriter-0.1.zip",
+   "size": 79358,
+   "sha256": "dcab41c9376c35d35e16ba1970a96ec11b0f487532fc21baa74bb8b6a69222bb"
   },
   {
    "id": "yukiboushi",
