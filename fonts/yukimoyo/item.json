@@ -2,7 +2,7 @@
   "id": "yukimoyo",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "雪もよう",
     "en": "Snowflake Slab"
@@ -19,7 +19,7 @@
     "en": "A–Z, a–z and 0–9 (62 characters)"
   },
   "colors": 2,
-  "stitchesPerGlyph": 1226,
+  "stitchesPerGlyph": 1155,
   "heightMM": 23,
   "source": {
     "name": "Alfa Slab One",
@@ -31,7 +31,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "糸が集まりすぎる所を減らしました",
+    "en": "Reduced thread build-up where many stitches met"
   }
 }

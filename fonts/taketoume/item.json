@@ -2,7 +2,7 @@
   "id": "taketoume",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "竹と梅",
     "en": "Bamboo and Plum"
@@ -19,14 +19,14 @@
     "en": "A–Z, a–z and 0–9 (62 characters)"
   },
   "colors": 3,
-  "stitchesPerGlyph": 475,
+  "stitchesPerGlyph": 466,
   "heightMM": 27,
   "license": {
     "ja": "確認用",
     "en": "For testing only"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "糸が集まりすぎる所を減らしました",
+    "en": "Reduced thread build-up where many stitches met"
   }
 }
