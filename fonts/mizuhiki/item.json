@@ -1,0 +1,32 @@
+{
+  "id": "mizuhiki",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "水引",
+    "en": "Mizuhiki"
+  },
+  "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+  },
+  "languages": [
+    "en"
+  ],
+  "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+  },
+  "colors": 3,
+  "stitchesPerGlyph": 1132,
+  "heightMM": 26,
+  "license": {
+    "ja": "確認用",
+    "en": "For testing only"
+  },
+  "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+  }
+}

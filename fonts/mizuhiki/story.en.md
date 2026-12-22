@@ -1,0 +1,1 @@
+An original font inspired by mizuhiki, the cords tied around Japanese gift envelopes. Red, white and gold cords run side by side, and each capital and number carries a plum blossom. For New Year, weddings and new babies.

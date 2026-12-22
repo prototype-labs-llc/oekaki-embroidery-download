@@ -1,0 +1,37 @@
+{
+  "id": "yukimoyo",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "雪もよう",
+    "en": "Snowflake Slab"
+  },
+  "category": {
+    "ja": "どっしり",
+    "en": "Bold"
+  },
+  "languages": [
+    "en"
+  ],
+  "characters": {
+    "ja": "英字の大文字・小文字と数字（62文字）",
+    "en": "A–Z, a–z and 0–9 (62 characters)"
+  },
+  "colors": 2,
+  "stitchesPerGlyph": 1226,
+  "heightMM": 23,
+  "source": {
+    "name": "Alfa Slab One",
+    "author": "JM Solé",
+    "url": "http://www.jmsole.cl"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+  },
+  "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+  }
+}

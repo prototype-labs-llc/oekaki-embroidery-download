@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""fonts/*/item.json から目録と README の一覧を作る。
+
+ZIP は Releases から実際に取って、大きさと SHA-256 を記録する。
+まだ置いていない ZIP があれば止まるので、取れない書体が目録に載ることはない。
+
+status  staging   確認用の目録だけに出す。前の版が本番にあれば、本番はそのまま残す
+        published 両方に出す
+        retired   どちらにも出さない
+"""
+import hashlib, json, pathlib, sys, urllib.request, zipfile, io
+
+root = pathlib.Path(__file__).resolve().parent.parent
+repo = "https://github.com/prototype-labs-llc/oekaki-embroidery-download"
+language = {"ja": "日本語", "en": "英字", "ko": "韓国語"}
+
+
+def read(path):
+    return json.loads(path.read_text()) if path.exists() else {"format": 1, "items": []}
+
+
+def entry(folder):
+    item = json.loads((folder / "item.json").read_text())
+    if item["id"] != folder.name:
+        sys.exit(f"{folder}: id とフォルダ名が違います")
+    tag = f'{item["id"]}-{item["release"]}'
+    url = f"{repo}/releases/download/{tag}/{tag}.zip"
+    data = urllib.request.urlopen(url, timeout=60).read()
+    info = json.loads(zipfile.ZipFile(io.BytesIO(data)).read("font.json"))
+    if (info.get("id"), info.get("release")) != (item["id"], item["release"]):
+        sys.exit(f"{tag}: ZIP の中の id・版が item.json と違います")
+    images = sorted(p for p in (folder / "preview").glob("*.png") if p.name != "cover.png")
+    item["story"] = {k: (folder / f"story.{k}.md").read_text().strip() for k in ("ja", "en")}
+    item["cover"] = str((folder / "preview/cover.png").relative_to(root))
+    item["previews"] = [str(p.relative_to(root)) for p in images]
+    for p in [item["cover"], *item["previews"]]:
+        if not (root / p).exists():
+            sys.exit(f"{p} がありません")
+    item["url"], item["size"], item["sha256"] = url, len(data), hashlib.sha256(data).hexdigest()
+    return item
+
+
+def write(path, items):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"format": 1, "items": items}, ensure_ascii=False, indent=1) + "\n")
+
+
+live_path = root / "catalog/catalog.json"
+before = {i["id"]: i for i in read(live_path)["items"]}
+live, staging = [], []
+for folder in sorted(p.parent for p in root.glob("fonts/*/item.json")):
+    item = entry(folder)
+    status = item.pop("status")
+    if status not in ("staging", "published", "retired"):
+        sys.exit(f"{folder.name}: status が不正です")
+    if status == "retired":
+        continue
+    staging.append(item)
+    if status == "published":
+        live.append(item)
+    elif item["id"] in before:
+        live.append(before[item["id"]])
+write(live_path, live)
+write(root / "catalog/staging/catalog.json", staging)
+
+rows = ["いまは準備中で、正式に配布しているものはまだありません。"] if not live else ["| 書体 | 言語 | 版 |", "|---|---|---|"] + [
+    f'| [{i["name"]["ja"]}]({i["url"]}) | {"・".join(language.get(x, x) for x in i["languages"])} | {i["release"]} |' for i in live]
+readme = root / "README.md"
+text = readme.read_text()
+a, b = "<!-- 一覧(自動) -->", "<!-- /一覧 -->"
+head, rest = text.split(a)
+readme.write_text(head + a + "\n" + "\n".join(rows) + "\n" + b + rest.split(b)[1])
+print("本番", [i["id"] for i in live], "確認用", [i["id"] for i in staging])
