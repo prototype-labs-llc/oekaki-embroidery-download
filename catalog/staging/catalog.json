@@ -141,6 +141,55 @@
    "sha256": "4700030fd6e552f9fb0606cd3e0d0dd29eb6f030f9d57accfa299c7dd1bb45e2"
   },
   {
+   "id": "kanjigothic",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "漢字ゴシック",
+    "en": "Kanji Gothic"
+   },
+   "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,254字・かな・英数字・記号（計3,553文字）",
+    "en": "3,254 kanji, kana, letters, numbers and symbols (3,553 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 933,
+   "heightMM": 22,
+   "source": {
+    "name": "Noto Sans JP",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+JP"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
+    "en": "A Japanese font with full kanji coverage for names and messages, including every jōyō character and nearly all kanji approved for names. Slanted stitches give each stroke a soft shine, and the weight keeps even dense kanji open. Based on Noto Sans JP, a widely used and highly readable typeface."
+   },
+   "cover": "fonts/kanjigothic/preview/cover.png",
+   "previews": [
+    "fonts/kanjigothic/preview/1.png",
+    "fonts/kanjigothic/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.1/kanjigothic-0.1.zip",
+   "size": 5419960,
+   "sha256": "14e59925ce7771d5558e9ac1ed4773627153844b545c7d29fe1af571cfde6060"
+  },
+  {
    "id": "mizuhiki",
    "kind": "font",
    "release": "0.4",
