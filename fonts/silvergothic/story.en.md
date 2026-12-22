@@ -1,0 +1,1 @@
+Heavy blackletter in the spirit of carved silver jewelry. A black rim holds a silver face, with light at the upper left and shadow at the lower right for a chiseled look. Based on UnifrakturCook, a typeface rooted in medieval manuscripts.
