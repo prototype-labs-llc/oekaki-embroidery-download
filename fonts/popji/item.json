@@ -2,10 +2,14 @@
   "id": "popji",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
-    "ja": "おえかきポップ",
-    "en": "Oekaki Pop"
+    "ja": "ポップ",
+    "en": "Pop"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-ポップ",
+    "en": "Oekaki Embroidery - Pop"
   },
   "category": {
     "ja": "ポップ体",
@@ -32,7 +36,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "正式名称を付けました。縫い目は変わりません",
+    "en": "Added an official name. The stitches are unchanged"
   }
 }

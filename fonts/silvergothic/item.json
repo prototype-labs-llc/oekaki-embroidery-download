@@ -2,10 +2,14 @@
   "id": "silvergothic",
   "kind": "font",
   "status": "staging",
-  "release": "0.2",
+  "release": "0.3",
   "name": {
     "ja": "シルバーゴシック",
     "en": "Silver Blackletter"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-シルバーゴシック",
+    "en": "Oekaki Embroidery - Silver Blackletter"
   },
   "category": {
     "ja": "重厚",
@@ -31,7 +35,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "ZIP に入る案内文を加えました",
-    "en": "Added a README in the ZIP"
+    "ja": "正式名称を付けました。縫い目は変わりません",
+    "en": "Added an official name. The stitches are unchanged"
   }
 }

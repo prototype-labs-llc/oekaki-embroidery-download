@@ -24,7 +24,7 @@ def entry(folder):
     if item["id"] != folder.name:
         sys.exit(f"{folder}: id とフォルダ名が違います")
     tag = f'{item["id"]}-{item["release"]}'
-    url = f"{repo}/releases/download/{tag}/{tag}.zip"
+    url = f"{repo}/releases/download/{tag}/oekaki-shishu-{tag}.zip"
     data = urllib.request.urlopen(url, timeout=60).read()
     info = json.loads(zipfile.ZipFile(io.BytesIO(data)).read("font.json"))
     if (info.get("id"), info.get("release")) != (item["id"], item["release"]):
@@ -64,7 +64,7 @@ write(live_path, live)
 write(root / "catalog/staging/catalog.json", staging)
 
 rows = ["いまは準備中で、正式に配布しているものはまだありません。"] if not live else ["| 書体 | 言語 | 版 |", "|---|---|---|"] + [
-    f'| [{i["name"]["ja"]}]({i["url"]}) | {"・".join(language.get(x, x) for x in i["languages"])} | {i["release"]} |' for i in live]
+    f'| [{i["officialName"]["ja"]}]({i["url"]}) | {"・".join(language.get(x, x) for x in i["languages"])} | {i["release"]} |' for i in live]
 readme = root / "README.md"
 text = readme.read_text()
 a, b = "<!-- 一覧(自動) -->", "<!-- /一覧 -->"

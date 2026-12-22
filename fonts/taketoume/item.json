@@ -2,10 +2,14 @@
   "id": "taketoume",
   "kind": "font",
   "status": "staging",
-  "release": "0.4",
+  "release": "0.5",
   "name": {
     "ja": "竹と梅",
     "en": "Bamboo and Plum"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-竹と梅",
+    "en": "Oekaki Embroidery - Bamboo and Plum"
   },
   "category": {
     "ja": "飾り",
@@ -26,7 +30,7 @@
     "en": "For testing only"
   },
   "changes": {
-    "ja": "記号17種と、ZIP に入る案内文を加えました",
-    "en": "Added 17 symbols and a README in the ZIP"
+    "ja": "正式名称を付けました。縫い目は変わりません",
+    "en": "Added an official name. The stitches are unchanged"
   }
 }

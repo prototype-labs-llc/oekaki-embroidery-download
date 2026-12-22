@@ -2,10 +2,14 @@
   "id": "mincho",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
-    "ja": "おえかき明朝",
-    "en": "Oekaki Mincho"
+    "ja": "明朝",
+    "en": "Mincho"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-明朝",
+    "en": "Oekaki Embroidery - Mincho"
   },
   "category": {
     "ja": "明朝体",
@@ -32,7 +36,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "正式名称を付けました。縫い目は変わりません",
+    "en": "Added an official name. The stitches are unchanged"
   }
 }

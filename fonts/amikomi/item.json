@@ -2,10 +2,14 @@
   "id": "amikomi",
   "kind": "font",
   "status": "staging",
-  "release": "0.3",
+  "release": "0.4",
   "name": {
     "ja": "編みこみ",
     "en": "Cozy Knit"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-編みこみ",
+    "en": "Oekaki Embroidery - Cozy Knit"
   },
   "category": {
     "ja": "模様",
@@ -26,7 +30,7 @@
     "en": "For testing only"
   },
   "changes": {
-    "ja": "記号17種と、ZIP に入る案内文を加えました",
-    "en": "Added 17 symbols and a README in the ZIP"
+    "ja": "正式名称を付けました。縫い目は変わりません",
+    "en": "Added an official name. The stitches are unchanged"
   }
 }
