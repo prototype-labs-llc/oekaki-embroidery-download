@@ -1,0 +1,1 @@
+Lettering in the spirit of 1940s American cartoon title cards. Chunky letters bounce and tilt, with a black outline, a deep shadow and a shine at the upper left. Based on Chango, a plump display typeface.
