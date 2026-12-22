@@ -227,6 +227,54 @@
    "sha256": "3290db660eb9d2b89a318b14aaf584200e96dd048e851df542e35ad5c9a99aad"
   },
   {
+   "id": "silvergothic",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "シルバーゴシック",
+    "en": "Silver Blackletter"
+   },
+   "category": {
+    "ja": "重厚",
+    "en": "Blackletter"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 4,
+   "stitchesPerGlyph": 1565,
+   "heightMM": 33,
+   "source": {
+    "name": "UnifrakturCook",
+    "author": "j. 'mach' wust, Peter Wiegel",
+    "url": "https://github.com/googlefonts/unifrakturcook"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1",
+    "en": "SIL Open Font License 1.1"
+   },
+   "changes": {
+    "ja": "確認用の最初の版",
+    "en": "First test version"
+   },
+   "story": {
+    "ja": "銀細工のアクセサリーを思わせる、重厚なブラックレターです。黒い縁の中を銀で埋め、左上に光、右下に影を入れて、彫ったような厚みを出しました。もとは、中世の写本の文字を受け継ぐ英字書体「UnifrakturCook」です。",
+    "en": "Heavy blackletter in the spirit of carved silver jewelry. A black rim holds a silver face, with light at the upper left and shadow at the lower right for a chiseled look. Based on UnifrakturCook, a typeface rooted in medieval manuscripts."
+   },
+   "cover": "fonts/silvergothic/preview/cover.png",
+   "previews": [
+    "fonts/silvergothic/preview/1.png",
+    "fonts/silvergothic/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.1/silvergothic-0.1.zip",
+   "size": 218717,
+   "sha256": "563fe55bf0caceee00db81aa178bc92800e68d155460e54a685dcf2c02b2452c"
+  },
+  {
    "id": "taketoume",
    "kind": "font",
    "release": "0.3",
