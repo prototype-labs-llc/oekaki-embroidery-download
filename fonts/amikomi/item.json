@@ -2,7 +2,7 @@
   "id": "amikomi",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "編みこみ",
     "en": "Cozy Knit"
@@ -15,18 +15,18 @@
     "en"
   ],
   "characters": {
-    "ja": "英字の大文字・小文字と数字（62文字）",
-    "en": "A–Z, a–z and 0–9 (62 characters)"
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 381,
+  "stitchesPerGlyph": 342,
   "heightMM": 18,
   "license": {
     "ja": "確認用",
     "en": "For testing only"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "記号17種（! ? & . , ' \" - + ( ) / : # @ ♥ ★）を加えました",
+    "en": "Added 17 symbols: ! ? & . , ' \" - + ( ) / : # @ ♥ ★"
   }
 }

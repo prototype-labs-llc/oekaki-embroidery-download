@@ -2,7 +2,7 @@
   "id": "hanafuda",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "花札",
     "en": "Hanafuda"
@@ -15,11 +15,11 @@
     "en"
   ],
   "characters": {
-    "ja": "英字の大文字・小文字と数字（62文字）",
-    "en": "A–Z, a–z and 0–9 (62 characters)"
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
   },
   "colors": 5,
-  "stitchesPerGlyph": 1814,
+  "stitchesPerGlyph": 1799,
   "heightMM": 43,
   "source": {
     "name": "Potta One",
@@ -31,7 +31,7 @@
     "en": "SIL Open Font License 1.1"
   },
   "changes": {
-    "ja": "確認用の最初の版",
-    "en": "First test version"
+    "ja": "記号17種（! ? & . , ' \" - + ( ) / : # @ ♥ ★）を加えました",
+    "en": "Added 17 symbols: ! ? & . , ' \" - + ( ) / : # @ ♥ ★"
   }
 }
