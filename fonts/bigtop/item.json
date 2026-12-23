@@ -2,7 +2,7 @@
   "id": "bigtop",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "サーカス",
     "en": "Big Top"
@@ -23,8 +23,8 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
   },
   "colors": 2,
-  "stitchesPerGlyph": 1212,
-  "heightMM": 21,
+  "stitchesPerGlyph": 1239,
+  "heightMM": 22,
   "maker": "Prototype Labs LLC",
   "source": {
     "name": "Bowlby One",
@@ -36,7 +36,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "文字の外側の縁を 1.2mm に広げました。布が少しずれても縁が途切れにくくなります",
+    "en": "Widened the outer outline to 1.2 mm, so it stays unbroken even if the fabric shifts a little"
   }
 }
