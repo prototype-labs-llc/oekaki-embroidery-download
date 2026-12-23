@@ -51,7 +51,7 @@
   {
    "id": "cartoon",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "カートゥーン",
     "en": "Cartoon Title"
@@ -72,7 +72,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 3,
-   "stitchesPerGlyph": 1201,
+   "stitchesPerGlyph": 1387,
    "heightMM": 22,
    "source": {
     "name": "Chango",
@@ -84,8 +84,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "1940年代のアメリカのアニメ映画を思わせる題字です。太い字を1文字ずつ跳ねるように傾け、黒い縁と影、左上のつやを付けました。もとは、まるまるとした英字書体「Chango」です。",
@@ -96,14 +96,14 @@
     "fonts/cartoon/preview/1.png",
     "fonts/cartoon/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.4/oekaki-shishu-cartoon-0.4.zip",
-   "size": 199454,
-   "sha256": "26296af9d2e764b864cc6a6a3a5699ca3df81958a883342a439d1a9640eab050"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.5/oekaki-shishu-cartoon-0.5.zip",
+   "size": 217127,
+   "sha256": "feacb6edf1834696dfb32bde0c20c4ee864b2243b80703b17a6168eeb06cb458"
   },
   {
    "id": "fudemoji",
    "kind": "font",
-   "release": "0.2",
+   "release": "0.3",
    "name": {
     "ja": "筆文字",
     "en": "Brush"
@@ -125,7 +125,7 @@
     "en": "3,307 kanji, kana, letters, numbers and symbols (3,605 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 932,
+   "stitchesPerGlyph": 1076,
    "heightMM": 20,
    "source": {
     "name": "Yuji Syuku",
@@ -137,8 +137,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "筆で書いた手の動きが残る日本語書体です。はっぴや道着、のれんなど、和の品によく合います。もとは、手書きの文字から作られた「Yuji Syuku」です。",
@@ -149,14 +149,14 @@
     "fonts/fudemoji/preview/1.png",
     "fonts/fudemoji/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/fudemoji-0.2/oekaki-shishu-fudemoji-0.2.zip",
-   "size": 6522508,
-   "sha256": "07ee58a06c5e0f402ba1d44ac69fe3b43661443b02f19016525fc8d97a2b1fc0"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/fudemoji-0.3/oekaki-shishu-fudemoji-0.3.zip",
+   "size": 7084789,
+   "sha256": "6b9f154041452c4919899ccfff128599020682114b769b22f6530743075d293f"
   },
   {
    "id": "hanafuda",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "花札",
     "en": "Hanafuda"
@@ -177,7 +177,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 5,
-   "stitchesPerGlyph": 1799,
+   "stitchesPerGlyph": 1849,
    "heightMM": 43,
    "source": {
     "name": "Potta One",
@@ -189,8 +189,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "松に始まり桐に終わる、花札の12か月の草花を1枚ずつ描き起こしました。A から順に、松・梅・桜・藤・菖蒲・牡丹・萩・月・菊・紅葉・柳・桐。数字も月に合わせていて、1は松、2は梅です。文字は、筆の勢いがある書体「Potta One」がもとです。",
@@ -201,14 +201,14 @@
     "fonts/hanafuda/preview/1.png",
     "fonts/hanafuda/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanafuda-0.4/oekaki-shishu-hanafuda-0.4.zip",
-   "size": 160824,
-   "sha256": "4e19a51e955024602a5d6a7e4ff00137b6f2028582face49b94ae9627df46e08"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanafuda-0.5/oekaki-shishu-hanafuda-0.5.zip",
+   "size": 166033,
+   "sha256": "0b5abed4f77b867d15ddbef184574db23897a8b0031202a789bb5c8dbc8617c2"
   },
   {
    "id": "kanjigothic",
    "kind": "font",
-   "release": "0.3",
+   "release": "0.4",
    "name": {
     "ja": "ゴシック",
     "en": "Gothic"
@@ -230,7 +230,7 @@
     "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 937,
+   "stitchesPerGlyph": 1107,
    "heightMM": 22,
    "source": {
     "name": "Noto Sans JP",
@@ -242,8 +242,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
@@ -254,14 +254,14 @@
     "fonts/kanjigothic/preview/1.png",
     "fonts/kanjigothic/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.3/oekaki-shishu-kanjigothic-0.3.zip",
-   "size": 5520060,
-   "sha256": "ca0a3e3ad9032794b6ff6705a2d2d8915d12c97d41dea600b3ff2f9dce943e4b"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.4/oekaki-shishu-kanjigothic-0.4.zip",
+   "size": 5929241,
+   "sha256": "e158e83637c343b340a17cc2292cef1880b6a21912f50ccc7f3384e3cecf0933"
   },
   {
    "id": "marugothic",
    "kind": "font",
-   "release": "0.2",
+   "release": "0.3",
    "name": {
     "ja": "丸ゴシック",
     "en": "Rounded Gothic"
@@ -283,7 +283,7 @@
     "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 990,
+   "stitchesPerGlyph": 1144,
    "heightMM": 21,
    "source": {
     "name": "Zen Maru Gothic",
@@ -295,8 +295,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "角の丸い、やさしい印象の日本語書体です。園や学校の持ちものの名前つけに向いています。漢字まで入り、画の多い字でも読める太さにしました。もとは「Zen Maru Gothic」です。",
@@ -307,14 +307,14 @@
     "fonts/marugothic/preview/1.png",
     "fonts/marugothic/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/marugothic-0.2/oekaki-shishu-marugothic-0.2.zip",
-   "size": 6153424,
-   "sha256": "4af839e66265423047c0da55294b5d6004f3784c30b548fd6683c092b2c6698e"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/marugothic-0.3/oekaki-shishu-marugothic-0.3.zip",
+   "size": 6621428,
+   "sha256": "2b51226cd0349633f6c8886add6942f0c27a5e0b4e77bc906ec390e5b4229031"
   },
   {
    "id": "mincho",
    "kind": "font",
-   "release": "0.2",
+   "release": "0.3",
    "name": {
     "ja": "明朝",
     "en": "Mincho"
@@ -336,7 +336,7 @@
     "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 910,
+   "stitchesPerGlyph": 1071,
    "heightMM": 22,
    "source": {
     "name": "Shippori Mincho B1",
@@ -348,8 +348,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "はねや払いの美しい、あらたまった場に似合う日本語書体です。お祝いや記念の品に。細い横の線も糸が切れずに出るよう、太めの字を使いました。もとは「しっぽり明朝」です。",
@@ -360,9 +360,9 @@
     "fonts/mincho/preview/1.png",
     "fonts/mincho/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.2/oekaki-shishu-mincho-0.2.zip",
-   "size": 6229748,
-   "sha256": "b73af84739795d3981e3fc266c0f25afc7c85f8dfeee33c326450ecb9a1a5ade"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.3/oekaki-shishu-mincho-0.3.zip",
+   "size": 6826900,
+   "sha256": "48866d29ba5a3cb881c052641c32db4c2efc31deb22af93c9190a5cc9a863d19"
   },
   {
    "id": "mizuhiki",
@@ -414,7 +414,7 @@
   {
    "id": "popji",
    "kind": "font",
-   "release": "0.2",
+   "release": "0.3",
    "name": {
     "ja": "ポップ",
     "en": "Pop"
@@ -436,7 +436,7 @@
     "en": "3,308 kanji, kana, letters, numbers and symbols (3,600 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 1006,
+   "stitchesPerGlyph": 1173,
    "heightMM": 26,
    "source": {
     "name": "Mochiy Pop One",
@@ -448,8 +448,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "太くて元気な日本語書体です。ワッペンや子どもの服で、遠くからでも目を引きます。画の多い漢字の隙間が埋まらないよう、もとの字より少しだけ細くしました。もとは「モッチーポップ」です。",
@@ -460,9 +460,9 @@
     "fonts/popji/preview/1.png",
     "fonts/popji/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.2/oekaki-shishu-popji-0.2.zip",
-   "size": 6300921,
-   "sha256": "b90be5549d7fc4c1b75bef032ec1e6d2d52fca460e1293c9f39d2aa3240363e6"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.3/oekaki-shishu-popji-0.3.zip",
+   "size": 6853999,
+   "sha256": "15e9f94374ef12eba63c525a281385113730413ae2097f242021965fc60a4a31"
   },
   {
    "id": "shokutaku",
@@ -514,7 +514,7 @@
   {
    "id": "silvergothic",
    "kind": "font",
-   "release": "0.3",
+   "release": "0.4",
    "name": {
     "ja": "シルバーゴシック",
     "en": "Silver Blackletter"
@@ -535,7 +535,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 4,
-   "stitchesPerGlyph": 1565,
+   "stitchesPerGlyph": 1744,
    "heightMM": 33,
    "source": {
     "name": "UnifrakturCook",
@@ -547,8 +547,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "銀細工のアクセサリーを思わせる、重厚なブラックレターです。黒い縁の中を銀で埋め、左上に光、右下に影を入れて、彫ったような厚みを出しました。もとは、中世の写本の文字を受け継ぐ英字書体「UnifrakturCook」です。",
@@ -559,9 +559,9 @@
     "fonts/silvergothic/preview/1.png",
     "fonts/silvergothic/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.3/oekaki-shishu-silvergothic-0.3.zip",
-   "size": 219712,
-   "sha256": "54b9f0dd712317dc59f20049ae5ff0def2d9fdc064579d4a30b66d3b5fc6d897"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.4/oekaki-shishu-silvergothic-0.4.zip",
+   "size": 232504,
+   "sha256": "8f2f3e5517cf5115930d237a25dc0c777cfa235824df2b6df32179eeb6844cf4"
   },
   {
    "id": "taketoume",
@@ -613,7 +613,7 @@
   {
    "id": "tarot",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "タロット",
     "en": "Tarot"
@@ -634,7 +634,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1881,
+   "stitchesPerGlyph": 1933,
    "heightMM": 43,
    "source": {
     "name": "Metamorphous",
@@ -646,8 +646,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "1文字を1枚の札に見立てました。金の二重枠の中に、太陽・月・星・目・杯・剣・金貨・車輪などの印がひとつずつ入ります。文字は、中世の写本を思わせる英字書体「Metamorphous」がもとです。印はすべて描き起こしました。",
@@ -658,14 +658,14 @@
     "fonts/tarot/preview/1.png",
     "fonts/tarot/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.4/oekaki-shishu-tarot-0.4.zip",
-   "size": 136566,
-   "sha256": "8133e8f06553d1ac06bab18b3f2ca5ad11295aff024042400e7eb7aa4384f34a"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.5/oekaki-shishu-tarot-0.5.zip",
+   "size": 141918,
+   "sha256": "69a43c2d1331aeaf264af4101b51a5d30f830b1f0682233d4911963778d4bae1"
   },
   {
    "id": "typewriter",
    "kind": "font",
-   "release": "0.4",
+   "release": "0.5",
    "name": {
     "ja": "タイプライター",
     "en": "Typewriter"
@@ -686,7 +686,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 445,
+   "stitchesPerGlyph": 519,
    "heightMM": 19,
    "source": {
     "name": "Courier Prime",
@@ -698,8 +698,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "紙に打った手紙のような書体です。1文字ごとに高さと傾きを少しずらし、インクの濃さで変わる線の太さもまねました。黒1色で、糸切りもほとんどありません。もとは、映画の脚本のために作られた「Courier Prime」です。",
@@ -710,9 +710,9 @@
     "fonts/typewriter/preview/1.png",
     "fonts/typewriter/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.4/oekaki-shishu-typewriter-0.4.zip",
-   "size": 97599,
-   "sha256": "6e3dcc6cc253486b9cc2f5c35952ca69dc274563598730ecf3d959376c7c0a85"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.5/oekaki-shishu-typewriter-0.5.zip",
+   "size": 105308,
+   "sha256": "d4b5ab960778924d9417f411f1fee3b6e38b02023d1b8678dfe1bf2ce539cfed"
   },
   {
    "id": "yukiboushi",
@@ -769,7 +769,7 @@
   {
    "id": "yukimoyo",
    "kind": "font",
-   "release": "0.5",
+   "release": "0.6",
    "name": {
     "ja": "雪もよう",
     "en": "Snowflake Slab"
@@ -790,7 +790,7 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1056,
+   "stitchesPerGlyph": 1171,
    "heightMM": 23,
    "source": {
     "name": "Alfa Slab One",
@@ -802,8 +802,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
    },
    "story": {
     "ja": "どっしりした英字書体「Alfa Slab One」に、雪の結晶をちりばめました。結晶は文字の幅に合わせて大きさを変えています。針数が多めなので、大きなワッペンやバッグに向いています。",
@@ -814,9 +814,9 @@
     "fonts/yukimoyo/preview/1.png",
     "fonts/yukimoyo/preview/2.png"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukimoyo-0.5/oekaki-shishu-yukimoyo-0.5.zip",
-   "size": 166191,
-   "sha256": "5b666559e33ef1502dd9ba3f1b5c10be4e2585d3dc31b473f26643254b218345"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukimoyo-0.6/oekaki-shishu-yukimoyo-0.6.zip",
+   "size": 177703,
+   "sha256": "f5fa0489dc9f6c11adb00e5661a5fd77597229af1a903a4c79930aa11c0020a6"
   }
  ]
 }
