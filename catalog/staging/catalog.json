@@ -50,6 +50,112 @@
    "sha256": "51dbd234d26abc4e05206d022ee130a5c402fd58d675df14ddbc00ad8db37108"
   },
   {
+   "id": "bigtop",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "サーカス",
+    "en": "Big Top"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-サーカス",
+    "en": "Oekaki Embroidery - Big Top"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1212,
+   "heightMM": 21,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Bowlby One",
+    "author": "Vernon Adams",
+    "url": "https://fonts.google.com/specimen/Bowlby+One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "サーカスの貼り紙のような、横にどっしり広い題字です。黄色い字に紺の縁を付け、1文字ずつ少し跳ねるように並べました。もとは、昔の活字の見本から起こした英字書体「Bowlby One」です。",
+    "en": "Wide, weighty lettering like a circus poster. Yellow letters with a navy outline bounce gently along the line. Based on Bowlby One, a typeface drawn from old type samples."
+   },
+   "cover": "fonts/bigtop/preview/cover.png",
+   "previews": [
+    "fonts/bigtop/preview/1.png",
+    "fonts/bigtop/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.1/oekaki-shishu-bigtop-0.1.zip",
+   "size": 189099,
+   "sha256": "fd1be0a243add2ed3e059d20d537dd5f8fc81f926af83df49cb240a0937c7f53"
+  },
+  {
+   "id": "bubblegum",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "バブルガム",
+    "en": "Bubblegum"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-バブルガム",
+    "en": "Oekaki Embroidery - Bubblegum"
+   },
+   "category": {
+    "ja": "まるい",
+    "en": "Round"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1133,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Cherry Bomb One",
+    "author": "Satsuyako",
+    "url": "https://github.com/satsuyako/CherryBomb"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "ふくらませた風船ガムのような、まるまるとした題字です。ピンクの字を紫の縁で囲みました。子どもの服やポーチに。もとは、丸くてかわいい書体「Cherry Bomb One」です。",
+    "en": "Puffy letters like blown bubblegum, in pink with a purple outline. Great for children's clothes and pouches. Based on Cherry Bomb One, a round and cheerful typeface."
+   },
+   "cover": "fonts/bubblegum/preview/cover.png",
+   "previews": [
+    "fonts/bubblegum/preview/1.png",
+    "fonts/bubblegum/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.1/oekaki-shishu-bubblegum-0.1.zip",
+   "size": 185535,
+   "sha256": "1fc019817c82298cd8bc53449c7d03b5031d4704c39853685c5acb96bae0c22f"
+  },
+  {
    "id": "cartoon",
    "kind": "font",
    "release": "0.6",
@@ -101,6 +207,165 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.6/oekaki-shishu-cartoon-0.6.zip",
    "size": 217177,
    "sha256": "92055a0a2911521fea08687bd0130ee5d67f782148544f303cdb0897ef0cb5b1"
+  },
+  {
+   "id": "classicserif",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "クラシックセリフ",
+    "en": "Classic Serif"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-クラシックセリフ",
+    "en": "Oekaki Embroidery - Classic Serif"
+   },
+   "category": {
+    "ja": "セリフ",
+    "en": "Serif"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 442,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Lora",
+    "author": "Cyreal",
+    "url": "https://github.com/cyrealtype/Lora-Cyrillic"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "線の端に小さな飾りのある、本の文字のような落ち着いた英字です。贈りものや記念の品の名入れに。細い線も糸が途切れないよう、太めの字を使いました。もとは「Lora」です。",
+    "en": "Calm, bookish lettering with small serifs, for gifts and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Lora."
+   },
+   "cover": "fonts/classicserif/preview/cover.png",
+   "previews": [
+    "fonts/classicserif/preview/1.png",
+    "fonts/classicserif/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/classicserif-0.1/oekaki-shishu-classicserif-0.1.zip",
+   "size": 88465,
+   "sha256": "1aec96bd79fdbf0d44d841600d0a0647abf2f132d660d59f1d53ea6389cf490a"
+  },
+  {
+   "id": "college",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "カレッジ",
+    "en": "College"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-カレッジ",
+    "en": "Oekaki Embroidery - College"
+   },
+   "category": {
+    "ja": "スポーツ",
+    "en": "Sports"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 424,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Graduate",
+    "author": "Eduardo Tunni",
+    "url": "https://github.com/etunni/graduate"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "大学のスウェットやチームのジャケットでおなじみの、角ばった英字です。小文字を打つと、小さめの大文字になります。背番号にも。もとは「Graduate」で、縫いやすいように線を太くしました。",
+    "en": "Squared letters familiar from college sweatshirts and team jackets. Lowercase letters appear as small capitals, and the numbers suit jerseys too. Based on Graduate, with thicker strokes for sewing."
+   },
+   "cover": "fonts/college/preview/cover.png",
+   "previews": [
+    "fonts/college/preview/1.png",
+    "fonts/college/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/college-0.1/oekaki-shishu-college-0.1.zip",
+   "size": 77799,
+   "sha256": "51fb58473619bfd80e83d40c2f74387dea6972f1836fd5d5c41bc8e54521e784"
+  },
+  {
+   "id": "comic",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "コミック",
+    "en": "Comic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-コミック",
+    "en": "Oekaki Embroidery - Comic"
+   },
+   "category": {
+    "ja": "ポップ",
+    "en": "Pop"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1100,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Lilita One",
+    "author": "Juan Montoreano",
+    "url": "https://fonts.google.com/specimen/Lilita+One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "漫画の決めぜりふのような、力強い題字です。白い字に黒い縁なので、濃い色の布でもくっきり出ます。もとは、太くてやわらかい英字書体「Lilita One」です。",
+    "en": "Punchy lettering for a comic book moment. White letters with a black outline stand out even on dark fabric. Based on Lilita One, a bold typeface with soft curves."
+   },
+   "cover": "fonts/comic/preview/cover.png",
+   "previews": [
+    "fonts/comic/preview/1.png",
+    "fonts/comic/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.1/oekaki-shishu-comic-0.1.zip",
+   "size": 175626,
+   "sha256": "5e169b929e9b93c5b4be0af2846dd8ab219b05255ae9defe4df9517fbfd8df14"
   },
   {
    "id": "fudemoji",
@@ -420,6 +685,112 @@
    "sha256": "02c1e9f8f267ebe552879dd954cd706d567aed0cbdca67573183ec091e8d327a"
   },
   {
+   "id": "modernsans",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "モダンサンス",
+    "en": "Modern Sans"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-モダンサンス",
+    "en": "Oekaki Embroidery - Modern Sans"
+   },
+   "category": {
+    "ja": "サンセリフ",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 348,
+   "heightMM": 21,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Montserrat",
+    "author": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
+    "url": "https://github.com/JulietaUla/Montserrat"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "飾りのない、すっきりした英字です。名前、ロゴ、日付と、何にでも合わせやすい1色の書体です。もとは、ブエノスアイレスの古い看板から生まれた「Montserrat」です。",
+    "en": "Clean lettering with no extra decoration. It sews in one color and suits names, logos and dates alike. Based on Montserrat, a typeface inspired by old signs in Buenos Aires."
+   },
+   "cover": "fonts/modernsans/preview/cover.png",
+   "previews": [
+    "fonts/modernsans/preview/1.png",
+    "fonts/modernsans/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/modernsans-0.1/oekaki-shishu-modernsans-0.1.zip",
+   "size": 74826,
+   "sha256": "2ca91046167b58e8e908b58b881ea2778e01f877eeeb749a1a3876dd94565372"
+  },
+  {
+   "id": "narrowsans",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ナローサンス",
+    "en": "Narrow Sans"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ナローサンス",
+    "en": "Oekaki Embroidery - Narrow Sans"
+   },
+   "category": {
+    "ja": "サンセリフ",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 325,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Oswald",
+    "author": "Vernon Adams, Kalapi Gajjar, Cyreal",
+    "url": "https://github.com/googlefonts/OswaldFont"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "縦に長く、幅の狭い英字です。長い名前や店名も、限られた幅に大きく入ります。タグや帽子、エプロンの胸元に。もとは「Oswald」です。",
+    "en": "Tall, narrow lettering that fits long names and shop names into a small width. For tags, caps and apron bibs. Based on Oswald."
+   },
+   "cover": "fonts/narrowsans/preview/cover.png",
+   "previews": [
+    "fonts/narrowsans/preview/1.png",
+    "fonts/narrowsans/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/narrowsans-0.1/oekaki-shishu-narrowsans-0.1.zip",
+   "size": 69632,
+   "sha256": "dbdd86a3a6a3369164aa90854167460cdb6eaf94d613c745be088f1a8d88f82f"
+  },
+  {
    "id": "popji",
    "kind": "font",
    "release": "0.4",
@@ -472,6 +843,59 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.4/oekaki-shishu-popji-0.4.zip",
    "size": 6854048,
    "sha256": "9645f2f96f03d029ea563d2364739cba87759c91900adb89bf376bd12f3f4e5b"
+  },
+  {
+   "id": "script",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "スクリプト",
+    "en": "Script"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-スクリプト",
+    "en": "Oekaki Embroidery - Script"
+   },
+   "category": {
+    "ja": "手書き",
+    "en": "Script"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 433,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Courgette",
+    "author": "Karolina Lach",
+    "url": "https://github.com/googlefonts/courgette"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "ペンで書いたような、やわらかい斜めの英字です。1文字ずつ離れているので、字の間隔を変えても形がくずれません。名前やお祝いの言葉に。もとは「Courgette」で、線を少し太くしました。",
+    "en": "Soft, slanted lettering that looks written with a pen. The letters stand apart, so the spacing can change without breaking their shapes. For names and warm wishes. Based on Courgette, with slightly thicker strokes."
+   },
+   "cover": "fonts/script/preview/cover.png",
+   "previews": [
+    "fonts/script/preview/1.png",
+    "fonts/script/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/script-0.1/oekaki-shishu-script-0.1.zip",
+   "size": 89852,
+   "sha256": "aed396c2cee390c913edd590097fc9b53c7209bb1838475b9dcd4c5b5e81fccb"
   },
   {
    "id": "shokutaku",
@@ -727,6 +1151,59 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.6/oekaki-shishu-typewriter-0.6.zip",
    "size": 105361,
    "sha256": "82d71c326f4f5a95e560a1365f3d6d52feca427e88fcdf5840c1c3ddeb81168e"
+  },
+  {
+   "id": "western",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ウエスタン",
+    "en": "Western"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ウエスタン",
+    "en": "Oekaki Embroidery - Western"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1262,
+   "heightMM": 26,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Ranchers",
+    "author": "Pablo Impallari, Brenda Gallo",
+    "url": "https://fonts.google.com/specimen/Ranchers"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "西部劇の看板やポスターを思わせる、背の高い題字です。クリーム色の太い字を、赤い縁で囲みました。もとは、1950年代の手書き文字を手本にした英字書体「Ranchers」です。",
+    "en": "Tall lettering that brings western signs and posters to mind. Thick cream letters sit inside a red outline. Based on Ranchers, a typeface inspired by hand lettering from the 1950s."
+   },
+   "cover": "fonts/western/preview/cover.png",
+   "previews": [
+    "fonts/western/preview/1.png",
+    "fonts/western/preview/2.png"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/western-0.1/oekaki-shishu-western-0.1.zip",
+   "size": 182480,
+   "sha256": "72dae6b21690b4f00820e8d010a3df64612f0273aadaddda5ea2bbc4599eda50"
   },
   {
    "id": "yukiboushi",
