@@ -7,6 +7,10 @@ ZIP は Releases から実際に取って、大きさと SHA-256 を記録する
 status  staging   確認用の目録だけに出す。前の版が本番にあれば、本番はそのまま残す
         published 両方に出す
         retired   どちらにも出さない
+
+見本画像は preview/<版>/ があればそこから、無ければ preview/ から取る。
+新しい版を確認用だけで試すときは、画像を preview/<版>/ に置く。
+同じ場所を上書きすると、公開中の版の見本まで変わってしまう。
 """
 import hashlib, json, pathlib, sys, urllib.request, zipfile, io
 from concurrent.futures import ThreadPoolExecutor
@@ -30,9 +34,12 @@ def entry(folder):
     info = json.loads(zipfile.ZipFile(io.BytesIO(data)).read("font.json"))
     if (info.get("id"), info.get("release")) != (item["id"], item["release"]):
         sys.exit(f"{tag}: ZIP の中の id・版が item.json と違います")
-    images = sorted(p for p in (folder / "preview").glob("*.jpg") if p.name != "cover.jpg")
+    preview = folder / "preview" / item["release"]
+    if not preview.is_dir():
+        preview = folder / "preview"
+    images = sorted(p for p in preview.glob("*.jpg") if p.name != "cover.jpg")
     item["story"] = {k: (folder / f"story.{k}.md").read_text().strip() for k in ("ja", "en")}
-    item["cover"] = str((folder / "preview/cover.jpg").relative_to(root))
+    item["cover"] = str((preview / "cover.jpg").relative_to(root))
     item["previews"] = [str(p.relative_to(root)) for p in images]
     for p in [item["cover"], *item["previews"]]:
         if not (root / p).exists():
