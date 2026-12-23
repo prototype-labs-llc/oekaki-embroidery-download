@@ -52,7 +52,7 @@
   {
    "id": "bigtop",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "サーカス",
     "en": "Big Top"
@@ -73,8 +73,8 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1212,
-   "heightMM": 21,
+   "stitchesPerGlyph": 1239,
+   "heightMM": 22,
    "maker": "Prototype Labs LLC",
    "source": {
     "name": "Bowlby One",
@@ -86,8 +86,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "文字の外側の縁を 1.2mm に広げました。布が少しずれても縁が途切れにくくなります",
+    "en": "Widened the outer outline to 1.2 mm, so it stays unbroken even if the fabric shifts a little"
    },
    "story": {
     "ja": "サーカスの貼り紙のような、横にどっしり広い題字です。黄色い字に紺の縁を付け、1文字ずつ少し跳ねるように並べました。もとは、昔の活字の見本から起こした英字書体「Bowlby One」です。",
@@ -98,14 +98,14 @@
     "fonts/bigtop/preview/1.jpg",
     "fonts/bigtop/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.1/oekaki-shishu-bigtop-0.1.zip",
-   "size": 189099,
-   "sha256": "fd1be0a243add2ed3e059d20d537dd5f8fc81f926af83df49cb240a0937c7f53"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.2/oekaki-shishu-bigtop-0.2.zip",
+   "size": 196567,
+   "sha256": "838875eb842ff42ebff7681b54f2aabd3529eecaf64e56c17c6ec30cb3931031"
   },
   {
    "id": "bubblegum",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "バブルガム",
     "en": "Bubblegum"
@@ -126,8 +126,8 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1133,
-   "heightMM": 22,
+   "stitchesPerGlyph": 1162,
+   "heightMM": 23,
    "maker": "Prototype Labs LLC",
    "source": {
     "name": "Cherry Bomb One",
@@ -139,8 +139,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "文字の外側の縁を 1.2mm に広げました。布が少しずれても縁が途切れにくくなります",
+    "en": "Widened the outer outline to 1.2 mm, so it stays unbroken even if the fabric shifts a little"
    },
    "story": {
     "ja": "ふくらませた風船ガムのような、まるまるとした題字です。ピンクの字を紫の縁で囲みました。子どもの服やポーチに。もとは、丸くてかわいい書体「Cherry Bomb One」です。",
@@ -151,9 +151,9 @@
     "fonts/bubblegum/preview/1.jpg",
     "fonts/bubblegum/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.1/oekaki-shishu-bubblegum-0.1.zip",
-   "size": 185535,
-   "sha256": "1fc019817c82298cd8bc53449c7d03b5031d4704c39853685c5acb96bae0c22f"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.2/oekaki-shishu-bubblegum-0.2.zip",
+   "size": 191558,
+   "sha256": "9eda2f8910ee8039f4a31d5d970cba5d903a575012bbc21b506d511ae68e4b3a"
   },
   {
    "id": "cartoon",
@@ -317,7 +317,7 @@
   {
    "id": "comic",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "コミック",
     "en": "Comic"
@@ -338,8 +338,8 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1100,
-   "heightMM": 22,
+   "stitchesPerGlyph": 1133,
+   "heightMM": 23,
    "maker": "Prototype Labs LLC",
    "source": {
     "name": "Lilita One",
@@ -351,8 +351,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "文字の外側の縁を 1.2mm に広げました。布が少しずれても縁が途切れにくくなります",
+    "en": "Widened the outer outline to 1.2 mm, so it stays unbroken even if the fabric shifts a little"
    },
    "story": {
     "ja": "漫画の決めぜりふのような、力強い題字です。白い字に黒い縁なので、濃い色の布でもくっきり出ます。もとは、太くてやわらかい英字書体「Lilita One」です。",
@@ -363,9 +363,9 @@
     "fonts/comic/preview/1.jpg",
     "fonts/comic/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.1/oekaki-shishu-comic-0.1.zip",
-   "size": 175626,
-   "sha256": "5e169b929e9b93c5b4be0af2846dd8ab219b05255ae9defe4df9517fbfd8df14"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.2/oekaki-shishu-comic-0.2.zip",
+   "size": 183046,
+   "sha256": "8f33e97e47ca5789560b18046aa26ef7ac754a94e549c8773940a8de97a90aeb"
   },
   {
    "id": "fudemoji",
@@ -1155,7 +1155,7 @@
   {
    "id": "western",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "ウエスタン",
     "en": "Western"
@@ -1176,8 +1176,8 @@
     "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
    },
    "colors": 2,
-   "stitchesPerGlyph": 1262,
-   "heightMM": 26,
+   "stitchesPerGlyph": 1299,
+   "heightMM": 27,
    "maker": "Prototype Labs LLC",
    "source": {
     "name": "Ranchers",
@@ -1189,8 +1189,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "文字の外側の縁を 1.2mm に広げました。布が少しずれても縁が途切れにくくなります",
+    "en": "Widened the outer outline to 1.2 mm, so it stays unbroken even if the fabric shifts a little"
    },
    "story": {
     "ja": "西部劇の看板やポスターを思わせる、背の高い題字です。クリーム色の太い字を、赤い縁で囲みました。もとは、1950年代の手書き文字を手本にした英字書体「Ranchers」です。",
@@ -1201,9 +1201,9 @@
     "fonts/western/preview/1.jpg",
     "fonts/western/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/western-0.1/oekaki-shishu-western-0.1.zip",
-   "size": 182480,
-   "sha256": "72dae6b21690b4f00820e8d010a3df64612f0273aadaddda5ea2bbc4599eda50"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/western-0.2/oekaki-shishu-western-0.2.zip",
+   "size": 191821,
+   "sha256": "e8b7cbc73e83443a90c6a6dc93b70a6f6077de12c46579c50a8d55a603263e35"
   },
   {
    "id": "yukiboushi",
