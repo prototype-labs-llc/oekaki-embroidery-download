@@ -2,7 +2,7 @@
   "id": "yukiboushi",
   "kind": "font",
   "status": "staging",
-  "release": "0.6",
+  "release": "0.7",
   "name": {
     "ja": "ゆきぼうし",
     "en": "Snow Cap"
@@ -25,6 +25,7 @@
   "colors": 2,
   "stitchesPerGlyph": 871,
   "heightMM": 22,
+  "maker": "Prototype Labs LLC",
   "source": {
     "name": "Fredoka",
     "author": "Milena Brandão, Hafontia",
@@ -35,7 +36,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "雪の縫い目を詰めて下縫いを足し、下の青が透けにくくしました",
-    "en": "Denser snow with added underlay, so less blue shows through"
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
   }
 }

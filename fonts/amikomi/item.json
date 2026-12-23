@@ -2,7 +2,7 @@
   "id": "amikomi",
   "kind": "font",
   "status": "staging",
-  "release": "0.5",
+  "release": "0.6",
   "name": {
     "ja": "編みこみ",
     "en": "Cozy Knit"
@@ -25,12 +25,13 @@
   "colors": 1,
   "stitchesPerGlyph": 342,
   "heightMM": 18,
+  "maker": "Prototype Labs LLC",
   "license": {
     "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
     "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
   },
   "changes": {
-    "ja": "利用条件を定めました。縫い目は変わりません",
-    "en": "Added terms of use. The stitches are unchanged"
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
   }
 }

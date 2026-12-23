@@ -2,6 +2,8 @@
 
 iPad アプリ「[おえかき刺繍](https://prototype-labs.net/services/oekaki-shishu/)」で使う書体などの配布場所です。
 
+刺繍データ制作：Prototype Labs LLC
+
 <!-- 一覧(自動) -->
 いまは準備中で、正式に配布しているものはまだありません。
 <!-- /一覧 -->
@@ -15,6 +17,8 @@ iPad アプリ「[おえかき刺繍](https://prototype-labs.net/services/oekaki
 # Oekaki Embroidery downloads
 
 Fonts and other downloads for the iPad app [Oekaki Embroidery](https://prototype-labs.net/services/oekaki-shishu/en/).
+
+Embroidery data by Prototype Labs LLC
 
 This repository is being prepared. Nothing is available for download yet.
 

@@ -2,7 +2,7 @@
   "id": "silvergothic",
   "kind": "font",
   "status": "staging",
-  "release": "0.4",
+  "release": "0.5",
   "name": {
     "ja": "シルバーゴシック",
     "en": "Silver Blackletter"
@@ -25,6 +25,7 @@
   "colors": 4,
   "stitchesPerGlyph": 1744,
   "heightMM": 33,
+  "maker": "Prototype Labs LLC",
   "source": {
     "name": "UnifrakturCook",
     "author": "j. 'mach' wust, Peter Wiegel",
@@ -35,7 +36,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "縫い目を詰め、布が透けにくくしました",
-    "en": "Denser stitching, so less fabric shows through"
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
   }
 }
