@@ -1,4 +1,578 @@
 {
  "format": 1,
- "items": []
+ "items": [
+  {
+   "id": "bigtop",
+   "kind": "font",
+   "release": "0.3",
+   "name": {
+    "ja": "サーカス",
+    "en": "Big Top"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-サーカス",
+    "en": "Oekaki Embroidery - Big Top"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "fi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（150文字）",
+    "en": "English and European letters, numbers and symbols (150 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1410,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Bowlby One",
+    "author": "Vernon Adams",
+    "url": "https://fonts.google.com/specimen/Bowlby+One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "サーカスの貼り紙のような、横にどっしり広い題字です。黄色い字に紺の縁を付け、1文字ずつ少し跳ねるように並べました。もとは、昔の活字の見本から起こした英字書体「Bowlby One」です。",
+    "en": "Wide, weighty lettering like a circus poster. Yellow letters with a navy outline bounce gently along the line. Based on Bowlby One, a typeface drawn from old type samples."
+   },
+   "cover": "fonts/bigtop/preview/cover.jpg",
+   "previews": [
+    "fonts/bigtop/preview/1.jpg",
+    "fonts/bigtop/preview/2.jpg",
+    "fonts/bigtop/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.3/oekaki-shishu-bigtop-0.3.zip",
+   "size": 383030,
+   "sha256": "3edb866faef85f491b4039ccd51027b9d8e23334d7aaf9a6512cc36c4a08bd99"
+  },
+  {
+   "id": "bubblegum",
+   "kind": "font",
+   "release": "0.3",
+   "name": {
+    "ja": "バブルガム",
+    "en": "Bubblegum"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-バブルガム",
+    "en": "Oekaki Embroidery - Bubblegum"
+   },
+   "category": {
+    "ja": "まるい",
+    "en": "Round"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1454,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Cherry Bomb One",
+    "author": "Satsuyako",
+    "url": "https://github.com/satsuyako/CherryBomb"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "ふくらませた風船ガムのような、まるまるとした題字です。ピンクの字を紫の縁で囲みました。子どもの服やポーチに。もとは、丸くてかわいい書体「Cherry Bomb One」です。",
+    "en": "Puffy letters like blown bubblegum, in pink with a purple outline. Great for children's clothes and pouches. Based on Cherry Bomb One, a round and cheerful typeface."
+   },
+   "cover": "fonts/bubblegum/preview/cover.jpg",
+   "previews": [
+    "fonts/bubblegum/preview/1.jpg",
+    "fonts/bubblegum/preview/2.jpg",
+    "fonts/bubblegum/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.3/oekaki-shishu-bubblegum-0.3.zip",
+   "size": 793604,
+   "sha256": "4a5c600435b36d0b41cf8bfe7f913a4d7224816f78ce146a595f3bbf5d9f9180"
+  },
+  {
+   "id": "cartoon",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "カートゥーン",
+    "en": "Cartoon Title"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-カートゥーン",
+    "en": "Oekaki Embroidery - Cartoon Title"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（153文字）",
+    "en": "English and European letters, numbers and symbols (153 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 1536,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Chango",
+    "author": "Fontstage",
+    "url": "https://fonts.google.com/specimen/Chango"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "1940年代のアメリカのアニメ映画を思わせる題字です。太い字を1文字ずつ跳ねるように傾け、黒い縁と影、左上のつやを付けました。もとは、まるまるとした英字書体「Chango」です。",
+    "en": "Lettering in the spirit of 1940s American cartoon title cards. Chunky letters bounce and tilt, with a black outline, a deep shadow and a shine at the upper left. Based on Chango, a plump display typeface."
+   },
+   "cover": "fonts/cartoon/preview/cover.jpg",
+   "previews": [
+    "fonts/cartoon/preview/1.jpg",
+    "fonts/cartoon/preview/2.jpg",
+    "fonts/cartoon/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.7/oekaki-shishu-cartoon-0.7.zip",
+   "size": 428779,
+   "sha256": "517e8a39b8c34785d977db7f60e77673dba80c0f81e47f751ef52cbb7350f045"
+  },
+  {
+   "id": "comic",
+   "kind": "font",
+   "release": "0.3",
+   "name": {
+    "ja": "コミック",
+    "en": "Comic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-コミック",
+    "en": "Oekaki Embroidery - Comic"
+   },
+   "category": {
+    "ja": "ポップ",
+    "en": "Pop"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（153文字）",
+    "en": "English and European letters, numbers and symbols (153 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1293,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Lilita One",
+    "author": "Juan Montoreano",
+    "url": "https://fonts.google.com/specimen/Lilita+One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "漫画の決めぜりふのような、力強い題字です。白い字に黒い縁なので、濃い色の布でもくっきり出ます。もとは、太くてやわらかい英字書体「Lilita One」です。",
+    "en": "Punchy lettering for a comic book moment. White letters with a black outline stand out even on dark fabric. Based on Lilita One, a bold typeface with soft curves."
+   },
+   "cover": "fonts/comic/preview/cover.jpg",
+   "previews": [
+    "fonts/comic/preview/1.jpg",
+    "fonts/comic/preview/2.jpg",
+    "fonts/comic/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.3/oekaki-shishu-comic-0.3.zip",
+   "size": 364359,
+   "sha256": "cb93c07a235bab618e5bdff60f5073927ff6761a67b3c3bbcd9932498c4dd5f5"
+  },
+  {
+   "id": "kanjigothic",
+   "kind": "font",
+   "release": "0.5",
+   "name": {
+    "ja": "ゴシック",
+    "en": "Gothic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ゴシック",
+    "en": "Oekaki Embroidery - Gothic"
+   },
+   "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,607文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1107,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Sans JP",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+JP"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
+    "en": "A Japanese font with full kanji coverage for names and messages, including every jōyō character and nearly all kanji approved for names. Slanted stitches give each stroke a soft shine, and the weight keeps even dense kanji open. Based on Noto Sans JP, a widely used and highly readable typeface."
+   },
+   "cover": "fonts/kanjigothic/preview/cover.jpg",
+   "previews": [
+    "fonts/kanjigothic/preview/1.jpg",
+    "fonts/kanjigothic/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.5/oekaki-shishu-kanjigothic-0.5.zip",
+   "size": 5929292,
+   "sha256": "c6d6f46465880082e208aadcafd6348fbb25351fb2531852dd5855a7fb46439c"
+  },
+  {
+   "id": "mincho",
+   "kind": "font",
+   "release": "0.4",
+   "name": {
+    "ja": "明朝",
+    "en": "Mincho"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-明朝",
+    "en": "Oekaki Embroidery - Mincho"
+   },
+   "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,607文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,607 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1071,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Shippori Mincho B1",
+    "author": "FONTDASU",
+    "url": "https://github.com/fontdasu/ShipporiMincho"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "はねや払いの美しい、あらたまった場に似合う日本語書体です。お祝いや記念の品に。細い横の線も糸が切れずに出るよう、太めの字を使いました。もとは「しっぽり明朝」です。",
+    "en": "A Japanese font with graceful hooks and sweeps for celebrations and keepsakes. A heavier weight keeps the thin horizontal strokes clear in thread. Based on Shippori Mincho."
+   },
+   "cover": "fonts/mincho/preview/cover.jpg",
+   "previews": [
+    "fonts/mincho/preview/1.jpg",
+    "fonts/mincho/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.4/oekaki-shishu-mincho-0.4.zip",
+   "size": 6826947,
+   "sha256": "42392709a88bb37c7cd39029197d129331154e21c9dd94465b8cb0676ed7c3df"
+  },
+  {
+   "id": "silvergothic",
+   "kind": "font",
+   "release": "0.6",
+   "name": {
+    "ja": "シルバーゴシック",
+    "en": "Silver Blackletter"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-シルバーゴシック",
+    "en": "Oekaki Embroidery - Silver Blackletter"
+   },
+   "category": {
+    "ja": "重厚",
+    "en": "Blackletter"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（154文字）",
+    "en": "English and European letters, numbers and symbols (154 characters)"
+   },
+   "colors": 4,
+   "stitchesPerGlyph": 1990,
+   "heightMM": 33,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "UnifrakturCook",
+    "author": "j. 'mach' wust, Peter Wiegel",
+    "url": "https://github.com/googlefonts/unifrakturcook"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "銀細工のアクセサリーを思わせる、重厚なブラックレターです。黒い縁の中を銀で埋め、左上に光、右下に影を入れて、彫ったような厚みを出しました。もとは、中世の写本の文字を受け継ぐ英字書体「UnifrakturCook」です。",
+    "en": "Heavy blackletter in the spirit of carved silver jewelry. A black rim holds a silver face, with light at the upper left and shadow at the lower right for a chiseled look. Based on UnifrakturCook, a typeface rooted in medieval manuscripts."
+   },
+   "cover": "fonts/silvergothic/preview/cover.jpg",
+   "previews": [
+    "fonts/silvergothic/preview/1.jpg",
+    "fonts/silvergothic/preview/2.jpg",
+    "fonts/silvergothic/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.6/oekaki-shishu-silvergothic-0.6.zip",
+   "size": 472649,
+   "sha256": "23d7ba2a4ff68c91f9162cc91853f40adcf083c184d1a9dcc95d155cf62d2961"
+  },
+  {
+   "id": "western",
+   "kind": "font",
+   "release": "0.3",
+   "name": {
+    "ja": "ウエスタン",
+    "en": "Western"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ウエスタン",
+    "en": "Oekaki Embroidery - Western"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（205文字）",
+    "en": "English and European letters, numbers and symbols (205 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1507,
+   "heightMM": 27,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Ranchers",
+    "author": "Pablo Impallari, Brenda Gallo",
+    "url": "https://fonts.google.com/specimen/Ranchers"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "西部劇の看板やポスターを思わせる、背の高い題字です。クリーム色の太い字を、赤い縁で囲みました。もとは、1950年代の手書き文字を手本にした英字書体「Ranchers」です。",
+    "en": "Tall lettering that brings western signs and posters to mind. Thick cream letters sit inside a red outline. Based on Ranchers, a typeface inspired by hand lettering from the 1950s."
+   },
+   "cover": "fonts/western/preview/cover.jpg",
+   "previews": [
+    "fonts/western/preview/1.jpg",
+    "fonts/western/preview/2.jpg",
+    "fonts/western/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/western-0.3/oekaki-shishu-western-0.3.zip",
+   "size": 518141,
+   "sha256": "fad99028999b6c619924c7b23aaf77dd0e1cd4bfdfb8f456c44903cd9453ecdb"
+  },
+  {
+   "id": "yukiboushi",
+   "kind": "font",
+   "release": "0.8",
+   "name": {
+    "ja": "ゆきぼうし",
+    "en": "Snow Cap"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ゆきぼうし",
+    "en": "Oekaki Embroidery - Snow Cap"
+   },
+   "category": {
+    "ja": "まるい",
+    "en": "Round"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（153文字）",
+    "en": "English and European letters, numbers and symbols (153 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 986,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Fredoka",
+    "author": "Milena Brandão, Hafontia",
+    "url": "https://github.com/hafontia/Fredoka-One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "丸くて太い英字書体「Fredoka」に、雪を積もらせました。上を向いた縁にだけ雪が残り、ところどころ少し垂れています。1文字ずつ、紺の文字を縫ってから白い雪を重ねます。",
+    "en": "Snow settles on Fredoka, a round and friendly typeface. It rests only on edges that face up, with a few drips here and there. Each letter is sewn in navy first, then topped with white."
+   },
+   "cover": "fonts/yukiboushi/preview/cover.jpg",
+   "previews": [
+    "fonts/yukiboushi/preview/1.jpg",
+    "fonts/yukiboushi/preview/2.jpg",
+    "fonts/yukiboushi/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.8/oekaki-shishu-yukiboushi-0.8.zip",
+   "size": 295850,
+   "sha256": "e435a936d15ab553d471ecff1fe8e0887037de5ff5dee99a3d7a201e6dc4ed86"
+  }
+ ]
 }
