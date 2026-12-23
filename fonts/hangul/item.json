@@ -1,7 +1,7 @@
 {
   "id": "hangul",
   "kind": "font",
-  "status": "staging",
+  "status": "published",
   "release": "0.1",
   "name": {
     "ja": "ハングルゴシック",

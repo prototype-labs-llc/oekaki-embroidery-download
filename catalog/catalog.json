@@ -2,6 +2,54 @@
  "format": 1,
  "items": [
   {
+   "id": "amikomi",
+   "kind": "font",
+   "release": "0.6",
+   "name": {
+    "ja": "編みこみ",
+    "en": "Cozy Knit"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-編みこみ",
+    "en": "Oekaki Embroidery - Cozy Knit"
+   },
+   "category": {
+    "ja": "模様",
+    "en": "Pattern"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 342,
+   "heightMM": 18,
+   "maker": "Prototype Labs LLC",
+   "license": {
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "セーターの編み目を並べて組んだ、おえかき刺繍のオリジナル書体です。V字の編み目を、縦7段の升目に1つずつ置きました。1色で縫え、針数も少なめです。",
+    "en": "An original Oekaki Embroidery font built from sweater stitches. V-shaped knit stitches are placed one by one on a grid seven rows tall. It sews in a single color with few stitches."
+   },
+   "cover": "fonts/amikomi/preview/cover.jpg",
+   "previews": [
+    "fonts/amikomi/preview/1.jpg",
+    "fonts/amikomi/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/amikomi-0.6/oekaki-shishu-amikomi-0.6.zip",
+   "size": 37553,
+   "sha256": "51dbd234d26abc4e05206d022ee130a5c402fd58d675df14ddbc00ad8db37108"
+  },
+  {
    "id": "bigtop",
    "kind": "font",
    "release": "0.3",
@@ -201,6 +249,149 @@
    "sha256": "517e8a39b8c34785d977db7f60e77673dba80c0f81e47f751ef52cbb7350f045"
   },
   {
+   "id": "classicserif",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "クラシックセリフ",
+    "en": "Classic Serif"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-クラシックセリフ",
+    "en": "Oekaki Embroidery - Classic Serif"
+   },
+   "category": {
+    "ja": "セリフ",
+    "en": "Serif"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 529,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Lora",
+    "author": "Cyreal",
+    "url": "https://github.com/cyrealtype/Lora-Cyrillic"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "線の端に小さな飾りのある、本の文字のような落ち着いた英字です。贈りものや記念の品の名入れに。細い線も糸が途切れないよう、太めの字を使いました。もとは「Lora」です。",
+    "en": "Calm, bookish lettering with small serifs, for gifts and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Lora."
+   },
+   "cover": "fonts/classicserif/preview/cover.jpg",
+   "previews": [
+    "fonts/classicserif/preview/1.jpg",
+    "fonts/classicserif/preview/2.jpg",
+    "fonts/classicserif/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/classicserif-0.2/oekaki-shishu-classicserif-0.2.zip",
+   "size": 354065,
+   "sha256": "bb039b4d17836828c53af303cfa5a359ab23563b702d511215192a14c4dc25de"
+  },
+  {
+   "id": "college",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "カレッジ",
+    "en": "College"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-カレッジ",
+    "en": "Oekaki Embroidery - College"
+   },
+   "category": {
+    "ja": "スポーツ",
+    "en": "Sports"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（206文字）",
+    "en": "English and European letters, numbers and symbols (206 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 481,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Graduate",
+    "author": "Eduardo Tunni",
+    "url": "https://github.com/etunni/graduate"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "大学のスウェットやチームのジャケットでおなじみの、角ばった英字です。小文字を打つと、小さめの大文字になります。背番号にも。もとは「Graduate」で、縫いやすいように線を太くしました。",
+    "en": "Squared letters familiar from college sweatshirts and team jackets. Lowercase letters appear as small capitals, and the numbers suit jerseys too. Based on Graduate, with thicker strokes for sewing."
+   },
+   "cover": "fonts/college/preview/cover.jpg",
+   "previews": [
+    "fonts/college/preview/1.jpg",
+    "fonts/college/preview/2.jpg",
+    "fonts/college/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/college-0.2/oekaki-shishu-college-0.2.zip",
+   "size": 201680,
+   "sha256": "bb04287b0ce82df6cc550f94276cafec6f6a317b00d0796ace1e9704b757fe23"
+  },
+  {
    "id": "comic",
    "kind": "font",
    "release": "0.3",
@@ -266,6 +457,780 @@
    "sha256": "cb93c07a235bab618e5bdff60f5073927ff6761a67b3c3bbcd9932498c4dd5f5"
   },
   {
+   "id": "fudemoji",
+   "kind": "font",
+   "release": "0.4",
+   "name": {
+    "ja": "筆文字",
+    "en": "Brush"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-筆文字",
+    "en": "Oekaki Embroidery - Brush"
+   },
+   "category": {
+    "ja": "筆文字",
+    "en": "Brush"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,307字・かな・英数字・記号（計3,605文字）",
+    "en": "3,307 kanji, kana, letters, numbers and symbols (3,605 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1076,
+   "heightMM": 20,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Yuji Syuku",
+    "author": "Kinuta Font Factory",
+    "url": "https://github.com/Kinutafontfactory/Yuji"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "筆で書いた手の動きが残る日本語書体です。はっぴや道着、のれんなど、和の品によく合います。もとは、手書きの文字から作られた「Yuji Syuku」です。",
+    "en": "A Japanese font that keeps the movement of a hand-held brush. It suits happi coats, martial arts uniforms and noren curtains. Based on Yuji Syuku, which was made from handwritten characters."
+   },
+   "cover": "fonts/fudemoji/preview/cover.jpg",
+   "previews": [
+    "fonts/fudemoji/preview/1.jpg",
+    "fonts/fudemoji/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/fudemoji-0.4/oekaki-shishu-fudemoji-0.4.zip",
+   "size": 7084839,
+   "sha256": "7fba8f743ffe31c7d182154debb391a3abda3f8b70c2a86e5e087ad8599519c7"
+  },
+  {
+   "id": "hanafuda",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "花札",
+    "en": "Hanafuda"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-花札",
+    "en": "Oekaki Embroidery - Hanafuda"
+   },
+   "category": {
+    "ja": "札",
+    "en": "Cards"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 5,
+   "stitchesPerGlyph": 1966,
+   "heightMM": 43,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Potta One",
+    "author": "Font Zone 108",
+    "url": "https://github.com/go108go/Potta"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "松に始まり桐に終わる、花札の12か月の草花を1枚ずつ描き起こしました。A から順に、松・梅・桜・藤・菖蒲・牡丹・萩・月・菊・紅葉・柳・桐。数字も月に合わせていて、1は松、2は梅です。文字は、筆の勢いがある書体「Potta One」がもとです。",
+    "en": "The twelve months of hanafuda, newly drawn: pine, plum, cherry, wisteria, iris, peony, bush clover, moon, chrysanthemum, maple, willow and paulownia. Numbers follow the months, so 1 is pine and 2 is plum. The letters come from Potta One, a lively brush-style typeface."
+   },
+   "cover": "fonts/hanafuda/preview/cover.jpg",
+   "previews": [
+    "fonts/hanafuda/preview/1.jpg",
+    "fonts/hanafuda/preview/2.jpg",
+    "fonts/hanafuda/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanafuda-0.7/oekaki-shishu-hanafuda-0.7.zip",
+   "size": 653672,
+   "sha256": "003c9763ba0cd5e2f81d30c7fd4ce903a3e68f016054a7c798e91d57d0e1ad5c"
+  },
+  {
+   "id": "hangul",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ハングルゴシック",
+    "en": "Hangul Gothic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ハングルゴシック",
+    "en": "Oekaki Embroidery - Hangul Gothic"
+   },
+   "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,501文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,501 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 788,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Sans KR",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+KR"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "韓国語の名前やメッセージを縫える書体です。ふだんの文章に使う2,350字に、ㄱ や ㅋ などの字母も加えました。もとは「Noto Sans KR」です。",
+    "en": "A Korean font for names and messages, with the 2,350 syllables of everyday writing and single jamo such as ㅋ. Based on Noto Sans KR."
+   },
+   "cover": "fonts/hangul/preview/cover.jpg",
+   "previews": [
+    "fonts/hangul/preview/1.jpg",
+    "fonts/hangul/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hangul-0.1/oekaki-shishu-hangul-0.1.zip",
+   "size": 3136201,
+   "sha256": "bed7af7c974b0f79e95913fdd2251f3665a9385b5401e51505fd9efd5b8ce54e"
+  },
+  {
+   "id": "hangulbrush",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ハングル筆文字",
+    "en": "Hangul Brush"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ハングル筆文字",
+    "en": "Oekaki Embroidery - Hangul Brush"
+   },
+   "category": {
+    "ja": "筆文字",
+    "en": "Brush"
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,495文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,495 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 614,
+   "heightMM": 15,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Nanum Brush Script",
+    "author": "Sandoll Communication",
+    "url": "https://fonts.google.com/specimen/Nanum+Brush+Script"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "筆でさらりと書いたような、動きのある韓国語の書体です。手紙のようなひとことに。もとの線は細いので、糸が途切れない太さにしました。もとは「Nanum Brush Script」です。",
+    "en": "A lively Korean font that looks quickly written with a brush, for short and personal messages. The strokes are thicker than the original so the thread stays solid. Based on Nanum Brush Script."
+   },
+   "cover": "fonts/hangulbrush/preview/cover.jpg",
+   "previews": [
+    "fonts/hangulbrush/preview/1.jpg",
+    "fonts/hangulbrush/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hangulbrush-0.1/oekaki-shishu-hangulbrush-0.1.zip",
+   "size": 3309012,
+   "sha256": "155648bbd6cb99289820db435c62d70f44ced91729d34d4e9ee7f9afc735b966"
+  },
+  {
+   "id": "hangulmyeongjo",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ハングル明朝",
+    "en": "Hangul Myeongjo"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ハングル明朝",
+    "en": "Oekaki Embroidery - Hangul Myeongjo"
+   },
+   "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,501文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,501 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 857,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Serif KR",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Serif+KR"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "筆の入りと止めが残る、落ち着いた韓国語の書体です。お祝いや記念の品に。細い線も糸が途切れないよう、太めの字を使いました。もとは「Noto Serif KR」です。",
+    "en": "A calm Korean font that keeps the shape of brush strokes, for celebrations and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Noto Serif KR."
+   },
+   "cover": "fonts/hangulmyeongjo/preview/cover.jpg",
+   "previews": [
+    "fonts/hangulmyeongjo/preview/1.jpg",
+    "fonts/hangulmyeongjo/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hangulmyeongjo-0.1/oekaki-shishu-hangulmyeongjo-0.1.zip",
+   "size": 4012071,
+   "sha256": "c1f58a748eca3f185c78fae78479fe090516db84c08f1cba0795b4bb03779afa"
+  },
+  {
+   "id": "hangulpuffy",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ハングルもこもこ",
+    "en": "Hangul Puffy"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ハングルもこもこ",
+    "en": "Oekaki Embroidery - Hangul Puffy"
+   },
+   "category": {
+    "ja": "ポップ体",
+    "en": "Pop"
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,501文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,501 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 901,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Bagel Fat One",
+    "author": "Kyungwon Kim, JAMO",
+    "url": "https://fonts.google.com/specimen/Bagel+Fat+One"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "ベーグルのようにふくらんだ、とても太い韓国語の書体です。ワッペンや推し活の小物で目を引きます。画の多い字の隙間が残るよう、ほんの少し細くしました。もとは「Bagel Fat One」です。",
+    "en": "A very bold Korean font, puffed up like a bagel. It stands out on patches and fan goods. The strokes are slightly slimmer than the original so dense syllables stay open. Based on Bagel Fat One."
+   },
+   "cover": "fonts/hangulpuffy/preview/cover.jpg",
+   "previews": [
+    "fonts/hangulpuffy/preview/1.jpg",
+    "fonts/hangulpuffy/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hangulpuffy-0.1/oekaki-shishu-hangulpuffy-0.1.zip",
+   "size": 4081220,
+   "sha256": "5629b2346486912dc5abd9dfd714249d1f833f26297e63c1a11ad1b97f07bdf0"
+  },
+  {
+   "id": "hangulround",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ハングル丸文字",
+    "en": "Hangul Rounded"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ハングル丸文字",
+    "en": "Oekaki Embroidery - Hangul Rounded"
+   },
+   "category": {
+    "ja": "丸ゴシック体",
+    "en": "Rounded"
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,494文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,494 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 754,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Jua",
+    "author": "Woowahan Brothers",
+    "url": "https://fonts.google.com/specimen/Jua"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "昔の手描きの看板を思わせる、角のまるい韓国語の書体です。太さがそろっていて読みやすく、子どもの持ちものの名前つけに向いています。もとは「Jua」です。",
+    "en": "A rounded Korean font that recalls hand-painted shop signs. Its even strokes are easy to read, so it suits name labels for children. Based on Jua."
+   },
+   "cover": "fonts/hangulround/preview/cover.jpg",
+   "previews": [
+    "fonts/hangulround/preview/1.jpg",
+    "fonts/hangulround/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hangulround-0.1/oekaki-shishu-hangulround-0.1.zip",
+   "size": 3559202,
+   "sha256": "bdea5449fb809cdd904c8a1ff547cbf8204f8460a1df38b91470e06a979871d3"
+  },
+  {
+   "id": "hans",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "簡体ゴシック",
+    "en": "Simplified Chinese Gothic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-簡体ゴシック",
+    "en": "Oekaki Embroidery - Simplified Chinese Gothic"
+   },
+   "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "zh-Hans",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字6,786字・英数字・記号（計6,899文字）",
+    "en": "6,786 Chinese characters, letters, numbers and symbols (6,899 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1114,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Sans SC",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+SC"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
+    "en": "Reduced thread buildup in dense characters"
+   },
+   "story": {
+    "ja": "簡体字の書体です。基本の6,763字に、近ごろの名前でよく見る字を加えました。もとは「Noto Sans SC」です。",
+    "en": "A Simplified Chinese font with the 6,763 basic characters, plus others often seen in recent names. Based on Noto Sans SC."
+   },
+   "cover": "fonts/hans/preview/cover.jpg",
+   "previews": [
+    "fonts/hans/preview/1.jpg",
+    "fonts/hans/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hans-0.2/oekaki-shishu-hans-0.2.zip",
+   "size": 11512174,
+   "sha256": "9a064094987ff8d76da2a02ff1d1c5a6123a635f4ad97a71691eba4b6a5244dd"
+  },
+  {
+   "id": "hansbrush",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "簡体筆文字",
+    "en": "Simplified Chinese Brush"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-簡体筆文字",
+    "en": "Oekaki Embroidery - Simplified Chinese Brush"
+   },
+   "category": {
+    "ja": "筆文字",
+    "en": "Brush"
+   },
+   "languages": [
+    "zh-Hans",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字6,763字・英数字・記号（計6,875文字）",
+    "en": "6,763 Chinese characters, letters, numbers and symbols (6,875 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 952,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Ma Shan Zheng",
+    "author": "Ma ShanZheng",
+    "url": "https://fonts.google.com/specimen/Ma+Shan+Zheng"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "看板や春節の飾りで見かけるような、力のある筆文字です。「福」や「喜」を大きく縫うのに向いています。名前に使う字の一部（玥・昇など）は入っていません。もとは「Ma Shan Zheng」です。",
+    "en": "Strong brush lettering like that on shop signs and Lunar New Year decorations. It suits a large 福 or 喜. Some characters used in names, such as 玥 and 昇, are not included. Based on Ma Shan Zheng."
+   },
+   "cover": "fonts/hansbrush/preview/cover.jpg",
+   "previews": [
+    "fonts/hansbrush/preview/1.jpg",
+    "fonts/hansbrush/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hansbrush-0.1/oekaki-shishu-hansbrush-0.1.zip",
+   "size": 12455863,
+   "sha256": "bc5723be35de54101b77d7069eeffcaff778315b002f630eabc7fcbe5655355a"
+  },
+  {
+   "id": "hanspop",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "簡体ポップ",
+    "en": "Simplified Chinese Pop"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-簡体ポップ",
+    "en": "Oekaki Embroidery - Simplified Chinese Pop"
+   },
+   "category": {
+    "ja": "ポップ体",
+    "en": "Pop"
+   },
+   "languages": [
+    "zh-Hans",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字6,763字・英数字・記号（計6,876文字）",
+    "en": "6,763 Chinese characters, letters, numbers and symbols (6,876 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 995,
+   "heightMM": 21,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "ZCOOL KuaiLe",
+    "author": "Liu Bingke, Yang Kang, Wu Shaojie",
+    "url": "https://fonts.google.com/specimen/ZCOOL+KuaiLe"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "はずむように傾いた、楽しい簡体字の書体です。子どもの服やワッペンに。名前に使う字の一部（玥・昇など）は入っていません。もとは「ZCOOL KuaiLe」です。",
+    "en": "A cheerful Simplified Chinese font with a bouncy tilt, for children's clothes and patches. Some characters used in names, such as 玥 and 昇, are not included. Based on ZCOOL KuaiLe."
+   },
+   "cover": "fonts/hanspop/preview/cover.jpg",
+   "previews": [
+    "fonts/hanspop/preview/1.jpg",
+    "fonts/hanspop/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanspop-0.1/oekaki-shishu-hanspop-0.1.zip",
+   "size": 12046346,
+   "sha256": "0340816594dc3e2cf762c70963e5e050f5194d44c9f6a28a4d1ec2dbf7a8f1dd"
+  },
+  {
+   "id": "hansserif",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "簡体明朝",
+    "en": "Simplified Chinese Serif"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-簡体明朝",
+    "en": "Oekaki Embroidery - Simplified Chinese Serif"
+   },
+   "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+   },
+   "languages": [
+    "zh-Hans",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字6,786字・英数字・記号（計6,899文字）",
+    "en": "6,786 Chinese characters, letters, numbers and symbols (6,899 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1115,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Serif SC",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Serif+SC"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "横は細く縦は太い、あらたまった印象の簡体字の書体です。お祝いや記念の品に。細い横の線も出るよう、太めの字を使いました。もとは「Noto Serif SC」です。",
+    "en": "A formal Simplified Chinese font with thin horizontals and strong verticals, for celebrations and keepsakes. A heavier weight keeps the thin strokes clear. Based on Noto Serif SC."
+   },
+   "cover": "fonts/hansserif/preview/cover.jpg",
+   "previews": [
+    "fonts/hansserif/preview/1.jpg",
+    "fonts/hansserif/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hansserif-0.1/oekaki-shishu-hansserif-0.1.zip",
+   "size": 12978274,
+   "sha256": "3070184919b9f6a55009716e5b1e5e86d6bf411f385539d960cdddfebffcc6be"
+  },
+  {
+   "id": "hant",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "繁体ゴシック",
+    "en": "Traditional Chinese Gothic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-繁体ゴシック",
+    "en": "Oekaki Embroidery - Traditional Chinese Gothic"
+   },
+   "category": {
+    "ja": "ゴシック体",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "zh-Hant",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字5,444字・英数字・記号（計5,557文字）",
+    "en": "5,444 Chinese characters, letters, numbers and symbols (5,557 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1189,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Sans TC",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans+TC"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
+    "en": "Reduced thread buildup in dense characters"
+   },
+   "story": {
+    "ja": "台湾や香港で使う繁体字の書体です。よく使う5,401字に、広東語の話し言葉や名前の字も加えました。画の多い字が多いので、3cm前後の大きさで縫うのがおすすめです。もとは「Noto Sans TC」です。",
+    "en": "A Traditional Chinese font for Taiwan and Hong Kong. It covers 5,401 common characters, with extras for names and spoken Cantonese. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Sans TC."
+   },
+   "cover": "fonts/hant/preview/cover.jpg",
+   "previews": [
+    "fonts/hant/preview/1.jpg",
+    "fonts/hant/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hant-0.2/oekaki-shishu-hant-0.2.zip",
+   "size": 9698897,
+   "sha256": "401e240a9a1c8a3444798fd898912dcfe489b6105980ec13882a42ba775dbe1d"
+  },
+  {
+   "id": "hantkai",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "繁体楷書",
+    "en": "Traditional Chinese Kai"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-繁体楷書",
+    "en": "Oekaki Embroidery - Traditional Chinese Kai"
+   },
+   "category": {
+    "ja": "楷書体",
+    "en": "Regular Script"
+   },
+   "languages": [
+    "zh-Hant",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字5,446字・英数字・記号（計5,559文字）",
+    "en": "5,446 Chinese characters, letters, numbers and symbols (5,559 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1169,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "LXGW WenKai TC",
+    "author": "LXGW",
+    "url": "https://fonts.google.com/specimen/LXGW+WenKai+TC"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "ていねいに手で書いたような、やさしい繁体字の楷書です。名前や贈りものの言葉に向いています。もとは「LXGW WenKai TC」です。",
+    "en": "A gentle Traditional Chinese font in the regular script style, as if written with care by hand. It suits names and gift messages. Based on LXGW WenKai TC."
+   },
+   "cover": "fonts/hantkai/preview/cover.jpg",
+   "previews": [
+    "fonts/hantkai/preview/1.jpg",
+    "fonts/hantkai/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hantkai-0.1/oekaki-shishu-hantkai-0.1.zip",
+   "size": 10885818,
+   "sha256": "7f809c1831b7ebdf681f46a5f0e92e6092293a06083d1ce08ea68ca3d7b1d6a0"
+  },
+  {
+   "id": "hantserif",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "繁体明朝",
+    "en": "Traditional Chinese Serif"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-繁体明朝",
+    "en": "Oekaki Embroidery - Traditional Chinese Serif"
+   },
+   "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+   },
+   "languages": [
+    "zh-Hant",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字5,444字・英数字・記号（計5,557文字）",
+    "en": "5,444 Chinese characters, letters, numbers and symbols (5,557 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1185,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Serif TC",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Serif+TC"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "台湾や香港の本で見るような、品のある繁体字の書体です。結婚や卒業のお祝いに。画の多い字が多いので、3cm前後の大きさで縫うのがおすすめです。もとは「Noto Serif TC」です。",
+    "en": "A graceful Traditional Chinese font like those in books from Taiwan and Hong Kong, for weddings and graduations. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Serif TC."
+   },
+   "cover": "fonts/hantserif/preview/cover.jpg",
+   "previews": [
+    "fonts/hantserif/preview/1.jpg",
+    "fonts/hantserif/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hantserif-0.1/oekaki-shishu-hantserif-0.1.zip",
+   "size": 10925192,
+   "sha256": "be099a4f724c6fd4f78830091f158b7bfddc7e867c9dd6188700bc41790486a3"
+  },
+  {
    "id": "kanjigothic",
    "kind": "font",
    "release": "0.5",
@@ -320,6 +1285,60 @@
    "sha256": "c6d6f46465880082e208aadcafd6348fbb25351fb2531852dd5855a7fb46439c"
   },
   {
+   "id": "marugothic",
+   "kind": "font",
+   "release": "0.4",
+   "name": {
+    "ja": "丸ゴシック",
+    "en": "Rounded Gothic"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-丸ゴシック",
+    "en": "Oekaki Embroidery - Rounded Gothic"
+   },
+   "category": {
+    "ja": "丸ゴシック体",
+    "en": "Rounded"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,267字・かな・英数字・記号（計3,564文字）",
+    "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1144,
+   "heightMM": 21,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Zen Maru Gothic",
+    "author": "Yoshimichi Ohira",
+    "url": "https://github.com/googlefonts/zen-marugothic"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "角の丸い、やさしい印象の日本語書体です。園や学校の持ちものの名前つけに向いています。漢字まで入り、画の多い字でも読める太さにしました。もとは「Zen Maru Gothic」です。",
+    "en": "A soft Japanese font with rounded corners, well suited to name labels for school and kindergarten. It includes kanji, at a weight that keeps dense characters readable. Based on Zen Maru Gothic."
+   },
+   "cover": "fonts/marugothic/preview/cover.jpg",
+   "previews": [
+    "fonts/marugothic/preview/1.jpg",
+    "fonts/marugothic/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/marugothic-0.4/oekaki-shishu-marugothic-0.4.zip",
+   "size": 6621476,
+   "sha256": "769728feeccfc09008f5215ec0d99a4f9817d26d15cdeb381c9430c716f767ae"
+  },
+  {
    "id": "mincho",
    "kind": "font",
    "release": "0.4",
@@ -372,6 +1391,370 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.4/oekaki-shishu-mincho-0.4.zip",
    "size": 6826947,
    "sha256": "42392709a88bb37c7cd39029197d129331154e21c9dd94465b8cb0676ed7c3df"
+  },
+  {
+   "id": "mizuhiki",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "水引",
+    "en": "Mizuhiki"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-水引",
+    "en": "Oekaki Embroidery - Mizuhiki"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 998,
+   "heightMM": 26,
+   "maker": "Prototype Labs LLC",
+   "license": {
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "ご祝儀袋にかける水引を手本にした、おえかき刺繍のオリジナル書体です。紅・白・金の3本を並べて文字の形に曲げ、大文字と数字には梅を1輪添えました。お正月のほか、結婚や出産のお祝いにも。",
+    "en": "An original font inspired by mizuhiki, the cords tied around Japanese gift envelopes. Red, white and gold cords run side by side, and each capital and number carries a plum blossom. For New Year, weddings and new babies."
+   },
+   "cover": "fonts/mizuhiki/preview/cover.jpg",
+   "previews": [
+    "fonts/mizuhiki/preview/1.jpg",
+    "fonts/mizuhiki/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.7/oekaki-shishu-mizuhiki-0.7.zip",
+   "size": 98408,
+   "sha256": "02c1e9f8f267ebe552879dd954cd706d567aed0cbdca67573183ec091e8d327a"
+  },
+  {
+   "id": "modernsans",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "モダンサンス",
+    "en": "Modern Sans"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-モダンサンス",
+    "en": "Oekaki Embroidery - Modern Sans"
+   },
+   "category": {
+    "ja": "サンセリフ",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 434,
+   "heightMM": 21,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Montserrat",
+    "author": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
+    "url": "https://github.com/JulietaUla/Montserrat"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "飾りのない、すっきりした英字です。名前、ロゴ、日付と、何にでも合わせやすい1色の書体です。もとは、ブエノスアイレスの古い看板から生まれた「Montserrat」です。",
+    "en": "Clean lettering with no extra decoration. It sews in one color and suits names, logos and dates alike. Based on Montserrat, a typeface inspired by old signs in Buenos Aires."
+   },
+   "cover": "fonts/modernsans/preview/cover.jpg",
+   "previews": [
+    "fonts/modernsans/preview/1.jpg",
+    "fonts/modernsans/preview/2.jpg",
+    "fonts/modernsans/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/modernsans-0.2/oekaki-shishu-modernsans-0.2.zip",
+   "size": 303656,
+   "sha256": "f12df9176de04f3f5efb1c20eed094048d9a81ceaa63a5d3d2bd9cdec0645a41"
+  },
+  {
+   "id": "narrowsans",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "ナローサンス",
+    "en": "Narrow Sans"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ナローサンス",
+    "en": "Oekaki Embroidery - Narrow Sans"
+   },
+   "category": {
+    "ja": "サンセリフ",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 411,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Oswald",
+    "author": "Vernon Adams, Kalapi Gajjar, Cyreal",
+    "url": "https://github.com/googlefonts/OswaldFont"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "縦に長く、幅の狭い英字です。長い名前や店名も、限られた幅に大きく入ります。タグや帽子、エプロンの胸元に。もとは「Oswald」です。",
+    "en": "Tall, narrow lettering that fits long names and shop names into a small width. For tags, caps and apron bibs. Based on Oswald."
+   },
+   "cover": "fonts/narrowsans/preview/cover.jpg",
+   "previews": [
+    "fonts/narrowsans/preview/1.jpg",
+    "fonts/narrowsans/preview/2.jpg",
+    "fonts/narrowsans/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/narrowsans-0.2/oekaki-shishu-narrowsans-0.2.zip",
+   "size": 278906,
+   "sha256": "7c28ea4718d735bca005afeb59b4970ec477958d2702ce0c1ec07a4d2e701316"
+  },
+  {
+   "id": "popji",
+   "kind": "font",
+   "release": "0.4",
+   "name": {
+    "ja": "ポップ",
+    "en": "Pop"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ポップ",
+    "en": "Oekaki Embroidery - Pop"
+   },
+   "category": {
+    "ja": "ポップ体",
+    "en": "Pop"
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "characters": {
+    "ja": "漢字3,308字・かな・英数字・記号（計3,600文字）",
+    "en": "3,308 kanji, kana, letters, numbers and symbols (3,600 in total)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 1173,
+   "heightMM": 26,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Mochiy Pop One",
+    "author": "FONTDASU",
+    "url": "https://github.com/fontdasu/Mochiypop"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "太くて元気な日本語書体です。ワッペンや子どもの服で、遠くからでも目を引きます。画の多い漢字の隙間が埋まらないよう、もとの字より少しだけ細くしました。もとは「モッチーポップ」です。",
+    "en": "A bold, cheerful Japanese font that stands out on patches and children's clothes. The strokes are slightly slimmer than the original so dense kanji stay open. Based on Mochiy Pop."
+   },
+   "cover": "fonts/popji/preview/cover.jpg",
+   "previews": [
+    "fonts/popji/preview/1.jpg",
+    "fonts/popji/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.4/oekaki-shishu-popji-0.4.zip",
+   "size": 6854048,
+   "sha256": "9645f2f96f03d029ea563d2364739cba87759c91900adb89bf376bd12f3f4e5b"
+  },
+  {
+   "id": "script",
+   "kind": "font",
+   "release": "0.2",
+   "name": {
+    "ja": "スクリプト",
+    "en": "Script"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-スクリプト",
+    "en": "Oekaki Embroidery - Script"
+   },
+   "category": {
+    "ja": "手書き",
+    "en": "Script"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "hr",
+    "tr"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（199文字）",
+    "en": "English and European letters, numbers and symbols (199 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 502,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Courgette",
+    "author": "Karolina Lach",
+    "url": "https://github.com/googlefonts/courgette"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "ペンで書いたような、やわらかい斜めの英字です。1文字ずつ離れているので、字の間隔を変えても形がくずれません。名前やお祝いの言葉に。もとは「Courgette」で、線を少し太くしました。",
+    "en": "Soft, slanted lettering that looks written with a pen. The letters stand apart, so the spacing can change without breaking their shapes. For names and warm wishes. Based on Courgette, with slightly thicker strokes."
+   },
+   "cover": "fonts/script/preview/cover.jpg",
+   "previews": [
+    "fonts/script/preview/1.jpg",
+    "fonts/script/preview/2.jpg",
+    "fonts/script/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/script-0.2/oekaki-shishu-script-0.2.zip",
+   "size": 229265,
+   "sha256": "6af6cffa308f573e77ec59b5dd7b771f94ed830ae0a03cf2a9df9658091a303f"
+  },
+  {
+   "id": "shokutaku",
+   "kind": "font",
+   "release": "0.6",
+   "name": {
+    "ja": "食卓",
+    "en": "Table Setting"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-食卓",
+    "en": "Oekaki Embroidery - Table Setting"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 440,
+   "heightMM": 29,
+   "maker": "Prototype Labs LLC",
+   "license": {
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "フォーク・ナイフ・スプーンを並べて組んだ、おえかき刺繍のオリジナル書体です。丸い字はお皿、i と j の点はさくらんぼ。エプロンやランチョンマット、カフェの布小物に。",
+    "en": "An original font laid out with forks, knives and spoons. Round letters are plates, and the dots on i and j are cherries. For aprons, placemats and cafe linens."
+   },
+   "cover": "fonts/shokutaku/preview/cover.jpg",
+   "previews": [
+    "fonts/shokutaku/preview/1.jpg",
+    "fonts/shokutaku/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/shokutaku-0.6/oekaki-shishu-shokutaku-0.6.zip",
+   "size": 72422,
+   "sha256": "2ceef2eae8f0fdc97da536df1730b69af1d42e29f8b22f42e1827c97bd34bb89"
   },
   {
    "id": "silvergothic",
@@ -437,6 +1820,195 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.6/oekaki-shishu-silvergothic-0.6.zip",
    "size": 472649,
    "sha256": "23d7ba2a4ff68c91f9162cc91853f40adcf083c184d1a9dcc95d155cf62d2961"
+  },
+  {
+   "id": "taketoume",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "竹と梅",
+    "en": "Bamboo and Plum"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-竹と梅",
+    "en": "Oekaki Embroidery - Bamboo and Plum"
+   },
+   "category": {
+    "ja": "飾り",
+    "en": "Decorative"
+   },
+   "languages": [
+    "en"
+   ],
+   "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+   },
+   "colors": 3,
+   "stitchesPerGlyph": 410,
+   "heightMM": 27,
+   "maker": "Prototype Labs LLC",
+   "license": {
+    "ja": "作品に無料で使えます。縫った作品の販売もできます。書体データの再配布と販売は禁止です",
+    "en": "Free to use in your work. You may sell items you embroider with it. Redistributing or selling the font data is not allowed"
+   },
+   "changes": {
+    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
+    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+   },
+   "story": {
+    "ja": "門松の竹と、早春に咲く梅を組み合わせた、おえかき刺繍のオリジナル書体です。節のある竹で文字を組み、笹の葉を添えました。i と j の点も小さな梅です。",
+    "en": "An original font that pairs New Year bamboo with early-blooming plum. Letters are built from jointed bamboo with a sprig of leaves. Even the dots on i and j are tiny blossoms."
+   },
+   "cover": "fonts/taketoume/preview/cover.jpg",
+   "previews": [
+    "fonts/taketoume/preview/1.jpg",
+    "fonts/taketoume/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.7/oekaki-shishu-taketoume-0.7.zip",
+   "size": 77585,
+   "sha256": "66b989bcfd0f23897e25e53476b370a5a631c0fd4d07e6a9ea695bbc3a4ba09f"
+  },
+  {
+   "id": "tarot",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "タロット",
+    "en": "Tarot"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-タロット",
+    "en": "Oekaki Embroidery - Tarot"
+   },
+   "category": {
+    "ja": "札",
+    "en": "Cards"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "hr",
+    "tr"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（199文字）",
+    "en": "English and European letters, numbers and symbols (199 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1972,
+   "heightMM": 43,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Metamorphous",
+    "author": "James Grieshaber, Sorkin Type",
+    "url": "https://fonts.google.com/specimen/Metamorphous"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "1文字を1枚の札に見立てました。金の二重枠の中に、太陽・月・星・目・杯・剣・金貨・車輪などの印がひとつずつ入ります。文字は、中世の写本を思わせる英字書体「Metamorphous」がもとです。印はすべて描き起こしました。",
+    "en": "Every letter is a card. Inside a double gold frame sits one emblem: a sun, moon, star, eye, cup, sword, coin or wheel. The letters come from Metamorphous, a typeface with a medieval manuscript feel. All emblems are original drawings."
+   },
+   "cover": "fonts/tarot/preview/cover.jpg",
+   "previews": [
+    "fonts/tarot/preview/1.jpg",
+    "fonts/tarot/preview/2.jpg",
+    "fonts/tarot/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.7/oekaki-shishu-tarot-0.7.zip",
+   "size": 349368,
+   "sha256": "ba8ea31e64c3c8b5f7dd742d62541758d1899fb07ead9e12ad6ba27ea212a573"
+  },
+  {
+   "id": "typewriter",
+   "kind": "font",
+   "release": "0.7",
+   "name": {
+    "ja": "タイプライター",
+    "en": "Typewriter"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-タイプライター",
+    "en": "Oekaki Embroidery - Typewriter"
+   },
+   "category": {
+    "ja": "レトロ",
+    "en": "Retro"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・数字と記号（205文字）",
+    "en": "English and European letters, numbers and symbols (205 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 603,
+   "heightMM": 19,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Courier Prime",
+    "author": "Alan Dague-Greene",
+    "url": "https://github.com/quoteunquoteapps/CourierPrime"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "紙に打った手紙のような書体です。1文字ごとに高さと傾きを少しずらし、インクの濃さで変わる線の太さもまねました。黒1色で、糸切りもほとんどありません。もとは、映画の脚本のために作られた「Courier Prime」です。",
+    "en": "Letters struck onto paper. Each one sits slightly high, low or tilted, and strokes vary in weight as if the ink were uneven. It sews in one color with almost no trims. Based on Courier Prime, a typeface made for screenplays."
+   },
+   "cover": "fonts/typewriter/preview/cover.jpg",
+   "previews": [
+    "fonts/typewriter/preview/1.jpg",
+    "fonts/typewriter/preview/2.jpg",
+    "fonts/typewriter/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.7/oekaki-shishu-typewriter-0.7.zip",
+   "size": 276690,
+   "sha256": "620cbd247914f451937c828ee5f30ca392f19a16f14378950ebfeb9ab4a8bb2e"
   },
   {
    "id": "western",
@@ -510,6 +2082,77 @@
    "sha256": "fad99028999b6c619924c7b23aaf77dd0e1cd4bfdfb8f456c44903cd9453ecdb"
   },
   {
+   "id": "worldsans",
+   "kind": "font",
+   "release": "0.1",
+   "name": {
+    "ja": "ワールドサンス",
+    "en": "World Sans"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-ワールドサンス",
+    "en": "Oekaki Embroidery - World Sans"
+   },
+   "category": {
+    "ja": "サンセリフ",
+    "en": "Sans Serif"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（390文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (390 characters)"
+   },
+   "colors": 1,
+   "stitchesPerGlyph": 430,
+   "heightMM": 22,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Noto Sans",
+    "author": "Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Sans"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+   },
+   "story": {
+    "ja": "é・ü・ñ・ø・ł など、ヨーロッパの国々の文字がそろった、くせのない書体です。声調の印が付くベトナム語も縫えます。名前の印を省かずに、そのままの綴りで名入れできます。もとは、世界中の文字をそろえる目的で作られた「Noto Sans」です。",
+    "en": "A clean font with the accented letters of Europe, from é and ü to ø and ł, plus Vietnamese with its tone marks. Names keep their proper spelling. Based on Noto Sans, a family made to cover the writing systems of the world."
+   },
+   "cover": "fonts/worldsans/preview/cover.jpg",
+   "previews": [
+    "fonts/worldsans/preview/1.jpg",
+    "fonts/worldsans/preview/2.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/worldsans-0.1/oekaki-shishu-worldsans-0.1.zip",
+   "size": 383774,
+   "sha256": "431e02d6c41fb3bfdf8875c5600ea017a2013b5f7687403a9ee27e273aabe094"
+  },
+  {
    "id": "yukiboushi",
    "kind": "font",
    "release": "0.8",
@@ -573,6 +2216,78 @@
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.8/oekaki-shishu-yukiboushi-0.8.zip",
    "size": 295850,
    "sha256": "e435a936d15ab553d471ecff1fe8e0887037de5ff5dee99a3d7a201e6dc4ed86"
+  },
+  {
+   "id": "yukimoyo",
+   "kind": "font",
+   "release": "0.8",
+   "name": {
+    "ja": "雪もよう",
+    "en": "Snowflake Slab"
+   },
+   "officialName": {
+    "ja": "おえかき刺繍-雪もよう",
+    "en": "Oekaki Embroidery - Snowflake Slab"
+   },
+   "category": {
+    "ja": "どっしり",
+    "en": "Bold"
+   },
+   "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
+   ],
+   "characters": {
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
+   },
+   "colors": 2,
+   "stitchesPerGlyph": 1426,
+   "heightMM": 23,
+   "maker": "Prototype Labs LLC",
+   "source": {
+    "name": "Alfa Slab One",
+    "author": "JM Solé",
+    "url": "http://www.jmsole.cl"
+   },
+   "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+   },
+   "changes": {
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+   },
+   "story": {
+    "ja": "どっしりした英字書体「Alfa Slab One」に、雪の結晶をちりばめました。結晶は文字の幅に合わせて大きさを変えています。針数が多めなので、大きなワッペンやバッグに向いています。",
+    "en": "Snowflakes scattered over Alfa Slab One, a heavy slab serif. Each flake is sized to fit the stroke beneath it. It uses many stitches, so it suits large patches and bags."
+   },
+   "cover": "fonts/yukimoyo/preview/cover.jpg",
+   "previews": [
+    "fonts/yukimoyo/preview/1.jpg",
+    "fonts/yukimoyo/preview/2.jpg",
+    "fonts/yukimoyo/preview/3.jpg"
+   ],
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukimoyo-0.8/oekaki-shishu-yukimoyo-0.8.zip",
+   "size": 720947,
+   "sha256": "f068f62cfe00ea9cf8243456d9ce3336fb6ffffcd0d1862230d69d38f24fa4fa"
   }
  ]
 }
