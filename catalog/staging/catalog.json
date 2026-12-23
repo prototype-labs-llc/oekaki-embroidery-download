@@ -855,7 +855,7 @@
   {
    "id": "hans",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "簡体ゴシック",
     "en": "Simplified Chinese Gothic"
@@ -877,7 +877,7 @@
     "en": "6,786 Chinese characters, letters, numbers and symbols (6,899 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 1117,
+   "stitchesPerGlyph": 1114,
    "heightMM": 22,
    "maker": "Prototype Labs LLC",
    "source": {
@@ -890,8 +890,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
+    "en": "Reduced thread buildup in dense characters"
    },
    "story": {
     "ja": "簡体字の書体です。基本の6,763字に、近ごろの名前でよく見る字を加えました。もとは「Noto Sans SC」です。",
@@ -902,9 +902,9 @@
     "fonts/hans/preview/1.jpg",
     "fonts/hans/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hans-0.1/oekaki-shishu-hans-0.1.zip",
-   "size": 11518404,
-   "sha256": "1a174ef8f59d79ff390f15d27c60b1c249c390ff3d1c97817f06820fe876f764"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hans-0.2/oekaki-shishu-hans-0.2.zip",
+   "size": 11512174,
+   "sha256": "9a064094987ff8d76da2a02ff1d1c5a6123a635f4ad97a71691eba4b6a5244dd"
   },
   {
    "id": "hansbrush",
@@ -1071,7 +1071,7 @@
   {
    "id": "hant",
    "kind": "font",
-   "release": "0.1",
+   "release": "0.2",
    "name": {
     "ja": "繁体ゴシック",
     "en": "Traditional Chinese Gothic"
@@ -1093,7 +1093,7 @@
     "en": "5,444 Chinese characters, letters, numbers and symbols (5,557 in total)"
    },
    "colors": 1,
-   "stitchesPerGlyph": 1192,
+   "stitchesPerGlyph": 1189,
    "heightMM": 22,
    "maker": "Prototype Labs LLC",
    "source": {
@@ -1106,8 +1106,8 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
    },
    "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
+    "en": "Reduced thread buildup in dense characters"
    },
    "story": {
     "ja": "台湾や香港で使う繁体字の書体です。よく使う5,401字に、広東語の話し言葉や名前の字も加えました。画の多い字が多いので、3cm前後の大きさで縫うのがおすすめです。もとは「Noto Sans TC」です。",
@@ -1118,9 +1118,9 @@
     "fonts/hant/preview/1.jpg",
     "fonts/hant/preview/2.jpg"
    ],
-   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hant-0.1/oekaki-shishu-hant-0.1.zip",
-   "size": 9706282,
-   "sha256": "56ad2b1131408e03004cb0cc05cae57ec12449d7f972d89cda841b5eec679671"
+   "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hant-0.2/oekaki-shishu-hant-0.2.zip",
+   "size": 9698897,
+   "sha256": "401e240a9a1c8a3444798fd898912dcfe489b6105980ec13882a42ba775dbe1d"
   },
   {
    "id": "hantkai",
