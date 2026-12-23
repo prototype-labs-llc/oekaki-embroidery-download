@@ -1,0 +1,1 @@
+A graceful Traditional Chinese font like those in books from Taiwan and Hong Kong, for weddings and graduations. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Serif TC.

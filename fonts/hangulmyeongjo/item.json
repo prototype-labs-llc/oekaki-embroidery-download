@@ -1,0 +1,43 @@
+{
+  "id": "hangulmyeongjo",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "ハングル明朝",
+    "en": "Hangul Myeongjo"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-ハングル明朝",
+    "en": "Oekaki Embroidery - Hangul Myeongjo"
+  },
+  "category": {
+    "ja": "明朝体",
+    "en": "Serif"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "characters": {
+    "ja": "ハングル2,350字・字母・英数字・記号（計2,501文字）",
+    "en": "2,350 Hangul syllables, jamo, letters, numbers and symbols (2,501 in total)"
+  },
+  "colors": 1,
+  "stitchesPerGlyph": 857,
+  "heightMM": 22,
+  "maker": "Prototype Labs LLC",
+  "source": {
+    "name": "Noto Serif KR",
+    "author": "Adobe, Google",
+    "url": "https://fonts.google.com/noto/specimen/Noto+Serif+KR"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+  },
+  "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+  }
+}
