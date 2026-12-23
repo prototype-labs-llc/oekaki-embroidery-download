@@ -2,7 +2,7 @@
   "id": "marugothic",
   "kind": "font",
   "status": "staging",
-  "release": "0.2",
+  "release": "0.3",
   "name": {
     "ja": "丸ゴシック",
     "en": "Rounded Gothic"
@@ -24,7 +24,7 @@
     "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 990,
+  "stitchesPerGlyph": 1144,
   "heightMM": 21,
   "source": {
     "name": "Zen Maru Gothic",
@@ -36,7 +36,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
   }
 }

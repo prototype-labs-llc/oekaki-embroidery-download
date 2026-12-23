@@ -2,7 +2,7 @@
   "id": "fudemoji",
   "kind": "font",
   "status": "staging",
-  "release": "0.2",
+  "release": "0.3",
   "name": {
     "ja": "筆文字",
     "en": "Brush"
@@ -24,7 +24,7 @@
     "en": "3,307 kanji, kana, letters, numbers and symbols (3,605 in total)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 932,
+  "stitchesPerGlyph": 1076,
   "heightMM": 20,
   "source": {
     "name": "Yuji Syuku",
@@ -36,7 +36,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "正式名称を付けました。縫い目は変わりません",
-    "en": "Added an official name. The stitches are unchanged"
+    "ja": "縫い目を詰め、布が透けにくくしました",
+    "en": "Denser stitching, so less fabric shows through"
   }
 }
