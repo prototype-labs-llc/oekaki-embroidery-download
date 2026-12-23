@@ -30,9 +30,9 @@ def entry(folder):
     info = json.loads(zipfile.ZipFile(io.BytesIO(data)).read("font.json"))
     if (info.get("id"), info.get("release")) != (item["id"], item["release"]):
         sys.exit(f"{tag}: ZIP の中の id・版が item.json と違います")
-    images = sorted(p for p in (folder / "preview").glob("*.png") if p.name != "cover.png")
+    images = sorted(p for p in (folder / "preview").glob("*.jpg") if p.name != "cover.jpg")
     item["story"] = {k: (folder / f"story.{k}.md").read_text().strip() for k in ("ja", "en")}
-    item["cover"] = str((folder / "preview/cover.png").relative_to(root))
+    item["cover"] = str((folder / "preview/cover.jpg").relative_to(root))
     item["previews"] = [str(p.relative_to(root)) for p in images]
     for p in [item["cover"], *item["previews"]]:
         if not (root / p).exists():

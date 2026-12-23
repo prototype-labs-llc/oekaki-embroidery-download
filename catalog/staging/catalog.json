@@ -40,10 +40,10 @@
     "ja": "セーターの編み目を並べて組んだ、おえかき刺繍のオリジナル書体です。V字の編み目を、縦7段の升目に1つずつ置きました。1色で縫え、針数も少なめです。",
     "en": "An original Oekaki Embroidery font built from sweater stitches. V-shaped knit stitches are placed one by one on a grid seven rows tall. It sews in a single color with few stitches."
    },
-   "cover": "fonts/amikomi/preview/cover.png",
+   "cover": "fonts/amikomi/preview/cover.jpg",
    "previews": [
-    "fonts/amikomi/preview/1.png",
-    "fonts/amikomi/preview/2.png"
+    "fonts/amikomi/preview/1.jpg",
+    "fonts/amikomi/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/amikomi-0.6/oekaki-shishu-amikomi-0.6.zip",
    "size": 37553,
@@ -93,10 +93,10 @@
     "ja": "サーカスの貼り紙のような、横にどっしり広い題字です。黄色い字に紺の縁を付け、1文字ずつ少し跳ねるように並べました。もとは、昔の活字の見本から起こした英字書体「Bowlby One」です。",
     "en": "Wide, weighty lettering like a circus poster. Yellow letters with a navy outline bounce gently along the line. Based on Bowlby One, a typeface drawn from old type samples."
    },
-   "cover": "fonts/bigtop/preview/cover.png",
+   "cover": "fonts/bigtop/preview/cover.jpg",
    "previews": [
-    "fonts/bigtop/preview/1.png",
-    "fonts/bigtop/preview/2.png"
+    "fonts/bigtop/preview/1.jpg",
+    "fonts/bigtop/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.1/oekaki-shishu-bigtop-0.1.zip",
    "size": 189099,
@@ -146,10 +146,10 @@
     "ja": "ふくらませた風船ガムのような、まるまるとした題字です。ピンクの字を紫の縁で囲みました。子どもの服やポーチに。もとは、丸くてかわいい書体「Cherry Bomb One」です。",
     "en": "Puffy letters like blown bubblegum, in pink with a purple outline. Great for children's clothes and pouches. Based on Cherry Bomb One, a round and cheerful typeface."
    },
-   "cover": "fonts/bubblegum/preview/cover.png",
+   "cover": "fonts/bubblegum/preview/cover.jpg",
    "previews": [
-    "fonts/bubblegum/preview/1.png",
-    "fonts/bubblegum/preview/2.png"
+    "fonts/bubblegum/preview/1.jpg",
+    "fonts/bubblegum/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.1/oekaki-shishu-bubblegum-0.1.zip",
    "size": 185535,
@@ -199,10 +199,10 @@
     "ja": "1940年代のアメリカのアニメ映画を思わせる題字です。太い字を1文字ずつ跳ねるように傾け、黒い縁と影、左上のつやを付けました。もとは、まるまるとした英字書体「Chango」です。",
     "en": "Lettering in the spirit of 1940s American cartoon title cards. Chunky letters bounce and tilt, with a black outline, a deep shadow and a shine at the upper left. Based on Chango, a plump display typeface."
    },
-   "cover": "fonts/cartoon/preview/cover.png",
+   "cover": "fonts/cartoon/preview/cover.jpg",
    "previews": [
-    "fonts/cartoon/preview/1.png",
-    "fonts/cartoon/preview/2.png"
+    "fonts/cartoon/preview/1.jpg",
+    "fonts/cartoon/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.6/oekaki-shishu-cartoon-0.6.zip",
    "size": 217177,
@@ -252,10 +252,10 @@
     "ja": "線の端に小さな飾りのある、本の文字のような落ち着いた英字です。贈りものや記念の品の名入れに。細い線も糸が途切れないよう、太めの字を使いました。もとは「Lora」です。",
     "en": "Calm, bookish lettering with small serifs, for gifts and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Lora."
    },
-   "cover": "fonts/classicserif/preview/cover.png",
+   "cover": "fonts/classicserif/preview/cover.jpg",
    "previews": [
-    "fonts/classicserif/preview/1.png",
-    "fonts/classicserif/preview/2.png"
+    "fonts/classicserif/preview/1.jpg",
+    "fonts/classicserif/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/classicserif-0.1/oekaki-shishu-classicserif-0.1.zip",
    "size": 88465,
@@ -305,10 +305,10 @@
     "ja": "大学のスウェットやチームのジャケットでおなじみの、角ばった英字です。小文字を打つと、小さめの大文字になります。背番号にも。もとは「Graduate」で、縫いやすいように線を太くしました。",
     "en": "Squared letters familiar from college sweatshirts and team jackets. Lowercase letters appear as small capitals, and the numbers suit jerseys too. Based on Graduate, with thicker strokes for sewing."
    },
-   "cover": "fonts/college/preview/cover.png",
+   "cover": "fonts/college/preview/cover.jpg",
    "previews": [
-    "fonts/college/preview/1.png",
-    "fonts/college/preview/2.png"
+    "fonts/college/preview/1.jpg",
+    "fonts/college/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/college-0.1/oekaki-shishu-college-0.1.zip",
    "size": 77799,
@@ -358,10 +358,10 @@
     "ja": "漫画の決めぜりふのような、力強い題字です。白い字に黒い縁なので、濃い色の布でもくっきり出ます。もとは、太くてやわらかい英字書体「Lilita One」です。",
     "en": "Punchy lettering for a comic book moment. White letters with a black outline stand out even on dark fabric. Based on Lilita One, a bold typeface with soft curves."
    },
-   "cover": "fonts/comic/preview/cover.png",
+   "cover": "fonts/comic/preview/cover.jpg",
    "previews": [
-    "fonts/comic/preview/1.png",
-    "fonts/comic/preview/2.png"
+    "fonts/comic/preview/1.jpg",
+    "fonts/comic/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.1/oekaki-shishu-comic-0.1.zip",
    "size": 175626,
@@ -412,10 +412,10 @@
     "ja": "筆で書いた手の動きが残る日本語書体です。はっぴや道着、のれんなど、和の品によく合います。もとは、手書きの文字から作られた「Yuji Syuku」です。",
     "en": "A Japanese font that keeps the movement of a hand-held brush. It suits happi coats, martial arts uniforms and noren curtains. Based on Yuji Syuku, which was made from handwritten characters."
    },
-   "cover": "fonts/fudemoji/preview/cover.png",
+   "cover": "fonts/fudemoji/preview/cover.jpg",
    "previews": [
-    "fonts/fudemoji/preview/1.png",
-    "fonts/fudemoji/preview/2.png"
+    "fonts/fudemoji/preview/1.jpg",
+    "fonts/fudemoji/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/fudemoji-0.4/oekaki-shishu-fudemoji-0.4.zip",
    "size": 7084839,
@@ -465,10 +465,10 @@
     "ja": "松に始まり桐に終わる、花札の12か月の草花を1枚ずつ描き起こしました。A から順に、松・梅・桜・藤・菖蒲・牡丹・萩・月・菊・紅葉・柳・桐。数字も月に合わせていて、1は松、2は梅です。文字は、筆の勢いがある書体「Potta One」がもとです。",
     "en": "The twelve months of hanafuda, newly drawn: pine, plum, cherry, wisteria, iris, peony, bush clover, moon, chrysanthemum, maple, willow and paulownia. Numbers follow the months, so 1 is pine and 2 is plum. The letters come from Potta One, a lively brush-style typeface."
    },
-   "cover": "fonts/hanafuda/preview/cover.png",
+   "cover": "fonts/hanafuda/preview/cover.jpg",
    "previews": [
-    "fonts/hanafuda/preview/1.png",
-    "fonts/hanafuda/preview/2.png"
+    "fonts/hanafuda/preview/1.jpg",
+    "fonts/hanafuda/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/hanafuda-0.6/oekaki-shishu-hanafuda-0.6.zip",
    "size": 166083,
@@ -519,10 +519,10 @@
     "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
     "en": "A Japanese font with full kanji coverage for names and messages, including every jōyō character and nearly all kanji approved for names. Slanted stitches give each stroke a soft shine, and the weight keeps even dense kanji open. Based on Noto Sans JP, a widely used and highly readable typeface."
    },
-   "cover": "fonts/kanjigothic/preview/cover.png",
+   "cover": "fonts/kanjigothic/preview/cover.jpg",
    "previews": [
-    "fonts/kanjigothic/preview/1.png",
-    "fonts/kanjigothic/preview/2.png"
+    "fonts/kanjigothic/preview/1.jpg",
+    "fonts/kanjigothic/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/kanjigothic-0.5/oekaki-shishu-kanjigothic-0.5.zip",
    "size": 5929292,
@@ -573,10 +573,10 @@
     "ja": "角の丸い、やさしい印象の日本語書体です。園や学校の持ちものの名前つけに向いています。漢字まで入り、画の多い字でも読める太さにしました。もとは「Zen Maru Gothic」です。",
     "en": "A soft Japanese font with rounded corners, well suited to name labels for school and kindergarten. It includes kanji, at a weight that keeps dense characters readable. Based on Zen Maru Gothic."
    },
-   "cover": "fonts/marugothic/preview/cover.png",
+   "cover": "fonts/marugothic/preview/cover.jpg",
    "previews": [
-    "fonts/marugothic/preview/1.png",
-    "fonts/marugothic/preview/2.png"
+    "fonts/marugothic/preview/1.jpg",
+    "fonts/marugothic/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/marugothic-0.4/oekaki-shishu-marugothic-0.4.zip",
    "size": 6621476,
@@ -627,10 +627,10 @@
     "ja": "はねや払いの美しい、あらたまった場に似合う日本語書体です。お祝いや記念の品に。細い横の線も糸が切れずに出るよう、太めの字を使いました。もとは「しっぽり明朝」です。",
     "en": "A Japanese font with graceful hooks and sweeps for celebrations and keepsakes. A heavier weight keeps the thin horizontal strokes clear in thread. Based on Shippori Mincho."
    },
-   "cover": "fonts/mincho/preview/cover.png",
+   "cover": "fonts/mincho/preview/cover.jpg",
    "previews": [
-    "fonts/mincho/preview/1.png",
-    "fonts/mincho/preview/2.png"
+    "fonts/mincho/preview/1.jpg",
+    "fonts/mincho/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mincho-0.4/oekaki-shishu-mincho-0.4.zip",
    "size": 6826947,
@@ -675,10 +675,10 @@
     "ja": "ご祝儀袋にかける水引を手本にした、おえかき刺繍のオリジナル書体です。紅・白・金の3本を並べて文字の形に曲げ、大文字と数字には梅を1輪添えました。お正月のほか、結婚や出産のお祝いにも。",
     "en": "An original font inspired by mizuhiki, the cords tied around Japanese gift envelopes. Red, white and gold cords run side by side, and each capital and number carries a plum blossom. For New Year, weddings and new babies."
    },
-   "cover": "fonts/mizuhiki/preview/cover.png",
+   "cover": "fonts/mizuhiki/preview/cover.jpg",
    "previews": [
-    "fonts/mizuhiki/preview/1.png",
-    "fonts/mizuhiki/preview/2.png"
+    "fonts/mizuhiki/preview/1.jpg",
+    "fonts/mizuhiki/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/mizuhiki-0.7/oekaki-shishu-mizuhiki-0.7.zip",
    "size": 98408,
@@ -728,10 +728,10 @@
     "ja": "飾りのない、すっきりした英字です。名前、ロゴ、日付と、何にでも合わせやすい1色の書体です。もとは、ブエノスアイレスの古い看板から生まれた「Montserrat」です。",
     "en": "Clean lettering with no extra decoration. It sews in one color and suits names, logos and dates alike. Based on Montserrat, a typeface inspired by old signs in Buenos Aires."
    },
-   "cover": "fonts/modernsans/preview/cover.png",
+   "cover": "fonts/modernsans/preview/cover.jpg",
    "previews": [
-    "fonts/modernsans/preview/1.png",
-    "fonts/modernsans/preview/2.png"
+    "fonts/modernsans/preview/1.jpg",
+    "fonts/modernsans/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/modernsans-0.1/oekaki-shishu-modernsans-0.1.zip",
    "size": 74826,
@@ -781,10 +781,10 @@
     "ja": "縦に長く、幅の狭い英字です。長い名前や店名も、限られた幅に大きく入ります。タグや帽子、エプロンの胸元に。もとは「Oswald」です。",
     "en": "Tall, narrow lettering that fits long names and shop names into a small width. For tags, caps and apron bibs. Based on Oswald."
    },
-   "cover": "fonts/narrowsans/preview/cover.png",
+   "cover": "fonts/narrowsans/preview/cover.jpg",
    "previews": [
-    "fonts/narrowsans/preview/1.png",
-    "fonts/narrowsans/preview/2.png"
+    "fonts/narrowsans/preview/1.jpg",
+    "fonts/narrowsans/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/narrowsans-0.1/oekaki-shishu-narrowsans-0.1.zip",
    "size": 69632,
@@ -835,10 +835,10 @@
     "ja": "太くて元気な日本語書体です。ワッペンや子どもの服で、遠くからでも目を引きます。画の多い漢字の隙間が埋まらないよう、もとの字より少しだけ細くしました。もとは「モッチーポップ」です。",
     "en": "A bold, cheerful Japanese font that stands out on patches and children's clothes. The strokes are slightly slimmer than the original so dense kanji stay open. Based on Mochiy Pop."
    },
-   "cover": "fonts/popji/preview/cover.png",
+   "cover": "fonts/popji/preview/cover.jpg",
    "previews": [
-    "fonts/popji/preview/1.png",
-    "fonts/popji/preview/2.png"
+    "fonts/popji/preview/1.jpg",
+    "fonts/popji/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/popji-0.4/oekaki-shishu-popji-0.4.zip",
    "size": 6854048,
@@ -888,10 +888,10 @@
     "ja": "ペンで書いたような、やわらかい斜めの英字です。1文字ずつ離れているので、字の間隔を変えても形がくずれません。名前やお祝いの言葉に。もとは「Courgette」で、線を少し太くしました。",
     "en": "Soft, slanted lettering that looks written with a pen. The letters stand apart, so the spacing can change without breaking their shapes. For names and warm wishes. Based on Courgette, with slightly thicker strokes."
    },
-   "cover": "fonts/script/preview/cover.png",
+   "cover": "fonts/script/preview/cover.jpg",
    "previews": [
-    "fonts/script/preview/1.png",
-    "fonts/script/preview/2.png"
+    "fonts/script/preview/1.jpg",
+    "fonts/script/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/script-0.1/oekaki-shishu-script-0.1.zip",
    "size": 89852,
@@ -936,10 +936,10 @@
     "ja": "フォーク・ナイフ・スプーンを並べて組んだ、おえかき刺繍のオリジナル書体です。丸い字はお皿、i と j の点はさくらんぼ。エプロンやランチョンマット、カフェの布小物に。",
     "en": "An original font laid out with forks, knives and spoons. Round letters are plates, and the dots on i and j are cherries. For aprons, placemats and cafe linens."
    },
-   "cover": "fonts/shokutaku/preview/cover.png",
+   "cover": "fonts/shokutaku/preview/cover.jpg",
    "previews": [
-    "fonts/shokutaku/preview/1.png",
-    "fonts/shokutaku/preview/2.png"
+    "fonts/shokutaku/preview/1.jpg",
+    "fonts/shokutaku/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/shokutaku-0.6/oekaki-shishu-shokutaku-0.6.zip",
    "size": 72422,
@@ -989,10 +989,10 @@
     "ja": "銀細工のアクセサリーを思わせる、重厚なブラックレターです。黒い縁の中を銀で埋め、左上に光、右下に影を入れて、彫ったような厚みを出しました。もとは、中世の写本の文字を受け継ぐ英字書体「UnifrakturCook」です。",
     "en": "Heavy blackletter in the spirit of carved silver jewelry. A black rim holds a silver face, with light at the upper left and shadow at the lower right for a chiseled look. Based on UnifrakturCook, a typeface rooted in medieval manuscripts."
    },
-   "cover": "fonts/silvergothic/preview/cover.png",
+   "cover": "fonts/silvergothic/preview/cover.jpg",
    "previews": [
-    "fonts/silvergothic/preview/1.png",
-    "fonts/silvergothic/preview/2.png"
+    "fonts/silvergothic/preview/1.jpg",
+    "fonts/silvergothic/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/silvergothic-0.5/oekaki-shishu-silvergothic-0.5.zip",
    "size": 232549,
@@ -1037,10 +1037,10 @@
     "ja": "門松の竹と、早春に咲く梅を組み合わせた、おえかき刺繍のオリジナル書体です。節のある竹で文字を組み、笹の葉を添えました。i と j の点も小さな梅です。",
     "en": "An original font that pairs New Year bamboo with early-blooming plum. Letters are built from jointed bamboo with a sprig of leaves. Even the dots on i and j are tiny blossoms."
    },
-   "cover": "fonts/taketoume/preview/cover.png",
+   "cover": "fonts/taketoume/preview/cover.jpg",
    "previews": [
-    "fonts/taketoume/preview/1.png",
-    "fonts/taketoume/preview/2.png"
+    "fonts/taketoume/preview/1.jpg",
+    "fonts/taketoume/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/taketoume-0.7/oekaki-shishu-taketoume-0.7.zip",
    "size": 77585,
@@ -1090,10 +1090,10 @@
     "ja": "1文字を1枚の札に見立てました。金の二重枠の中に、太陽・月・星・目・杯・剣・金貨・車輪などの印がひとつずつ入ります。文字は、中世の写本を思わせる英字書体「Metamorphous」がもとです。印はすべて描き起こしました。",
     "en": "Every letter is a card. Inside a double gold frame sits one emblem: a sun, moon, star, eye, cup, sword, coin or wheel. The letters come from Metamorphous, a typeface with a medieval manuscript feel. All emblems are original drawings."
    },
-   "cover": "fonts/tarot/preview/cover.png",
+   "cover": "fonts/tarot/preview/cover.jpg",
    "previews": [
-    "fonts/tarot/preview/1.png",
-    "fonts/tarot/preview/2.png"
+    "fonts/tarot/preview/1.jpg",
+    "fonts/tarot/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/tarot-0.6/oekaki-shishu-tarot-0.6.zip",
    "size": 141969,
@@ -1143,10 +1143,10 @@
     "ja": "紙に打った手紙のような書体です。1文字ごとに高さと傾きを少しずらし、インクの濃さで変わる線の太さもまねました。黒1色で、糸切りもほとんどありません。もとは、映画の脚本のために作られた「Courier Prime」です。",
     "en": "Letters struck onto paper. Each one sits slightly high, low or tilted, and strokes vary in weight as if the ink were uneven. It sews in one color with almost no trims. Based on Courier Prime, a typeface made for screenplays."
    },
-   "cover": "fonts/typewriter/preview/cover.png",
+   "cover": "fonts/typewriter/preview/cover.jpg",
    "previews": [
-    "fonts/typewriter/preview/1.png",
-    "fonts/typewriter/preview/2.png"
+    "fonts/typewriter/preview/1.jpg",
+    "fonts/typewriter/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/typewriter-0.6/oekaki-shishu-typewriter-0.6.zip",
    "size": 105361,
@@ -1196,10 +1196,10 @@
     "ja": "西部劇の看板やポスターを思わせる、背の高い題字です。クリーム色の太い字を、赤い縁で囲みました。もとは、1950年代の手書き文字を手本にした英字書体「Ranchers」です。",
     "en": "Tall lettering that brings western signs and posters to mind. Thick cream letters sit inside a red outline. Based on Ranchers, a typeface inspired by hand lettering from the 1950s."
    },
-   "cover": "fonts/western/preview/cover.png",
+   "cover": "fonts/western/preview/cover.jpg",
    "previews": [
-    "fonts/western/preview/1.png",
-    "fonts/western/preview/2.png"
+    "fonts/western/preview/1.jpg",
+    "fonts/western/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/western-0.1/oekaki-shishu-western-0.1.zip",
    "size": 182480,
@@ -1249,10 +1249,10 @@
     "ja": "丸くて太い英字書体「Fredoka」に、雪を積もらせました。上を向いた縁にだけ雪が残り、ところどころ少し垂れています。1文字ずつ、紺の文字を縫ってから白い雪を重ねます。",
     "en": "Snow settles on Fredoka, a round and friendly typeface. It rests only on edges that face up, with a few drips here and there. Each letter is sewn in navy first, then topped with white."
    },
-   "cover": "fonts/yukiboushi/preview/cover.png",
+   "cover": "fonts/yukiboushi/preview/cover.jpg",
    "previews": [
-    "fonts/yukiboushi/preview/1.png",
-    "fonts/yukiboushi/preview/2.png"
+    "fonts/yukiboushi/preview/1.jpg",
+    "fonts/yukiboushi/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukiboushi-0.7/oekaki-shishu-yukiboushi-0.7.zip",
    "size": 149997,
@@ -1302,10 +1302,10 @@
     "ja": "どっしりした英字書体「Alfa Slab One」に、雪の結晶をちりばめました。結晶は文字の幅に合わせて大きさを変えています。針数が多めなので、大きなワッペンやバッグに向いています。",
     "en": "Snowflakes scattered over Alfa Slab One, a heavy slab serif. Each flake is sized to fit the stroke beneath it. It uses many stitches, so it suits large patches and bags."
    },
-   "cover": "fonts/yukimoyo/preview/cover.png",
+   "cover": "fonts/yukimoyo/preview/cover.jpg",
    "previews": [
-    "fonts/yukimoyo/preview/1.png",
-    "fonts/yukimoyo/preview/2.png"
+    "fonts/yukimoyo/preview/1.jpg",
+    "fonts/yukimoyo/preview/2.jpg"
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/yukimoyo-0.7/oekaki-shishu-yukimoyo-0.7.zip",
    "size": 177750,
