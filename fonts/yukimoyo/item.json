@@ -2,7 +2,7 @@
   "id": "yukimoyo",
   "kind": "font",
   "status": "staging",
-  "release": "0.7",
+  "release": "0.8",
   "name": {
     "ja": "雪もよう",
     "en": "Snowflake Slab"
@@ -16,14 +16,32 @@
     "en": "Bold"
   },
   "languages": [
-    "en"
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "nb",
+    "fi",
+    "is",
+    "pl",
+    "cs",
+    "hu",
+    "ro",
+    "hr",
+    "tr",
+    "vi"
   ],
   "characters": {
-    "ja": "英字・数字と記号17種（79文字）",
-    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+    "ja": "英字・ヨーロッパの文字・ベトナムの文字・数字と記号（304文字）",
+    "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
   },
   "colors": 2,
-  "stitchesPerGlyph": 1171,
+  "stitchesPerGlyph": 1426,
   "heightMM": 23,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -36,7 +54,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
-    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
+    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
   }
 }

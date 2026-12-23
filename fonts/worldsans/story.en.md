@@ -1,0 +1,1 @@
+A clean font with the accented letters of Europe, from é and ü to ø and ł, plus Vietnamese with its tone marks. Names keep their proper spelling. Based on Noto Sans, a family made to cover the writing systems of the world.

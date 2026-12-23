@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 root = pathlib.Path(__file__).resolve().parent.parent
 repo = "https://github.com/prototype-labs-llc/oekaki-embroidery-download"
-language = {"ja": "日本語", "en": "英字", "ko": "韓国語"}
+language = {"ja": "日本語", "en": "英字", "ko": "韓国語", "zh-Hant": "中国語（繁体）", "zh-Hans": "中国語（簡体）", "de": "ドイツ語", "fr": "フランス語", "es": "スペイン語", "pt": "ポルトガル語", "it": "イタリア語", "nl": "オランダ語", "sv": "スウェーデン語", "da": "デンマーク語", "nb": "ノルウェー語", "fi": "フィンランド語", "is": "アイスランド語", "pl": "ポーランド語", "cs": "チェコ語", "hu": "ハンガリー語", "ro": "ルーマニア語", "hr": "クロアチア語", "tr": "トルコ語", "vi": "ベトナム語"}
 
 
 def read(path):

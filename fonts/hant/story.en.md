@@ -1,0 +1,1 @@
+A Traditional Chinese font for Taiwan and Hong Kong. It covers 5,401 common characters, with extras for names and spoken Cantonese. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Sans TC.
