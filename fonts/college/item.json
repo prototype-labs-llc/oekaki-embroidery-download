@@ -1,0 +1,42 @@
+{
+  "id": "college",
+  "kind": "font",
+  "status": "staging",
+  "release": "0.1",
+  "name": {
+    "ja": "カレッジ",
+    "en": "College"
+  },
+  "officialName": {
+    "ja": "おえかき刺繍-カレッジ",
+    "en": "Oekaki Embroidery - College"
+  },
+  "category": {
+    "ja": "スポーツ",
+    "en": "Sports"
+  },
+  "languages": [
+    "en"
+  ],
+  "characters": {
+    "ja": "英字・数字と記号17種（79文字）",
+    "en": "A–Z, a–z, 0–9 and 17 symbols (79 characters)"
+  },
+  "colors": 1,
+  "stitchesPerGlyph": 424,
+  "heightMM": 23,
+  "maker": "Prototype Labs LLC",
+  "source": {
+    "name": "Graduate",
+    "author": "Eduardo Tunni",
+    "url": "https://github.com/etunni/graduate"
+  },
+  "license": {
+    "ja": "SIL Open Font License 1.1\n書体を誰でも自由に使えるようにするための、世界で広く使われている利用条件です。作品に無料で使え、縫った作品の販売もできます。書体データは、著作権表示と条件文を付ければ再配布できますが、書体データだけの販売はできません。",
+    "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
+  },
+  "changes": {
+    "ja": "最初の版です",
+    "en": "First version"
+  }
+}

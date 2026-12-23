@@ -1,0 +1,1 @@
+Soft, slanted lettering that looks written with a pen. The letters stand apart, so the spacing can change without breaking their shapes. For names and warm wishes. Based on Courgette, with slightly thicker strokes.
