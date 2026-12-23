@@ -2,7 +2,7 @@
   "id": "hans",
   "kind": "font",
   "status": "staging",
-  "release": "0.1",
+  "release": "0.2",
   "name": {
     "ja": "簡体ゴシック",
     "en": "Simplified Chinese Gothic"
@@ -24,7 +24,7 @@
     "en": "6,786 Chinese characters, letters, numbers and symbols (6,899 in total)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 1117,
+  "stitchesPerGlyph": 1114,
   "heightMM": 22,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -37,7 +37,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "最初の版です",
-    "en": "First version"
+    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
+    "en": "Reduced thread buildup in dense characters"
   }
 }
