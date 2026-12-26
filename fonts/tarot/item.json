@@ -1,8 +1,8 @@
 {
   "id": "tarot",
   "kind": "font",
-  "status": "published",
-  "release": "0.7",
+  "status": "staging",
+  "release": "0.8",
   "name": {
     "ja": "タロット",
     "en": "Tarot"
@@ -39,7 +39,7 @@
     "en": "English and European letters, numbers and symbols (199 characters)"
   },
   "colors": 2,
-  "stitchesPerGlyph": 1972,
+  "stitchesPerGlyph": 1982,
   "heightMM": 43,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -52,7 +52,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
-    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+    "ja": "塗りの針穴を散らし、斜めの線が並んで見えないようにしました。文字の形と大きさは変わりません",
+    "en": "Scattered the needle points in the fill so they no longer line up in diagonal rows. Letter shapes and sizes are unchanged"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "modernsans",
   "kind": "font",
-  "status": "published",
-  "release": "0.2",
+  "status": "staging",
+  "release": "0.3",
   "name": {
     "ja": "モダンサンス",
     "en": "Modern Sans"
@@ -41,7 +41,7 @@
     "en": "English and European letters, Vietnamese letters, numbers and symbols (304 characters)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 434,
+  "stitchesPerGlyph": 440,
   "heightMM": 21,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -54,7 +54,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "ä・é・ñ など、ヨーロッパの文字を足しました。今までの文字の縫い目は変わりません",
-    "en": "Added European letters such as ä, é and ñ. The stitches of the existing characters are unchanged"
+    "ja": "長い糸の継ぎ目を散らし、文字の中に出ていた筋を目立たなくしました。文字の形と大きさは変わりません",
+    "en": "Scattered the joins in long stitches so they no longer stand out as lines inside the letters. Letter shapes and sizes are unchanged"
   }
 }

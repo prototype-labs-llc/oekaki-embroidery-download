@@ -1,8 +1,8 @@
 {
   "id": "marugothic",
   "kind": "font",
-  "status": "published",
-  "release": "0.4",
+  "status": "staging",
+  "release": "0.5",
   "name": {
     "ja": "丸ゴシック",
     "en": "Rounded Gothic"
@@ -24,7 +24,7 @@
     "en": "3,267 kanji, kana, letters, numbers and symbols (3,564 in total)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 1144,
+  "stitchesPerGlyph": 1146,
   "heightMM": 21,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -37,7 +37,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "刺繍データの制作者を記載しました。縫い目は変わりません",
-    "en": "Added the maker of the embroidery data. The stitches are unchanged"
+    "ja": "長い糸の継ぎ目を散らし、文字の中に出ていた筋を目立たなくしました。文字の形と大きさは変わりません",
+    "en": "Scattered the joins in long stitches so they no longer stand out as lines inside the letters. Letter shapes and sizes are unchanged"
   }
 }

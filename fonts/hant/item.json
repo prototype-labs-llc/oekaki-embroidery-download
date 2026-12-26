@@ -1,8 +1,8 @@
 {
   "id": "hant",
   "kind": "font",
-  "status": "published",
-  "release": "0.2",
+  "status": "staging",
+  "release": "0.3",
   "name": {
     "ja": "繁体ゴシック",
     "en": "Traditional Chinese Gothic"
@@ -24,7 +24,7 @@
     "en": "5,444 Chinese characters, letters, numbers and symbols (5,557 in total)"
   },
   "colors": 1,
-  "stitchesPerGlyph": 1189,
+  "stitchesPerGlyph": 1190,
   "heightMM": 22,
   "maker": "Prototype Labs LLC",
   "source": {
@@ -37,7 +37,7 @@
     "en": "SIL Open Font License 1.1\nA widely used license that lets anyone use a font freely. You can use it in your work for free and sell items you embroider with it. The font data may be shared with its copyright notice and license text, but may not be sold on its own."
   },
   "changes": {
-    "ja": "画の多い字で、糸が1か所に重なりすぎないようにしました",
-    "en": "Reduced thread buildup in dense characters"
+    "ja": "長い糸の継ぎ目を散らし、文字の中に出ていた筋を目立たなくしました。文字の形と大きさは変わりません",
+    "en": "Scattered the joins in long stitches so they no longer stand out as lines inside the letters. Letter shapes and sizes are unchanged"
   }
 }
