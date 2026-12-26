@@ -11,6 +11,10 @@ status  staging   確認用の目録だけに出す。前の版が本番にあ�
 見本画像は preview/<版>/ があればそこから、無ければ preview/ から取る。
 新しい版を確認用だけで試すときは、画像を preview/<版>/ に置く。
 同じ場所を上書きすると、公開中の版の見本まで変わってしまう。
+
+bundle  種類(「標準」と「枠だけ」など)が2つ以上入った ZIP。アプリの 1.12 までは
+        そういう ZIP を断るので、release には1種類だけの版を残し、こちらは別に書く。
+        読めるアプリだけが bundle の版を使う。足す見本画像は preview/<bundle の版>/ に置く
 """
 import hashlib, json, pathlib, sys, urllib.request, zipfile, io
 from concurrent.futures import ThreadPoolExecutor
@@ -24,16 +28,25 @@ def read(path):
     return json.loads(path.read_text()) if path.exists() else {"format": 1, "items": []}
 
 
+def package(id, release, editions=None):
+    """置いてある ZIP の url・大きさ・SHA-256。中の id・版・種類が合わなければ止まる"""
+    tag = f"{id}-{release}"
+    url = f"{repo}/releases/download/{tag}/oekaki-shishu-{tag}.zip"
+    data = urllib.request.urlopen(url, timeout=60).read()
+    z = zipfile.ZipFile(io.BytesIO(data))
+    infos = [json.loads(z.read(n)) for n in z.namelist() if n.split("/")[-1] == "font.json"]
+    if {(i.get("id"), i.get("release")) for i in infos} != {(id, release)}:
+        sys.exit(f"{tag}: ZIP の中の id・版が item.json と違います")
+    if [i.get("edition") for i in infos] != [e["ja"] for e in editions or [{"ja": "標準"}]]:
+        sys.exit(f"{tag}: ZIP の中の種類が item.json と違います")
+    return {"url": url, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+
+
 def entry(folder):
     item = json.loads((folder / "item.json").read_text())
     if item["id"] != folder.name:
         sys.exit(f"{folder}: id とフォルダ名が違います")
-    tag = f'{item["id"]}-{item["release"]}'
-    url = f"{repo}/releases/download/{tag}/oekaki-shishu-{tag}.zip"
-    data = urllib.request.urlopen(url, timeout=60).read()
-    info = json.loads(zipfile.ZipFile(io.BytesIO(data)).read("font.json"))
-    if (info.get("id"), info.get("release")) != (item["id"], item["release"]):
-        sys.exit(f"{tag}: ZIP の中の id・版が item.json と違います")
+    files = package(item["id"], item["release"])
     preview = folder / "preview" / item["release"]
     if not preview.is_dir():
         preview = folder / "preview"
@@ -41,10 +54,16 @@ def entry(folder):
     item["story"] = {k: (folder / f"story.{k}.md").read_text().strip() for k in ("ja", "en")}
     item["cover"] = str((preview / "cover.jpg").relative_to(root))
     item["previews"] = [str(p.relative_to(root)) for p in images]
-    for p in [item["cover"], *item["previews"]]:
+    if bundle := item.pop("bundle", None):
+        added = sorted((folder / "preview" / bundle["release"]).glob("*.jpg"))
+        bundle["previews"] = [str(p.relative_to(root)) for p in added] + item["previews"]
+        bundle.update(package(item["id"], bundle["release"], bundle["editions"]))
+    for p in [item["cover"], *(bundle or item)["previews"]]:
         if not (root / p).exists():
             sys.exit(f"{p} がありません")
-    item["url"], item["size"], item["sha256"] = url, len(data), hashlib.sha256(data).hexdigest()
+    item.update(files)
+    if bundle:
+        item["bundle"] = bundle
     return item
 
 
@@ -74,7 +93,7 @@ write(live_path, live)
 write(root / "catalog/staging/catalog.json", staging)
 
 rows = ["いまは準備中で、正式に配布しているものはまだありません。"] if not live else ["| 書体 | 言語 | 版 |", "|---|---|---|"] + [
-    f'| [{i["officialName"]["ja"]}]({i["url"]}) | {"・".join(language.get(x, x) for x in i["languages"])} | {i["release"]} |' for i in live]
+    f'| [{i["officialName"]["ja"]}]({(i.get("bundle") or i)["url"]}) | {"・".join(language.get(x, x) for x in i["languages"])} | {(i.get("bundle") or i)["release"]} |' for i in live]
 readme = root / "README.md"
 text = readme.read_text()
 a, b = "<!-- 一覧(自動) -->", "<!-- /一覧 -->"

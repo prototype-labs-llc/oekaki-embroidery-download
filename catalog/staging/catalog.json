@@ -109,7 +109,34 @@
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.4/oekaki-shishu-bigtop-0.4.zip",
    "size": 409669,
-   "sha256": "f559671caab079b1f60db8a0351fee92e065a8ad8cf33d1b82f0359d49595c7e"
+   "sha256": "f559671caab079b1f60db8a0351fee92e065a8ad8cf33d1b82f0359d49595c7e",
+   "bundle": {
+    "release": "0.5",
+    "changes": {
+     "ja": "縁だけを縫う「枠だけ」を足しました。文字の中に布の色が出ます。今までの文字の縫い目は変わりません",
+     "en": "Added an Outline style that sews only the edges, so the fabric shows through the letters. The existing characters are unchanged"
+    },
+    "editions": [
+     {
+      "ja": "標準",
+      "en": "Default"
+     },
+     {
+      "ja": "枠だけ",
+      "en": "Outline"
+     }
+    ],
+    "previews": [
+     "fonts/bigtop/preview/0.5/1.jpg",
+     "fonts/bigtop/preview/0.5/2.jpg",
+     "fonts/bigtop/preview/0.4/1.jpg",
+     "fonts/bigtop/preview/0.4/2.jpg",
+     "fonts/bigtop/preview/0.4/3.jpg"
+    ],
+    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bigtop-0.5/oekaki-shishu-bigtop-0.5.zip",
+    "size": 611726,
+    "sha256": "56d775f00849c8dcf4419f68bf02afe8474ad133a6abebf2afaa6c40783ce2fd"
+   }
   },
   {
    "id": "bubblegum",
@@ -181,7 +208,34 @@
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.4/oekaki-shishu-bubblegum-0.4.zip",
    "size": 847979,
-   "sha256": "29bee2c306441bf88620be3c8bfc5689c22ee1d152ba87aa0fba1b681d682ce0"
+   "sha256": "29bee2c306441bf88620be3c8bfc5689c22ee1d152ba87aa0fba1b681d682ce0",
+   "bundle": {
+    "release": "0.5",
+    "changes": {
+     "ja": "縁だけを縫う「枠だけ」を足しました。文字の中に布の色が出ます。今までの文字の縫い目は変わりません",
+     "en": "Added an Outline style that sews only the edges, so the fabric shows through the letters. The existing characters are unchanged"
+    },
+    "editions": [
+     {
+      "ja": "標準",
+      "en": "Default"
+     },
+     {
+      "ja": "枠だけ",
+      "en": "Outline"
+     }
+    ],
+    "previews": [
+     "fonts/bubblegum/preview/0.5/1.jpg",
+     "fonts/bubblegum/preview/0.5/2.jpg",
+     "fonts/bubblegum/preview/0.4/1.jpg",
+     "fonts/bubblegum/preview/0.4/2.jpg",
+     "fonts/bubblegum/preview/0.4/3.jpg"
+    ],
+    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/bubblegum-0.5/oekaki-shishu-bubblegum-0.5.zip",
+    "size": 1272447,
+    "sha256": "cabea13b17597497543fd1f956361eefad6ab21280bd23413b2f16adcd6ac37c"
+   }
   },
   {
    "id": "cartoon",
@@ -246,7 +300,34 @@
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.8/oekaki-shishu-cartoon-0.8.zip",
    "size": 462972,
-   "sha256": "cd65a9bc97965604cc04a7d1fab74d24c53725f871b8cf5cb3ee34472c642345"
+   "sha256": "cd65a9bc97965604cc04a7d1fab74d24c53725f871b8cf5cb3ee34472c642345",
+   "bundle": {
+    "release": "0.9",
+    "changes": {
+     "ja": "縁だけを縫う「枠だけ」を足しました。文字の中に布の色が出ます。今までの文字の縫い目は変わりません",
+     "en": "Added an Outline style that sews only the edges, so the fabric shows through the letters. The existing characters are unchanged"
+    },
+    "editions": [
+     {
+      "ja": "標準",
+      "en": "Default"
+     },
+     {
+      "ja": "枠だけ",
+      "en": "Outline"
+     }
+    ],
+    "previews": [
+     "fonts/cartoon/preview/0.9/1.jpg",
+     "fonts/cartoon/preview/0.9/2.jpg",
+     "fonts/cartoon/preview/0.8/1.jpg",
+     "fonts/cartoon/preview/0.8/2.jpg",
+     "fonts/cartoon/preview/0.8/3.jpg"
+    ],
+    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/cartoon-0.9/oekaki-shishu-cartoon-0.9.zip",
+    "size": 690551,
+    "sha256": "0fee7426a2738c6b1c3f928339d083333e02f86980a4aa78b9c88c19b81d5eec"
+   }
   },
   {
    "id": "classicserif",
@@ -454,7 +535,34 @@
    ],
    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.4/oekaki-shishu-comic-0.4.zip",
    "size": 386197,
-   "sha256": "0e4def77a0a46aa6ba8af1ae2e0ba656a9c67c137823d51fd43708e204f9a178"
+   "sha256": "0e4def77a0a46aa6ba8af1ae2e0ba656a9c67c137823d51fd43708e204f9a178",
+   "bundle": {
+    "release": "0.5",
+    "changes": {
+     "ja": "縁だけを縫う「枠だけ」を足しました。文字の中に布の色が出ます。今までの文字の縫い目は変わりません",
+     "en": "Added an Outline style that sews only the edges, so the fabric shows through the letters. The existing characters are unchanged"
+    },
+    "editions": [
+     {
+      "ja": "標準",
+      "en": "Default"
+     },
+     {
+      "ja": "枠だけ",
+      "en": "Outline"
+     }
+    ],
+    "previews": [
+     "fonts/comic/preview/0.5/1.jpg",
+     "fonts/comic/preview/0.5/2.jpg",
+     "fonts/comic/preview/0.4/1.jpg",
+     "fonts/comic/preview/0.4/2.jpg",
+     "fonts/comic/preview/0.4/3.jpg"
+    ],
+    "url": "https://github.com/prototype-labs-llc/oekaki-embroidery-download/releases/download/comic-0.5/oekaki-shishu-comic-0.5.zip",
+    "size": 581807,
+    "sha256": "c20ef019a3742050969621a7e8618177f6ec11f94540fb8d2f5b1e1ad368bcf3"
+   }
   },
   {
    "id": "fudemoji",

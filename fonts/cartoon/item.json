@@ -1,7 +1,7 @@
 {
   "id": "cartoon",
   "kind": "font",
-  "status": "published",
+  "status": "staging",
   "release": "0.8",
   "name": {
     "ja": "カートゥーン",
@@ -49,5 +49,22 @@
   "changes": {
     "ja": "塗りの針穴を散らし、斜めの線が並んで見えないようにしました。文字の形と大きさは変わりません",
     "en": "Scattered the needle points in the fill so they no longer line up in diagonal rows. Letter shapes and sizes are unchanged"
+  },
+  "bundle": {
+    "release": "0.9",
+    "changes": {
+      "ja": "縁だけを縫う「枠だけ」を足しました。文字の中に布の色が出ます。今までの文字の縫い目は変わりません",
+      "en": "Added an Outline style that sews only the edges, so the fabric shows through the letters. The existing characters are unchanged"
+    },
+    "editions": [
+      {
+        "ja": "標準",
+        "en": "Default"
+      },
+      {
+        "ja": "枠だけ",
+        "en": "Outline"
+      }
+    ]
   }
 }
