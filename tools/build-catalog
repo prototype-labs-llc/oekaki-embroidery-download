@@ -11,6 +11,8 @@ status  staging   確認用の目録だけに出す。前の版が本番にあ�
 見本画像は preview/<版>/ があればそこから、無ければ preview/ から取る。
 新しい版を確認用だけで試すときは、画像を preview/<版>/ に置く。
 同じ場所を上書きすると、公開中の版の見本まで変わってしまう。
+一覧に出す1枚目は、同じ場所に cover.webp があればそちらを使う(cover.jpg を同じ大きさのまま
+WebP の品質 75 で書き出したもの。容量は約4分の1)。
 
 bundle  種類(「標準」と「枠だけ」など)が2つ以上入った ZIP。アプリの 1.12 までは
         そういう ZIP を断るので、release には1種類だけの版を残し、こちらは別に書く。
@@ -52,7 +54,8 @@ def entry(folder):
         preview = folder / "preview"
     images = sorted(p for p in preview.glob("*.jpg") if p.name != "cover.jpg")
     item["story"] = {k: (folder / f"story.{k}.md").read_text().strip() for k in ("ja", "en")}
-    item["cover"] = str((preview / "cover.jpg").relative_to(root))
+    light = preview / "cover.webp"
+    item["cover"] = str((light if light.exists() else preview / "cover.jpg").relative_to(root))
     item["previews"] = [str(p.relative_to(root)) for p in images]
     if bundle := item.pop("bundle", None):
         added = sorted((folder / "preview" / bundle["release"]).glob("*.jpg"))
@@ -88,7 +91,11 @@ for folder, item in zip(folders, entries):
     if status == "published":
         live.append(item)
     elif item["id"] in before:
-        live.append(before[item["id"]])
+        kept = before[item["id"]]
+        light = kept["cover"].replace("cover.jpg", "cover.webp")
+        if (root / light).exists():
+            kept["cover"] = light
+        live.append(kept)
 write(live_path, live)
 write(root / "catalog/staging/catalog.json", staging)
 
