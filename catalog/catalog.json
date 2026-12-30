@@ -40,7 +40,7 @@
     "ja": "セーターの編み目を並べて組んだ、おえかき刺繍のオリジナル書体です。V字の編み目を、縦7段の升目に1つずつ置きました。1色で縫え、針数も少なめです。",
     "en": "An original Oekaki Embroidery font built from sweater stitches. V-shaped knit stitches are placed one by one on a grid seven rows tall. It sews in a single color with few stitches."
    },
-   "cover": "fonts/amikomi/preview/cover.jpg",
+   "cover": "fonts/amikomi/preview/cover.webp",
    "previews": [
     "fonts/amikomi/preview/1.jpg",
     "fonts/amikomi/preview/2.jpg"
@@ -101,7 +101,7 @@
     "ja": "サーカスの貼り紙のような、横にどっしり広い題字です。黄色い字に紺の縁を付け、1文字ずつ少し跳ねるように並べました。もとは、昔の活字の見本から起こした英字書体「Bowlby One」です。",
     "en": "Wide, weighty lettering like a circus poster. Yellow letters with a navy outline bounce gently along the line. Based on Bowlby One, a typeface drawn from old type samples."
    },
-   "cover": "fonts/bigtop/preview/0.4/cover.jpg",
+   "cover": "fonts/bigtop/preview/0.4/cover.webp",
    "previews": [
     "fonts/bigtop/preview/0.4/1.jpg",
     "fonts/bigtop/preview/0.4/2.jpg",
@@ -173,7 +173,7 @@
     "ja": "ふくらませた風船ガムのような、まるまるとした題字です。ピンクの字を紫の縁で囲みました。子どもの服やポーチに。もとは、丸くてかわいい書体「Cherry Bomb One」です。",
     "en": "Puffy letters like blown bubblegum, in pink with a purple outline. Great for children's clothes and pouches. Based on Cherry Bomb One, a round and cheerful typeface."
    },
-   "cover": "fonts/bubblegum/preview/0.4/cover.jpg",
+   "cover": "fonts/bubblegum/preview/0.4/cover.webp",
    "previews": [
     "fonts/bubblegum/preview/0.4/1.jpg",
     "fonts/bubblegum/preview/0.4/2.jpg",
@@ -238,7 +238,7 @@
     "ja": "1940年代のアメリカのアニメ映画を思わせる題字です。太い字を1文字ずつ跳ねるように傾け、黒い縁と影、左上のつやを付けました。もとは、まるまるとした英字書体「Chango」です。",
     "en": "Lettering in the spirit of 1940s American cartoon title cards. Chunky letters bounce and tilt, with a black outline, a deep shadow and a shine at the upper left. Based on Chango, a plump display typeface."
    },
-   "cover": "fonts/cartoon/preview/0.8/cover.jpg",
+   "cover": "fonts/cartoon/preview/0.8/cover.webp",
    "previews": [
     "fonts/cartoon/preview/0.8/1.jpg",
     "fonts/cartoon/preview/0.8/2.jpg",
@@ -310,7 +310,7 @@
     "ja": "線の端に小さな飾りのある、本の文字のような落ち着いた英字です。贈りものや記念の品の名入れに。細い線も糸が途切れないよう、太めの字を使いました。もとは「Lora」です。",
     "en": "Calm, bookish lettering with small serifs, for gifts and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Lora."
    },
-   "cover": "fonts/classicserif/preview/0.3/cover.jpg",
+   "cover": "fonts/classicserif/preview/0.3/cover.webp",
    "previews": [
     "fonts/classicserif/preview/0.3/1.jpg",
     "fonts/classicserif/preview/0.3/2.jpg",
@@ -381,7 +381,7 @@
     "ja": "大学のスウェットやチームのジャケットでおなじみの、角ばった英字です。小文字を打つと、小さめの大文字になります。背番号にも。もとは「Graduate」で、縫いやすいように線を太くしました。",
     "en": "Squared letters familiar from college sweatshirts and team jackets. Lowercase letters appear as small capitals, and the numbers suit jerseys too. Based on Graduate, with thicker strokes for sewing."
    },
-   "cover": "fonts/college/preview/0.3/cover.jpg",
+   "cover": "fonts/college/preview/0.3/cover.webp",
    "previews": [
     "fonts/college/preview/0.3/1.jpg",
     "fonts/college/preview/0.3/2.jpg",
@@ -446,7 +446,7 @@
     "ja": "漫画の決めぜりふのような、力強い題字です。白い字に黒い縁なので、濃い色の布でもくっきり出ます。もとは、太くてやわらかい英字書体「Lilita One」です。",
     "en": "Punchy lettering for a comic book moment. White letters with a black outline stand out even on dark fabric. Based on Lilita One, a bold typeface with soft curves."
    },
-   "cover": "fonts/comic/preview/0.4/cover.jpg",
+   "cover": "fonts/comic/preview/0.4/cover.webp",
    "previews": [
     "fonts/comic/preview/0.4/1.jpg",
     "fonts/comic/preview/0.4/2.jpg",
@@ -501,7 +501,7 @@
     "ja": "筆で書いた手の動きが残る日本語書体です。はっぴや道着、のれんなど、和の品によく合います。もとは、手書きの文字から作られた「Yuji Syuku」です。",
     "en": "A Japanese font that keeps the movement of a hand-held brush. It suits happi coats, martial arts uniforms and noren curtains. Based on Yuji Syuku, which was made from handwritten characters."
    },
-   "cover": "fonts/fudemoji/preview/0.5/cover.jpg",
+   "cover": "fonts/fudemoji/preview/0.5/cover.webp",
    "previews": [
     "fonts/fudemoji/preview/0.5/1.jpg",
     "fonts/fudemoji/preview/0.5/2.jpg"
@@ -572,7 +572,7 @@
     "ja": "松に始まり桐に終わる、花札の12か月の草花を1枚ずつ描き起こしました。A から順に、松・梅・桜・藤・菖蒲・牡丹・萩・月・菊・紅葉・柳・桐。数字も月に合わせていて、1は松、2は梅です。文字は、筆の勢いがある書体「Potta One」がもとです。",
     "en": "The twelve months of hanafuda, newly drawn: pine, plum, cherry, wisteria, iris, peony, bush clover, moon, chrysanthemum, maple, willow and paulownia. Numbers follow the months, so 1 is pine and 2 is plum. The letters come from Potta One, a lively brush-style typeface."
    },
-   "cover": "fonts/hanafuda/preview/0.8/cover.jpg",
+   "cover": "fonts/hanafuda/preview/0.8/cover.webp",
    "previews": [
     "fonts/hanafuda/preview/0.8/1.jpg",
     "fonts/hanafuda/preview/0.8/2.jpg",
@@ -627,7 +627,7 @@
     "ja": "韓国語の名前やメッセージを縫える書体です。ふだんの文章に使う2,350字に、ㄱ や ㅋ などの字母も加えました。もとは「Noto Sans KR」です。",
     "en": "A Korean font for names and messages, with the 2,350 syllables of everyday writing and single jamo such as ㅋ. Based on Noto Sans KR."
    },
-   "cover": "fonts/hangul/preview/0.2/cover.jpg",
+   "cover": "fonts/hangul/preview/0.2/cover.webp",
    "previews": [
     "fonts/hangul/preview/0.2/1.jpg",
     "fonts/hangul/preview/0.2/2.jpg"
@@ -681,7 +681,7 @@
     "ja": "筆でさらりと書いたような、動きのある韓国語の書体です。手紙のようなひとことに。もとの線は細いので、糸が途切れない太さにしました。もとは「Nanum Brush Script」です。",
     "en": "A lively Korean font that looks quickly written with a brush, for short and personal messages. The strokes are thicker than the original so the thread stays solid. Based on Nanum Brush Script."
    },
-   "cover": "fonts/hangulbrush/preview/0.2/cover.jpg",
+   "cover": "fonts/hangulbrush/preview/0.2/cover.webp",
    "previews": [
     "fonts/hangulbrush/preview/0.2/1.jpg",
     "fonts/hangulbrush/preview/0.2/2.jpg"
@@ -735,7 +735,7 @@
     "ja": "筆の入りと止めが残る、落ち着いた韓国語の書体です。お祝いや記念の品に。細い線も糸が途切れないよう、太めの字を使いました。もとは「Noto Serif KR」です。",
     "en": "A calm Korean font that keeps the shape of brush strokes, for celebrations and keepsakes. A heavier weight keeps the thin strokes solid in thread. Based on Noto Serif KR."
    },
-   "cover": "fonts/hangulmyeongjo/preview/0.2/cover.jpg",
+   "cover": "fonts/hangulmyeongjo/preview/0.2/cover.webp",
    "previews": [
     "fonts/hangulmyeongjo/preview/0.2/1.jpg",
     "fonts/hangulmyeongjo/preview/0.2/2.jpg"
@@ -789,7 +789,7 @@
     "ja": "ベーグルのようにふくらんだ、とても太い韓国語の書体です。ワッペンや推し活の小物で目を引きます。画の多い字の隙間が残るよう、ほんの少し細くしました。もとは「Bagel Fat One」です。",
     "en": "A very bold Korean font, puffed up like a bagel. It stands out on patches and fan goods. The strokes are slightly slimmer than the original so dense syllables stay open. Based on Bagel Fat One."
    },
-   "cover": "fonts/hangulpuffy/preview/0.2/cover.jpg",
+   "cover": "fonts/hangulpuffy/preview/0.2/cover.webp",
    "previews": [
     "fonts/hangulpuffy/preview/0.2/1.jpg",
     "fonts/hangulpuffy/preview/0.2/2.jpg"
@@ -843,7 +843,7 @@
     "ja": "昔の手描きの看板を思わせる、角のまるい韓国語の書体です。太さがそろっていて読みやすく、子どもの持ちものの名前つけに向いています。もとは「Jua」です。",
     "en": "A rounded Korean font that recalls hand-painted shop signs. Its even strokes are easy to read, so it suits name labels for children. Based on Jua."
    },
-   "cover": "fonts/hangulround/preview/0.2/cover.jpg",
+   "cover": "fonts/hangulround/preview/0.2/cover.webp",
    "previews": [
     "fonts/hangulround/preview/0.2/1.jpg",
     "fonts/hangulround/preview/0.2/2.jpg"
@@ -897,7 +897,7 @@
     "ja": "簡体字の書体です。基本の6,763字に、近ごろの名前でよく見る字を加えました。もとは「Noto Sans SC」です。",
     "en": "A Simplified Chinese font with the 6,763 basic characters, plus others often seen in recent names. Based on Noto Sans SC."
    },
-   "cover": "fonts/hans/preview/0.3/cover.jpg",
+   "cover": "fonts/hans/preview/0.3/cover.webp",
    "previews": [
     "fonts/hans/preview/0.3/1.jpg",
     "fonts/hans/preview/0.3/2.jpg"
@@ -951,7 +951,7 @@
     "ja": "看板や春節の飾りで見かけるような、力のある筆文字です。「福」や「喜」を大きく縫うのに向いています。名前に使う字の一部（玥・昇など）は入っていません。もとは「Ma Shan Zheng」です。",
     "en": "Strong brush lettering like that on shop signs and Lunar New Year decorations. It suits a large 福 or 喜. Some characters used in names, such as 玥 and 昇, are not included. Based on Ma Shan Zheng."
    },
-   "cover": "fonts/hansbrush/preview/0.2/cover.jpg",
+   "cover": "fonts/hansbrush/preview/0.2/cover.webp",
    "previews": [
     "fonts/hansbrush/preview/0.2/1.jpg",
     "fonts/hansbrush/preview/0.2/2.jpg"
@@ -1005,7 +1005,7 @@
     "ja": "はずむように傾いた、楽しい簡体字の書体です。子どもの服やワッペンに。名前に使う字の一部（玥・昇など）は入っていません。もとは「ZCOOL KuaiLe」です。",
     "en": "A cheerful Simplified Chinese font with a bouncy tilt, for children's clothes and patches. Some characters used in names, such as 玥 and 昇, are not included. Based on ZCOOL KuaiLe."
    },
-   "cover": "fonts/hanspop/preview/0.2/cover.jpg",
+   "cover": "fonts/hanspop/preview/0.2/cover.webp",
    "previews": [
     "fonts/hanspop/preview/0.2/1.jpg",
     "fonts/hanspop/preview/0.2/2.jpg"
@@ -1059,7 +1059,7 @@
     "ja": "横は細く縦は太い、あらたまった印象の簡体字の書体です。お祝いや記念の品に。細い横の線も出るよう、太めの字を使いました。もとは「Noto Serif SC」です。",
     "en": "A formal Simplified Chinese font with thin horizontals and strong verticals, for celebrations and keepsakes. A heavier weight keeps the thin strokes clear. Based on Noto Serif SC."
    },
-   "cover": "fonts/hansserif/preview/0.2/cover.jpg",
+   "cover": "fonts/hansserif/preview/0.2/cover.webp",
    "previews": [
     "fonts/hansserif/preview/0.2/1.jpg",
     "fonts/hansserif/preview/0.2/2.jpg"
@@ -1113,7 +1113,7 @@
     "ja": "台湾や香港で使う繁体字の書体です。よく使う5,401字に、広東語の話し言葉や名前の字も加えました。画の多い字が多いので、3cm前後の大きさで縫うのがおすすめです。もとは「Noto Sans TC」です。",
     "en": "A Traditional Chinese font for Taiwan and Hong Kong. It covers 5,401 common characters, with extras for names and spoken Cantonese. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Sans TC."
    },
-   "cover": "fonts/hant/preview/0.3/cover.jpg",
+   "cover": "fonts/hant/preview/0.3/cover.webp",
    "previews": [
     "fonts/hant/preview/0.3/1.jpg",
     "fonts/hant/preview/0.3/2.jpg"
@@ -1167,7 +1167,7 @@
     "ja": "ていねいに手で書いたような、やさしい繁体字の楷書です。名前や贈りものの言葉に向いています。もとは「LXGW WenKai TC」です。",
     "en": "A gentle Traditional Chinese font in the regular script style, as if written with care by hand. It suits names and gift messages. Based on LXGW WenKai TC."
    },
-   "cover": "fonts/hantkai/preview/0.2/cover.jpg",
+   "cover": "fonts/hantkai/preview/0.2/cover.webp",
    "previews": [
     "fonts/hantkai/preview/0.2/1.jpg",
     "fonts/hantkai/preview/0.2/2.jpg"
@@ -1221,7 +1221,7 @@
     "ja": "台湾や香港の本で見るような、品のある繁体字の書体です。結婚や卒業のお祝いに。画の多い字が多いので、3cm前後の大きさで縫うのがおすすめです。もとは「Noto Serif TC」です。",
     "en": "A graceful Traditional Chinese font like those in books from Taiwan and Hong Kong, for weddings and graduations. Many characters are dense, so sewing at around 3 cm works best. Based on Noto Serif TC."
    },
-   "cover": "fonts/hantserif/preview/0.2/cover.jpg",
+   "cover": "fonts/hantserif/preview/0.2/cover.webp",
    "previews": [
     "fonts/hantserif/preview/0.2/1.jpg",
     "fonts/hantserif/preview/0.2/2.jpg"
@@ -1275,7 +1275,7 @@
     "ja": "名前もメッセージも縫える、漢字まで入った日本語の書体です。常用漢字はすべて、人名用漢字もほぼ全部入っています。どの画にも斜めの糸を渡してつやを出し、画の多い漢字でも隙間が残る太さにしています。もとは、読みやすさで広く使われる「Noto Sans JP」です。",
     "en": "A Japanese font with full kanji coverage for names and messages, including every jōyō character and nearly all kanji approved for names. Slanted stitches give each stroke a soft shine, and the weight keeps even dense kanji open. Based on Noto Sans JP, a widely used and highly readable typeface."
    },
-   "cover": "fonts/kanjigothic/preview/0.6/cover.jpg",
+   "cover": "fonts/kanjigothic/preview/0.6/cover.webp",
    "previews": [
     "fonts/kanjigothic/preview/0.6/1.jpg",
     "fonts/kanjigothic/preview/0.6/2.jpg"
@@ -1329,7 +1329,7 @@
     "ja": "角の丸い、やさしい印象の日本語書体です。園や学校の持ちものの名前つけに向いています。漢字まで入り、画の多い字でも読める太さにしました。もとは「Zen Maru Gothic」です。",
     "en": "A soft Japanese font with rounded corners, well suited to name labels for school and kindergarten. It includes kanji, at a weight that keeps dense characters readable. Based on Zen Maru Gothic."
    },
-   "cover": "fonts/marugothic/preview/0.5/cover.jpg",
+   "cover": "fonts/marugothic/preview/0.5/cover.webp",
    "previews": [
     "fonts/marugothic/preview/0.5/1.jpg",
     "fonts/marugothic/preview/0.5/2.jpg"
@@ -1383,7 +1383,7 @@
     "ja": "はねや払いの美しい、あらたまった場に似合う日本語書体です。お祝いや記念の品に。細い横の線も糸が切れずに出るよう、太めの字を使いました。もとは「しっぽり明朝」です。",
     "en": "A Japanese font with graceful hooks and sweeps for celebrations and keepsakes. A heavier weight keeps the thin horizontal strokes clear in thread. Based on Shippori Mincho."
    },
-   "cover": "fonts/mincho/preview/0.5/cover.jpg",
+   "cover": "fonts/mincho/preview/0.5/cover.webp",
    "previews": [
     "fonts/mincho/preview/0.5/1.jpg",
     "fonts/mincho/preview/0.5/2.jpg"
@@ -1431,7 +1431,7 @@
     "ja": "ご祝儀袋にかける水引を手本にした、おえかき刺繍のオリジナル書体です。紅・白・金の3本を並べて文字の形に曲げ、大文字と数字には梅を1輪添えました。お正月のほか、結婚や出産のお祝いにも。",
     "en": "An original font inspired by mizuhiki, the cords tied around Japanese gift envelopes. Red, white and gold cords run side by side, and each capital and number carries a plum blossom. For New Year, weddings and new babies."
    },
-   "cover": "fonts/mizuhiki/preview/cover.jpg",
+   "cover": "fonts/mizuhiki/preview/cover.webp",
    "previews": [
     "fonts/mizuhiki/preview/1.jpg",
     "fonts/mizuhiki/preview/2.jpg"
@@ -1502,7 +1502,7 @@
     "ja": "飾りのない、すっきりした英字です。名前、ロゴ、日付と、何にでも合わせやすい1色の書体です。もとは、ブエノスアイレスの古い看板から生まれた「Montserrat」です。",
     "en": "Clean lettering with no extra decoration. It sews in one color and suits names, logos and dates alike. Based on Montserrat, a typeface inspired by old signs in Buenos Aires."
    },
-   "cover": "fonts/modernsans/preview/0.3/cover.jpg",
+   "cover": "fonts/modernsans/preview/0.3/cover.webp",
    "previews": [
     "fonts/modernsans/preview/0.3/1.jpg",
     "fonts/modernsans/preview/0.3/2.jpg",
@@ -1574,7 +1574,7 @@
     "ja": "縦に長く、幅の狭い英字です。長い名前や店名も、限られた幅に大きく入ります。タグや帽子、エプロンの胸元に。もとは「Oswald」です。",
     "en": "Tall, narrow lettering that fits long names and shop names into a small width. For tags, caps and apron bibs. Based on Oswald."
    },
-   "cover": "fonts/narrowsans/preview/0.3/cover.jpg",
+   "cover": "fonts/narrowsans/preview/0.3/cover.webp",
    "previews": [
     "fonts/narrowsans/preview/0.3/1.jpg",
     "fonts/narrowsans/preview/0.3/2.jpg",
@@ -1629,7 +1629,7 @@
     "ja": "太くて元気な日本語書体です。ワッペンや子どもの服で、遠くからでも目を引きます。画の多い漢字の隙間が埋まらないよう、もとの字より少しだけ細くしました。もとは「モッチーポップ」です。",
     "en": "A bold, cheerful Japanese font that stands out on patches and children's clothes. The strokes are slightly slimmer than the original so dense kanji stay open. Based on Mochiy Pop."
    },
-   "cover": "fonts/popji/preview/0.5/cover.jpg",
+   "cover": "fonts/popji/preview/0.5/cover.webp",
    "previews": [
     "fonts/popji/preview/0.5/1.jpg",
     "fonts/popji/preview/0.5/2.jpg"
@@ -1698,7 +1698,7 @@
     "ja": "ペンで書いたような、やわらかい斜めの英字です。1文字ずつ離れているので、字の間隔を変えても形がくずれません。名前やお祝いの言葉に。もとは「Courgette」で、線を少し太くしました。",
     "en": "Soft, slanted lettering that looks written with a pen. The letters stand apart, so the spacing can change without breaking their shapes. For names and warm wishes. Based on Courgette, with slightly thicker strokes."
    },
-   "cover": "fonts/script/preview/0.3/cover.jpg",
+   "cover": "fonts/script/preview/0.3/cover.webp",
    "previews": [
     "fonts/script/preview/0.3/1.jpg",
     "fonts/script/preview/0.3/2.jpg",
@@ -1747,7 +1747,7 @@
     "ja": "フォーク・ナイフ・スプーンを並べて組んだ、おえかき刺繍のオリジナル書体です。丸い字はお皿、i と j の点はさくらんぼ。エプロンやランチョンマット、カフェの布小物に。",
     "en": "An original font laid out with forks, knives and spoons. Round letters are plates, and the dots on i and j are cherries. For aprons, placemats and cafe linens."
    },
-   "cover": "fonts/shokutaku/preview/cover.jpg",
+   "cover": "fonts/shokutaku/preview/cover.webp",
    "previews": [
     "fonts/shokutaku/preview/1.jpg",
     "fonts/shokutaku/preview/2.jpg"
@@ -1811,7 +1811,7 @@
     "ja": "銀細工のアクセサリーを思わせる、重厚なブラックレターです。黒い縁の中を銀で埋め、左上に光、右下に影を入れて、彫ったような厚みを出しました。もとは、中世の写本の文字を受け継ぐ英字書体「UnifrakturCook」です。",
     "en": "Heavy blackletter in the spirit of carved silver jewelry. A black rim holds a silver face, with light at the upper left and shadow at the lower right for a chiseled look. Based on UnifrakturCook, a typeface rooted in medieval manuscripts."
    },
-   "cover": "fonts/silvergothic/preview/0.7/cover.jpg",
+   "cover": "fonts/silvergothic/preview/0.7/cover.webp",
    "previews": [
     "fonts/silvergothic/preview/0.7/1.jpg",
     "fonts/silvergothic/preview/0.7/2.jpg",
@@ -1860,7 +1860,7 @@
     "ja": "門松の竹と、早春に咲く梅を組み合わせた、おえかき刺繍のオリジナル書体です。節のある竹で文字を組み、笹の葉を添えました。i と j の点も小さな梅です。",
     "en": "An original font that pairs New Year bamboo with early-blooming plum. Letters are built from jointed bamboo with a sprig of leaves. Even the dots on i and j are tiny blossoms."
    },
-   "cover": "fonts/taketoume/preview/cover.jpg",
+   "cover": "fonts/taketoume/preview/cover.webp",
    "previews": [
     "fonts/taketoume/preview/1.jpg",
     "fonts/taketoume/preview/2.jpg"
@@ -1929,7 +1929,7 @@
     "ja": "1文字を1枚の札に見立てました。金の二重枠の中に、太陽・月・星・目・杯・剣・金貨・車輪などの印がひとつずつ入ります。文字は、中世の写本を思わせる英字書体「Metamorphous」がもとです。印はすべて描き起こしました。",
     "en": "Every letter is a card. Inside a double gold frame sits one emblem: a sun, moon, star, eye, cup, sword, coin or wheel. The letters come from Metamorphous, a typeface with a medieval manuscript feel. All emblems are original drawings."
    },
-   "cover": "fonts/tarot/preview/0.8/cover.jpg",
+   "cover": "fonts/tarot/preview/0.8/cover.webp",
    "previews": [
     "fonts/tarot/preview/0.8/1.jpg",
     "fonts/tarot/preview/0.8/2.jpg",
@@ -2000,7 +2000,7 @@
     "ja": "紙に打った手紙のような書体です。1文字ごとに高さと傾きを少しずらし、インクの濃さで変わる線の太さもまねました。黒1色で、糸切りもほとんどありません。もとは、映画の脚本のために作られた「Courier Prime」です。",
     "en": "Letters struck onto paper. Each one sits slightly high, low or tilted, and strokes vary in weight as if the ink were uneven. It sews in one color with almost no trims. Based on Courier Prime, a typeface made for screenplays."
    },
-   "cover": "fonts/typewriter/preview/0.8/cover.jpg",
+   "cover": "fonts/typewriter/preview/0.8/cover.webp",
    "previews": [
     "fonts/typewriter/preview/0.8/1.jpg",
     "fonts/typewriter/preview/0.8/2.jpg",
@@ -2071,7 +2071,7 @@
     "ja": "西部劇の看板やポスターを思わせる、背の高い題字です。クリーム色の太い字を、赤い縁で囲みました。もとは、1950年代の手書き文字を手本にした英字書体「Ranchers」です。",
     "en": "Tall lettering that brings western signs and posters to mind. Thick cream letters sit inside a red outline. Based on Ranchers, a typeface inspired by hand lettering from the 1950s."
    },
-   "cover": "fonts/western/preview/0.4/cover.jpg",
+   "cover": "fonts/western/preview/0.4/cover.webp",
    "previews": [
     "fonts/western/preview/0.4/1.jpg",
     "fonts/western/preview/0.4/2.jpg",
@@ -2143,7 +2143,7 @@
     "ja": "é・ü・ñ・ø・ł など、ヨーロッパの国々の文字がそろった、くせのない書体です。声調の印が付くベトナム語も縫えます。名前の印を省かずに、そのままの綴りで名入れできます。もとは、世界中の文字をそろえる目的で作られた「Noto Sans」です。",
     "en": "A clean font with the accented letters of Europe, from é and ü to ø and ł, plus Vietnamese with its tone marks. Names keep their proper spelling. Based on Noto Sans, a family made to cover the writing systems of the world."
    },
-   "cover": "fonts/worldsans/preview/0.2/cover.jpg",
+   "cover": "fonts/worldsans/preview/0.2/cover.webp",
    "previews": [
     "fonts/worldsans/preview/0.2/1.jpg",
     "fonts/worldsans/preview/0.2/2.jpg"
@@ -2207,7 +2207,7 @@
     "ja": "丸くて太い英字書体「Fredoka」に、雪を積もらせました。上を向いた縁にだけ雪が残り、ところどころ少し垂れています。1文字ずつ、紺の文字を縫ってから白い雪を重ねます。",
     "en": "Snow settles on Fredoka, a round and friendly typeface. It rests only on edges that face up, with a few drips here and there. Each letter is sewn in navy first, then topped with white."
    },
-   "cover": "fonts/yukiboushi/preview/0.9/cover.jpg",
+   "cover": "fonts/yukiboushi/preview/0.9/cover.webp",
    "previews": [
     "fonts/yukiboushi/preview/0.9/1.jpg",
     "fonts/yukiboushi/preview/0.9/2.jpg",
@@ -2279,7 +2279,7 @@
     "ja": "どっしりした英字書体「Alfa Slab One」に、雪の結晶をちりばめました。結晶は文字の幅に合わせて大きさを変えています。針数が多めなので、大きなワッペンやバッグに向いています。",
     "en": "Snowflakes scattered over Alfa Slab One, a heavy slab serif. Each flake is sized to fit the stroke beneath it. It uses many stitches, so it suits large patches and bags."
    },
-   "cover": "fonts/yukimoyo/preview/0.9/cover.jpg",
+   "cover": "fonts/yukimoyo/preview/0.9/cover.webp",
    "previews": [
     "fonts/yukimoyo/preview/0.9/1.jpg",
     "fonts/yukimoyo/preview/0.9/2.jpg",
